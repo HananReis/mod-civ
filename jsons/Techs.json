@@ -1932,9 +1932,42 @@
     "wonderCost": 1714,
     "techs": [
       {
+        "name": "Cybersecurity",
+        "row": 1,
+        "prerequisites": [
+          "Computers",
+          "Telecommunications"
+        ]
+      },
+      {
         "name": "Digital networks",
         "row": 2,
         "prerequisites": [
+          "Computers",
+          "Advanced materials"
+        ]
+      },
+      {
+        "name": "Public Digital Education",
+        "row": 3,
+        "prerequisites": [
+          "Telecommunications",
+          "Advanced materials"
+        ]
+      },
+      {
+        "name": "Data Science",
+        "row": 4,
+        "prerequisites": [
+          "Computers",
+          "Robotics"
+        ]
+      },
+      {
+        "name": "Digital Identity",
+        "row": 5,
+        "prerequisites": [
+          "Computers",
           "Advanced materials"
         ]
       },
@@ -1942,14 +1975,24 @@
         "name": "Distributed computing",
         "row": 6,
         "prerequisites": [
-          "Advanced materials"
+          "Digital networks",
+          "Computers"
+        ]
+      },
+      {
+        "name": "Digital Archives",
+        "row": 7,
+        "prerequisites": [
+          "Satellites",
+          "Telecommunications"
         ]
       },
       {
         "name": "Information services",
         "row": 10,
         "prerequisites": [
-          "Advanced materials"
+          "Digital networks",
+          "Telecommunications"
         ]
       }
     ]
@@ -1962,23 +2005,66 @@
     "wonderCost": 1714,
     "techs": [
       {
+        "name": "AI Governance",
+        "row": 1,
+        "prerequisites": [
+          "Cybersecurity",
+          "Digital Identity"
+        ]
+      },
+      {
         "name": "Industrial automation",
         "row": 2,
         "prerequisites": [
-          "Digital networks"
+          "Digital networks",
+          "Robotics"
+        ]
+      },
+      {
+        "name": "Digital Public Services",
+        "row": 3,
+        "prerequisites": [
+          "Public Digital Education",
+          "Digital Identity"
+        ]
+      },
+      {
+        "name": "Autonomous Logistics",
+        "row": 4,
+        "prerequisites": [
+          "Distributed computing",
+          "Robotics"
+        ]
+      },
+      {
+        "name": "Climate Informatics",
+        "row": 5,
+        "prerequisites": [
+          "Data Science",
+          "Satellites"
         ]
       },
       {
         "name": "Digital commerce",
         "row": 6,
         "prerequisites": [
-          "Distributed computing"
+          "Information services",
+          "Globalization"
+        ]
+      },
+      {
+        "name": "Digital Health Systems",
+        "row": 7,
+        "prerequisites": [
+          "Digital Archives",
+          "Telecommunications"
         ]
       },
       {
         "name": "Machine learning",
         "row": 10,
         "prerequisites": [
+          "Distributed computing",
           "Information services"
         ]
       }
@@ -2060,24 +2146,67 @@
     "wonderCost": 1988,
     "techs": [
       {
+        "name": "Bioinformatics",
+        "row": 1,
+        "prerequisites": [
+          "Machine learning",
+          "Globalization"
+        ]
+      },
+      {
         "name": "Biotechnology platforms",
         "row": 2,
         "prerequisites": [
-          "Industrial automation"
+          "Globalization",
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Genome Sequencing",
+        "row": 3,
+        "prerequisites": [
+          "Nanotechnology",
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Biomedical Sensors",
+        "row": 4,
+        "prerequisites": [
+          "Nanotechnology",
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Precision Agriculture",
+        "row": 5,
+        "prerequisites": [
+          "Globalization",
+          "Climate Informatics"
         ]
       },
       {
         "name": "Cellular medicine",
         "row": 6,
         "prerequisites": [
-          "Industrial automation"
+          "Globalization",
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Regenerative Medicine",
+        "row": 7,
+        "prerequisites": [
+          "Nanotechnology",
+          "Globalization"
         ]
       },
       {
         "name": "Genomic medicine",
         "row": 10,
         "prerequisites": [
-          "Industrial automation"
+          "Biotechnology platforms",
+          "Machine learning"
         ]
       }
     ]
@@ -2090,17 +2219,59 @@
     "wonderCost": 1988,
     "techs": [
       {
+        "name": "Gene Editing",
+        "row": 1,
+        "prerequisites": [
+          "Genome Sequencing",
+          "Bioinformatics"
+        ]
+      },
+      {
         "name": "Biological manufacturing",
         "row": 2,
         "prerequisites": [
-          "Biotechnology platforms"
+          "Biotechnology platforms",
+          "Genomic medicine"
+        ]
+      },
+      {
+        "name": "Synthetic Biology",
+        "row": 3,
+        "prerequisites": [
+          "Bioinformatics",
+          "Genomic medicine"
+        ]
+      },
+      {
+        "name": "Precision Medicine",
+        "row": 4,
+        "prerequisites": [
+          "Biomedical Sensors",
+          "Genome Sequencing"
+        ]
+      },
+      {
+        "name": "Disease Surveillance",
+        "row": 5,
+        "prerequisites": [
+          "Digital Health Systems",
+          "Bioinformatics"
         ]
       },
       {
         "name": "Biodiversity monitoring",
         "row": 6,
         "prerequisites": [
-          "Cellular medicine"
+          "Cellular medicine",
+          "Climate Informatics"
+        ]
+      },
+      {
+        "name": "Biotechnology Ethics",
+        "row": 7,
+        "prerequisites": [
+          "Digital Public Services",
+          "Bioinformatics"
         ]
       },
       {
@@ -2120,24 +2291,67 @@
     "wonderCost": 2307,
     "techs": [
       {
+        "name": "Autonomous Systems",
+        "row": 1,
+        "prerequisites": [
+          "Industrial automation",
+          "Robotics"
+        ]
+      },
+      {
         "name": "Cybernetic integration",
         "row": 2,
         "prerequisites": [
-          "Biological manufacturing"
+          "Biological manufacturing",
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Human-Machine Interfaces",
+        "row": 3,
+        "prerequisites": [
+          "Cellular medicine",
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Cybersecurity Automation",
+        "row": 4,
+        "prerequisites": [
+          "Cybersecurity",
+          "AI Governance"
+        ]
+      },
+      {
+        "name": "Biohybrid Robotics",
+        "row": 5,
+        "prerequisites": [
+          "Synthetic Biology",
+          "Robotics"
         ]
       },
       {
         "name": "Adaptive robotics",
         "row": 6,
         "prerequisites": [
-          "Biological manufacturing"
+          "Biological manufacturing",
+          "Robotics"
+        ]
+      },
+      {
+        "name": "AI Accountability",
+        "row": 7,
+        "prerequisites": [
+          "AI Governance",
+          "Biotechnology Ethics"
         ]
       },
       {
         "name": "Neural interfaces",
         "row": 10,
         "prerequisites": [
-          "Biological manufacturing"
+          "Cellular medicine",
+          "Machine learning"
         ]
       }
     ]
@@ -2150,24 +2364,67 @@
     "wonderCost": 2307,
     "techs": [
       {
+        "name": "Android Engineering",
+        "row": 1,
+        "prerequisites": [
+          "Autonomous Systems",
+          "Human-Machine Interfaces"
+        ]
+      },
+      {
         "name": "Autonomous industry",
         "row": 2,
         "prerequisites": [
-          "Cybernetic integration"
+          "Cybernetic integration",
+          "Adaptive robotics"
+        ]
+      },
+      {
+        "name": "Android Civic Institutions",
+        "row": 3,
+        "prerequisites": [
+          "AI Accountability",
+          "Digital Public Services"
+        ]
+      },
+      {
+        "name": "Android Safety Architecture",
+        "row": 4,
+        "prerequisites": [
+          "Cybersecurity Automation",
+          "Biohybrid Robotics"
+        ]
+      },
+      {
+        "name": "AI Infrastructure",
+        "row": 5,
+        "prerequisites": [
+          "Autonomous Systems",
+          "AI Accountability"
         ]
       },
       {
         "name": "Advanced computation",
         "row": 6,
         "prerequisites": [
-          "Adaptive robotics"
+          "Distributed computing",
+          "Neural interfaces"
+        ]
+      },
+      {
+        "name": "Robotic Manufacturing",
+        "row": 7,
+        "prerequisites": [
+          "Biohybrid Robotics",
+          "Autonomous Systems"
         ]
       },
       {
         "name": "Integrated infrastructure",
         "row": 10,
         "prerequisites": [
-          "Neural interfaces"
+          "Cybernetic integration",
+          "Digital Public Services"
         ]
       }
     ]
@@ -2180,24 +2437,67 @@
     "wonderCost": 2676,
     "techs": [
       {
+        "name": "Orbital Communications",
+        "row": 1,
+        "prerequisites": [
+          "Satellites",
+          "Advanced computation"
+        ]
+      },
+      {
         "name": "Space logistics",
         "row": 2,
         "prerequisites": [
-          "Autonomous industry"
+          "Autonomous industry",
+          "Integrated infrastructure"
+        ]
+      },
+      {
+        "name": "Planetary Mapping",
+        "row": 3,
+        "prerequisites": [
+          "Orbital observation",
+          "Satellites"
+        ]
+      },
+      {
+        "name": "Robotic Spaceflight",
+        "row": 4,
+        "prerequisites": [
+          "Autonomous Systems",
+          "Satellites"
+        ]
+      },
+      {
+        "name": "Orbital Security",
+        "row": 5,
+        "prerequisites": [
+          "Cybersecurity Automation",
+          "Satellites"
         ]
       },
       {
         "name": "Orbital manufacturing",
         "row": 6,
         "prerequisites": [
-          "Autonomous industry"
+          "Advanced computation",
+          "Cybernetic integration"
+        ]
+      },
+      {
+        "name": "Space Traffic Control",
+        "row": 7,
+        "prerequisites": [
+          "Satellites",
+          "AI Infrastructure"
         ]
       },
       {
         "name": "Asteroid surveying",
         "row": 10,
         "prerequisites": [
-          "Autonomous industry"
+          "Robotics",
+          "Orbital observation"
         ]
       }
     ]
@@ -2210,24 +2510,67 @@
     "wonderCost": 2676,
     "techs": [
       {
+        "name": "Lunar Settlements",
+        "row": 1,
+        "prerequisites": [
+          "Space logistics",
+          "Robotic Spaceflight"
+        ]
+      },
+      {
         "name": "Closed life support",
         "row": 2,
         "prerequisites": [
-          "Space logistics"
+          "Space logistics",
+          "Synthetic ecology"
+        ]
+      },
+      {
+        "name": "Asteroid Mining",
+        "row": 3,
+        "prerequisites": [
+          "Asteroid surveying",
+          "Robotic Spaceflight"
+        ]
+      },
+      {
+        "name": "Space Agriculture",
+        "row": 4,
+        "prerequisites": [
+          "Precision Agriculture",
+          "Orbital manufacturing"
+        ]
+      },
+      {
+        "name": "Space Medicine",
+        "row": 5,
+        "prerequisites": [
+          "Regenerative Medicine",
+          "Orbital manufacturing"
         ]
       },
       {
         "name": "Planetary research",
         "row": 6,
         "prerequisites": [
-          "Orbital manufacturing"
+          "Asteroid surveying",
+          "Synthetic ecology"
+        ]
+      },
+      {
+        "name": "Planetary Ecology",
+        "row": 7,
+        "prerequisites": [
+          "Synthetic ecology",
+          "Planetary Mapping"
         ]
       },
       {
         "name": "Space habitats",
         "row": 10,
         "prerequisites": [
-          "Asteroid surveying"
+          "Space logistics",
+          "Orbital manufacturing"
         ]
       }
     ]
@@ -2240,24 +2583,67 @@
     "wonderCost": 3104,
     "techs": [
       {
+        "name": "Fusion Propulsion",
+        "row": 1,
+        "prerequisites": [
+          "Nuclear Fusion",
+          "Space habitats"
+        ]
+      },
+      {
         "name": "Interstellar planning",
         "row": 2,
         "prerequisites": [
-          "Closed life support"
+          "Space habitats",
+          "Planetary research"
+        ]
+      },
+      {
+        "name": "Laser-Sail Navigation",
+        "row": 3,
+        "prerequisites": [
+          "Lasers",
+          "Orbital Communications"
+        ]
+      },
+      {
+        "name": "Interstellar Navigation",
+        "row": 4,
+        "prerequisites": [
+          "Planetary Mapping",
+          "Space Traffic Control"
+        ]
+      },
+      {
+        "name": "Self-Replicating Probes",
+        "row": 5,
+        "prerequisites": [
+          "Robotics",
+          "Asteroid Mining"
         ]
       },
       {
         "name": "Advanced propulsion",
         "row": 6,
         "prerequisites": [
-          "Closed life support"
+          "Nuclear Fusion",
+          "Space logistics"
+        ]
+      },
+      {
+        "name": "Long-Distance Communication",
+        "row": 7,
+        "prerequisites": [
+          "Orbital Communications",
+          "Advanced computation"
         ]
       },
       {
         "name": "Stellar observation",
         "row": 10,
         "prerequisites": [
-          "Closed life support"
+          "Planetary research",
+          "Satellites"
         ]
       }
     ]
@@ -2270,24 +2656,67 @@
     "wonderCost": 3104,
     "techs": [
       {
+        "name": "Generation Ships",
+        "row": 1,
+        "prerequisites": [
+          "Space habitats",
+          "Closed life support"
+        ]
+      },
+      {
         "name": "Megastructure engineering",
         "row": 2,
         "prerequisites": [
+          "Interstellar planning",
+          "Orbital manufacturing"
+        ]
+      },
+      {
+        "name": "Interstellar Communications",
+        "row": 3,
+        "prerequisites": [
+          "Long-Distance Communication",
+          "Digital networks"
+        ]
+      },
+      {
+        "name": "Stellar Resource Extraction",
+        "row": 4,
+        "prerequisites": [
+          "Asteroid Mining",
           "Interstellar planning"
+        ]
+      },
+      {
+        "name": "Exoplanetary Biology",
+        "row": 5,
+        "prerequisites": [
+          "Synthetic Biology",
+          "Planetary Ecology"
         ]
       },
       {
         "name": "Interstellar archives",
         "row": 6,
         "prerequisites": [
-          "Advanced propulsion"
+          "Advanced propulsion",
+          "Digital networks"
+        ]
+      },
+      {
+        "name": "Interstellar Governance",
+        "row": 7,
+        "prerequisites": [
+          "Digital Public Services",
+          "Interstellar planning"
         ]
       },
       {
         "name": "Deep space habitats",
         "row": 10,
         "prerequisites": [
-          "Stellar observation"
+          "Space habitats",
+          "Closed life support"
         ]
       }
     ]
@@ -2300,24 +2729,67 @@
     "wonderCost": 3600,
     "techs": [
       {
+        "name": "Genetic Enhancement",
+        "row": 1,
+        "prerequisites": [
+          "Gene Editing",
+          "Genomic medicine"
+        ]
+      },
+      {
         "name": "Human augmentation",
         "row": 2,
         "prerequisites": [
-          "Megastructure engineering"
+          "Genomic medicine",
+          "Neural interfaces"
+        ]
+      },
+      {
+        "name": "Neural Prosthetics",
+        "row": 3,
+        "prerequisites": [
+          "Human-Machine Interfaces",
+          "Regenerative Medicine"
+        ]
+      },
+      {
+        "name": "Artificial Organs",
+        "row": 4,
+        "prerequisites": [
+          "Synthetic Biology",
+          "Genomic medicine"
+        ]
+      },
+      {
+        "name": "Augmentation Ethics",
+        "row": 5,
+        "prerequisites": [
+          "AI Accountability",
+          "Digital Public Services"
         ]
       },
       {
         "name": "Digital personhood",
         "row": 6,
         "prerequisites": [
-          "Megastructure engineering"
+          "AI Governance",
+          "Digital Identity"
+        ]
+      },
+      {
+        "name": "Adaptive Physiology",
+        "row": 7,
+        "prerequisites": [
+          "Gene Editing",
+          "Regenerative Medicine"
         ]
       },
       {
         "name": "Artificial organisms",
         "row": 10,
         "prerequisites": [
-          "Megastructure engineering"
+          "Synthetic Biology",
+          "Biological manufacturing"
         ]
       }
     ]
@@ -2330,24 +2802,67 @@
     "wonderCost": 3600,
     "techs": [
       {
+        "name": "Digital Consciousness",
+        "row": 1,
+        "prerequisites": [
+          "Digital personhood",
+          "Neural interfaces"
+        ]
+      },
+      {
         "name": "Mind interfaces",
         "row": 2,
         "prerequisites": [
-          "Human augmentation"
+          "Human augmentation",
+          "Neural interfaces"
+        ]
+      },
+      {
+        "name": "Brain-Computer Symbiosis",
+        "row": 3,
+        "prerequisites": [
+          "Neural Prosthetics",
+          "Human-Machine Interfaces"
+        ]
+      },
+      {
+        "name": "Synthetic Species",
+        "row": 4,
+        "prerequisites": [
+          "Artificial organisms",
+          "Synthetic Biology"
+        ]
+      },
+      {
+        "name": "Postscarcity Manufacturing",
+        "row": 5,
+        "prerequisites": [
+          "Autonomous industry",
+          "Robotic Manufacturing"
         ]
       },
       {
         "name": "Cognitive networks",
         "row": 6,
         "prerequisites": [
-          "Digital personhood"
+          "Digital personhood",
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Digital Rights Frameworks",
+        "row": 7,
+        "prerequisites": [
+          "Digital personhood",
+          "Android Civic Institutions"
         ]
       },
       {
         "name": "Postscarcity logistics",
         "row": 10,
         "prerequisites": [
-          "Artificial organisms"
+          "Autonomous industry",
+          "Advanced computation"
         ]
       }
     ]
@@ -2390,24 +2905,51 @@
     "wonderCost": 4176,
     "techs": [
       {
+        "name": "Artificial Consciousness Architectures",
+        "row": 1,
+        "prerequisites": [
+          "Digital Consciousness",
+          "Cognitive networks"
+        ]
+      },
+      {
         "name": "Posthuman synthesis",
         "row": 2,
         "prerequisites": [
-          "Mind interfaces"
+          "Digital Consciousness",
+          "Artificial organisms"
+        ]
+      },
+      {
+        "name": "Postscarcity Governance",
+        "row": 3,
+        "prerequisites": [
+          "Postscarcity logistics",
+          "Android Civic Institutions"
+        ]
+      },
+      {
+        "name": "Molecular Fabrication",
+        "row": 4,
+        "prerequisites": [
+          "Nanotechnology",
+          "Advanced computation"
         ]
       },
       {
         "name": "Distributed societies",
         "row": 6,
         "prerequisites": [
-          "Mind interfaces"
+          "Digital personhood",
+          "Interstellar archives"
         ]
       },
       {
         "name": "Matter engineering",
         "row": 10,
         "prerequisites": [
-          "Mind interfaces"
+          "Nanotechnology",
+          "Megastructure engineering"
         ]
       }
     ]
@@ -2420,24 +2962,52 @@
     "wonderCost": 4176,
     "techs": [
       {
+        "name": "Posthuman Culture",
+        "row": 1,
+        "prerequisites": [
+          "Posthuman synthesis",
+          "Digital Rights Frameworks"
+        ]
+      },
+      {
         "name": "Planetary restoration",
         "row": 2,
         "prerequisites": [
+          "Synthetic ecology",
+          "Planetary Ecology",
           "Posthuman synthesis"
+        ]
+      },
+      {
+        "name": "Interstellar Migration Networks",
+        "row": 3,
+        "prerequisites": [
+          "Distributed societies",
+          "Generation Ships"
+        ]
+      },
+      {
+        "name": "Planetary Climate Repair",
+        "row": 4,
+        "prerequisites": [
+          "Planetary Ecology",
+          "Molecular Fabrication"
         ]
       },
       {
         "name": "Synthetic institutions",
         "row": 6,
         "prerequisites": [
-          "Distributed societies"
+          "Distributed societies",
+          "Postscarcity Governance"
         ]
       },
       {
         "name": "Advanced habitats",
         "row": 10,
         "prerequisites": [
-          "Matter engineering"
+          "Matter engineering",
+          "Closed life support"
         ]
       }
     ]
@@ -3623,531 +4193,6 @@
         "row": 10,
         "prerequisites": [
           "Astronomy of Atomic"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 77,
-    "era": "Digital Era",
-    "techCost": 1136,
-    "buildingCost": 2272,
-    "wonderCost": 10224,
-    "techs": [
-      {
-        "name": "Biology of Digital",
-        "row": 1,
-        "prerequisites": [
-          "Machine learning"
-        ]
-      },
-      {
-        "name": "Chemistry of Digital",
-        "row": 2,
-        "prerequisites": [
-          "Biology of Digital"
-        ]
-      },
-      {
-        "name": "Physics of Digital",
-        "row": 3,
-        "prerequisites": [
-          "Chemistry of Digital"
-        ]
-      },
-      {
-        "name": "Economy of Digital",
-        "row": 4,
-        "prerequisites": [
-          "Physics of Digital"
-        ]
-      },
-      {
-        "name": "Trade of Digital",
-        "row": 5,
-        "prerequisites": [
-          "Economy of Digital"
-        ]
-      },
-      {
-        "name": "Maritime Systems of Digital",
-        "row": 6,
-        "prerequisites": [
-          "Trade of Digital"
-        ]
-      },
-      {
-        "name": "Mining of Digital",
-        "row": 7,
-        "prerequisites": [
-          "Maritime Systems of Digital"
-        ]
-      },
-      {
-        "name": "Construction of Digital",
-        "row": 8,
-        "prerequisites": [
-          "Mining of Digital"
-        ]
-      },
-      {
-        "name": "Ecology of Digital",
-        "row": 9,
-        "prerequisites": [
-          "Construction of Digital"
-        ]
-      },
-      {
-        "name": "Cybernetics of Digital",
-        "row": 10,
-        "prerequisites": [
-          "Ecology of Digital"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 78,
-    "era": "Biotechnological Era",
-    "techCost": 1422,
-    "buildingCost": 2844,
-    "wonderCost": 12798,
-    "techs": [
-      {
-        "name": "Well-being of Biotechnological",
-        "row": 1,
-        "prerequisites": [
-          "Synthetic ecology"
-        ]
-      },
-      {
-        "name": "Happiness of Biotechnological",
-        "row": 2,
-        "prerequisites": [
-          "Well-being of Biotechnological"
-        ]
-      },
-      {
-        "name": "War Doctrine of Biotechnological",
-        "row": 3,
-        "prerequisites": [
-          "Happiness of Biotechnological"
-        ]
-      },
-      {
-        "name": "Agronomy of Biotechnological",
-        "row": 4,
-        "prerequisites": [
-          "War Doctrine of Biotechnological"
-        ]
-      },
-      {
-        "name": "Survival of Biotechnological",
-        "row": 5,
-        "prerequisites": [
-          "Agronomy of Biotechnological"
-        ]
-      },
-      {
-        "name": "Politics of Biotechnological",
-        "row": 6,
-        "prerequisites": [
-          "Survival of Biotechnological"
-        ]
-      },
-      {
-        "name": "Security of Biotechnological",
-        "row": 7,
-        "prerequisites": [
-          "Politics of Biotechnological"
-        ]
-      },
-      {
-        "name": "Arts of Biotechnological",
-        "row": 8,
-        "prerequisites": [
-          "Security of Biotechnological"
-        ]
-      },
-      {
-        "name": "Logistics of Biotechnological",
-        "row": 9,
-        "prerequisites": [
-          "Arts of Biotechnological"
-        ]
-      },
-      {
-        "name": "Tools of Biotechnological",
-        "row": 10,
-        "prerequisites": [
-          "Logistics of Biotechnological"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 79,
-    "era": "Cybernetic Era",
-    "techCost": 1776,
-    "buildingCost": 3552,
-    "wonderCost": 15984,
-    "techs": [
-      {
-        "name": "Law of Cybernetic",
-        "row": 1,
-        "prerequisites": [
-          "Integrated infrastructure"
-        ]
-      },
-      {
-        "name": "Education of Cybernetic",
-        "row": 2,
-        "prerequisites": [
-          "Law of Cybernetic"
-        ]
-      },
-      {
-        "name": "Reforestation of Cybernetic",
-        "row": 3,
-        "prerequisites": [
-          "Education of Cybernetic"
-        ]
-      },
-      {
-        "name": "Futurism of Cybernetic",
-        "row": 4,
-        "prerequisites": [
-          "Reforestation of Cybernetic"
-        ]
-      },
-      {
-        "name": "Artificial Intelligence of Cybernetic",
-        "row": 5,
-        "prerequisites": [
-          "Futurism of Cybernetic"
-        ]
-      },
-      {
-        "name": "Android Engineering of Cybernetic",
-        "row": 6,
-        "prerequisites": [
-          "Artificial Intelligence of Cybernetic"
-        ]
-      },
-      {
-        "name": "Android Factions of Cybernetic",
-        "row": 7,
-        "prerequisites": [
-          "Android Engineering of Cybernetic"
-        ]
-      },
-      {
-        "name": "Culture of Cybernetic",
-        "row": 8,
-        "prerequisites": [
-          "Android Factions of Cybernetic"
-        ]
-      },
-      {
-        "name": "Religion of Cybernetic",
-        "row": 9,
-        "prerequisites": [
-          "Culture of Cybernetic"
-        ]
-      },
-      {
-        "name": "Spaceflight of Cybernetic",
-        "row": 10,
-        "prerequisites": [
-          "Religion of Cybernetic"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 80,
-    "era": "Space Era",
-    "techCost": 2220,
-    "buildingCost": 4440,
-    "wonderCost": 19980,
-    "techs": [
-      {
-        "name": "Astronomy of Space",
-        "row": 1,
-        "prerequisites": [
-          "Space habitats"
-        ]
-      },
-      {
-        "name": "Medicine of Space",
-        "row": 2,
-        "prerequisites": [
-          "Astronomy of Space"
-        ]
-      },
-      {
-        "name": "Biology of Space",
-        "row": 3,
-        "prerequisites": [
-          "Medicine of Space"
-        ]
-      },
-      {
-        "name": "Chemistry of Space",
-        "row": 4,
-        "prerequisites": [
-          "Biology of Space"
-        ]
-      },
-      {
-        "name": "Physics of Space",
-        "row": 5,
-        "prerequisites": [
-          "Chemistry of Space"
-        ]
-      },
-      {
-        "name": "Economy of Space",
-        "row": 6,
-        "prerequisites": [
-          "Physics of Space"
-        ]
-      },
-      {
-        "name": "Trade of Space",
-        "row": 7,
-        "prerequisites": [
-          "Economy of Space"
-        ]
-      },
-      {
-        "name": "Maritime Systems of Space",
-        "row": 8,
-        "prerequisites": [
-          "Trade of Space"
-        ]
-      },
-      {
-        "name": "Mining of Space",
-        "row": 9,
-        "prerequisites": [
-          "Maritime Systems of Space"
-        ]
-      },
-      {
-        "name": "Construction of Space",
-        "row": 10,
-        "prerequisites": [
-          "Mining of Space"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 81,
-    "era": "Interstellar Era",
-    "techCost": 2776,
-    "buildingCost": 5552,
-    "wonderCost": 24984,
-    "techs": [
-      {
-        "name": "Ecology of Interstellar",
-        "row": 1,
-        "prerequisites": [
-          "Deep space habitats"
-        ]
-      },
-      {
-        "name": "Cybernetics of Interstellar",
-        "row": 2,
-        "prerequisites": [
-          "Ecology of Interstellar"
-        ]
-      },
-      {
-        "name": "Well-being of Interstellar",
-        "row": 3,
-        "prerequisites": [
-          "Cybernetics of Interstellar"
-        ]
-      },
-      {
-        "name": "Happiness of Interstellar",
-        "row": 4,
-        "prerequisites": [
-          "Well-being of Interstellar"
-        ]
-      },
-      {
-        "name": "War Doctrine of Interstellar",
-        "row": 5,
-        "prerequisites": [
-          "Happiness of Interstellar"
-        ]
-      },
-      {
-        "name": "Agronomy of Interstellar",
-        "row": 6,
-        "prerequisites": [
-          "War Doctrine of Interstellar"
-        ]
-      },
-      {
-        "name": "Survival of Interstellar",
-        "row": 7,
-        "prerequisites": [
-          "Agronomy of Interstellar"
-        ]
-      },
-      {
-        "name": "Politics of Interstellar",
-        "row": 8,
-        "prerequisites": [
-          "Survival of Interstellar"
-        ]
-      },
-      {
-        "name": "Security of Interstellar",
-        "row": 9,
-        "prerequisites": [
-          "Politics of Interstellar"
-        ]
-      },
-      {
-        "name": "Arts of Interstellar",
-        "row": 10,
-        "prerequisites": [
-          "Security of Interstellar"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 82,
-    "era": "Transhumanist Era",
-    "techCost": 3470,
-    "buildingCost": 6940,
-    "wonderCost": 31230,
-    "techs": [
-      {
-        "name": "Logistics of Transhumanist",
-        "row": 1,
-        "prerequisites": [
-          "Postscarcity logistics"
-        ]
-      },
-      {
-        "name": "Tools of Transhumanist",
-        "row": 2,
-        "prerequisites": [
-          "Logistics of Transhumanist"
-        ]
-      },
-      {
-        "name": "Law of Transhumanist",
-        "row": 3,
-        "prerequisites": [
-          "Tools of Transhumanist"
-        ]
-      },
-      {
-        "name": "Education of Transhumanist",
-        "row": 4,
-        "prerequisites": [
-          "Law of Transhumanist"
-        ]
-      },
-      {
-        "name": "Reforestation of Transhumanist",
-        "row": 5,
-        "prerequisites": [
-          "Education of Transhumanist"
-        ]
-      },
-      {
-        "name": "Futurism of Transhumanist",
-        "row": 6,
-        "prerequisites": [
-          "Reforestation of Transhumanist"
-        ]
-      },
-      {
-        "name": "Artificial Intelligence of Transhumanist",
-        "row": 7,
-        "prerequisites": [
-          "Futurism of Transhumanist"
-        ]
-      },
-      {
-        "name": "Android Engineering of Transhumanist",
-        "row": 8,
-        "prerequisites": [
-          "Artificial Intelligence of Transhumanist"
-        ]
-      },
-      {
-        "name": "Android Factions of Transhumanist",
-        "row": 9,
-        "prerequisites": [
-          "Android Engineering of Transhumanist"
-        ]
-      },
-      {
-        "name": "Culture of Transhumanist",
-        "row": 10,
-        "prerequisites": [
-          "Android Factions of Transhumanist"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 83,
-    "era": "Posthuman Era",
-    "techCost": 4336,
-    "buildingCost": 8672,
-    "wonderCost": 39024,
-    "techs": [
-      {
-        "name": "Religion of Posthuman",
-        "row": 1,
-        "prerequisites": [
-          "Advanced habitats"
-        ]
-      },
-      {
-        "name": "Spaceflight of Posthuman",
-        "row": 2,
-        "prerequisites": [
-          "Religion of Posthuman"
-        ]
-      },
-      {
-        "name": "Astronomy of Posthuman",
-        "row": 3,
-        "prerequisites": [
-          "Spaceflight of Posthuman"
-        ]
-      },
-      {
-        "name": "Medicine of Posthuman",
-        "row": 4,
-        "prerequisites": [
-          "Astronomy of Posthuman"
-        ]
-      },
-      {
-        "name": "Biology of Posthuman",
-        "row": 5,
-        "prerequisites": [
-          "Medicine of Posthuman"
-        ]
-      },
-      {
-        "name": "Chemistry of Posthuman",
-        "row": 6,
-        "prerequisites": [
-          "Biology of Posthuman"
         ]
       }
     ]
