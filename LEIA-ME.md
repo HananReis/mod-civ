@@ -1,6 +1,6 @@
 # UNICIV — Evolution of Civilizations
 
-## Versão 0.4.4
+## Versão 0.4.5
 
 Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 432 pesquisas, 200 recursos, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. Materiais consumidos por edifícios e melhorias estão marcados como recursos armazenáveis. A base Gods & Kings fornece os demais objetos e as regras nativas.
 
@@ -31,6 +31,10 @@ As 216 pesquisas adicionadas foram integradas às colunas históricas corretas, 
 Agora todas as 432 pesquisas têm um resultado de jogo: tecnologias que já liberam unidades, construções, melhorias ou recursos mantêm esses efeitos; pesquisas sem um desbloqueio ou efeito próprio concedem um bônus único de Ciência, Cultura ou Ouro ao serem concluídas. O valor aumenta conforme o custo tecnológico, com limite para evitar desequilíbrio.
 
 No início padrão, na Era Ancestral, cada civilização começa com um Colonizador e sem unidade militar gratuita. As configurações de início das eras posteriores permanecem inalteradas.
+
+A progressão tecnológica agora tem uma única raiz inicial e marcos entre as eras: os ramos de uma era precisam ser concluídos para liberar a passagem à próxima, e **Future Tech** só fica disponível depois de todas as outras 431 pesquisas. A tecnologia Globalization foi reposicionada na Era Digital para corrigir uma ligação que apontava para uma coluna posterior.
+
+Limitação do Unciv: o painel de pesquisas continua mostrando os nomes das tecnologias futuras, embora não permita pesquisá-las antes dos pré-requisitos. O formato de mod não oferece uma opção de criação de mundo para ocultar/revelar esses nós; adicionar esse modo de mistério exige uma mudança no código-fonte do jogo.
 
 ## Produção automática das cidades
 

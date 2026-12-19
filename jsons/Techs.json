@@ -55,7 +55,10 @@
       },
       {
         "name": "Seasonal gathering",
-        "row": 6
+        "row": 6,
+        "prerequisites": [
+          "Ancestral knowledge"
+        ]
       },
       {
         "name": "Clan Councils",
@@ -69,7 +72,10 @@
       },
       {
         "name": "Shelter making",
-        "row": 10
+        "row": 10,
+        "prerequisites": [
+          "Ancestral knowledge"
+        ]
       }
     ]
   },
@@ -143,7 +149,12 @@
         "row": 7,
         "prerequisites": [
           "Primitive Toolmaking",
-          "Stone shaping"
+          "Stone shaping",
+          "Communal Hunting",
+          "Food Preservation",
+          "Ritual Practices",
+          "Seasonal Calendars",
+          "Shared Territories"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -170,7 +181,8 @@
         "row": 1,
         "prerequisites": [
           "Primitive Toolmaking",
-          "Stone shaping"
+          "Stone shaping",
+          "Seasonal migration"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -180,7 +192,8 @@
         "name": "Controlled fire",
         "row": 2,
         "prerequisites": [
-          "Stone shaping"
+          "Stone shaping",
+          "Seasonal migration"
         ]
       },
       {
@@ -188,7 +201,8 @@
         "row": 3,
         "prerequisites": [
           "Foraging Routes",
-          "Primitive Toolmaking"
+          "Primitive Toolmaking",
+          "Seasonal migration"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -220,7 +234,8 @@
         "name": "Rock shelters",
         "row": 6,
         "prerequisites": [
-          "Stone shaping"
+          "Stone shaping",
+          "Seasonal migration"
         ]
       },
       {
@@ -238,7 +253,8 @@
         "name": "Seasonal migration",
         "row": 10,
         "prerequisites": [
-          "Stone shaping"
+          "Stone shaping",
+          "Animal Tracking"
         ]
       }
     ]
@@ -313,7 +329,13 @@
         "row": 7,
         "prerequisites": [
           "Hide Clothing",
-          "Rock shelters"
+          "Rock shelters",
+          "Cave Cartography",
+          "Collective gathering",
+          "Fire Management",
+          "Spearfishing",
+          "Stone Spearheads",
+          "Wildlife Tracking"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -341,7 +363,8 @@
         "quote": "'Where tillage begins, other arts follow. The farmers therefore are the founders of human civilization.' - Daniel Webster",
         "uniques": [],
         "prerequisites": [
-          "Bone working"
+          "Bone working",
+          "Seasonal Camps"
         ]
       }
     ]
@@ -368,7 +391,8 @@
         "name": "Cultivation practices",
         "row": 2,
         "prerequisites": [
-          "Bone working"
+          "Bone working",
+          "Agriculture"
         ]
       },
       {
@@ -408,7 +432,8 @@
         "name": "Seed selection",
         "row": 6,
         "prerequisites": [
-          "Bone working"
+          "Bone working",
+          "Agriculture"
         ]
       },
       {
@@ -426,7 +451,8 @@
         "name": "Animal tending",
         "row": 10,
         "prerequisites": [
-          "Bone working"
+          "Bone working",
+          "Agriculture"
         ]
       }
     ]
@@ -511,7 +537,15 @@
         "name": "Fiber weaving",
         "row": 10,
         "prerequisites": [
-          "Animal tending"
+          "Animal tending",
+          "Ceramic Storage",
+          "Draft Animal Husbandry",
+          "Ground stone tools",
+          "Permanent homes",
+          "Plant Medicine",
+          "Rural Land Tenure",
+          "Terraced Farming",
+          "Wetland Cultivation"
         ]
       }
     ]
@@ -528,7 +562,8 @@
         "row": 2,
         "prerequisites": [
           "Agriculture",
-          "Ground stone tools"
+          "Ground stone tools",
+          "Fiber weaving"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -540,7 +575,8 @@
         "row": 5,
         "prerequisites": [
           "Agriculture",
-          "Ground stone tools"
+          "Ground stone tools",
+          "Pottery"
         ],
         "quote": "'Thou shalt not muzzle the ox when he treadeth out the corn.' - Bible Deuteronomy 25:4"
       },
@@ -549,7 +585,8 @@
         "row": 7,
         "prerequisites": [
           "Agriculture",
-          "Ground stone tools"
+          "Ground stone tools",
+          "Pottery"
         ],
         "uniques": [
           "[-50]% weight to this choice for AI decisions"
@@ -561,7 +598,8 @@
         "row": 9,
         "prerequisites": [
           "Agriculture",
-          "Ground stone tools"
+          "Ground stone tools",
+          "Pottery"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -582,7 +620,8 @@
         "row": 1,
         "prerequisites": [
           "Draft Animal Husbandry",
-          "Agriculture"
+          "Agriculture",
+          "Pottery"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -592,7 +631,8 @@
         "name": "Village organization",
         "row": 2,
         "prerequisites": [
-          "Ground stone tools"
+          "Ground stone tools",
+          "Pottery"
         ]
       },
       {
@@ -600,7 +640,8 @@
         "row": 3,
         "prerequisites": [
           "Irrigation Canals",
-          "Rural Land Tenure"
+          "Rural Land Tenure",
+          "Pottery"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -632,7 +673,8 @@
         "name": "Pottery kilns",
         "row": 6,
         "prerequisites": [
-          "Ground stone tools"
+          "Ground stone tools",
+          "Pottery"
         ]
       },
       {
@@ -640,7 +682,8 @@
         "row": 7,
         "prerequisites": [
           "Irrigation Canals",
-          "Terraced Farming"
+          "Terraced Farming",
+          "Pottery"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -650,7 +693,8 @@
         "name": "Water channels",
         "row": 10,
         "prerequisites": [
-          "Ground stone tools"
+          "Ground stone tools",
+          "Pottery"
         ]
       }
     ]
@@ -735,7 +779,17 @@
         "name": "Village councils",
         "row": 10,
         "prerequisites": [
-          "Water channels"
+          "Water channels",
+          "Archery",
+          "Food storage",
+          "Local exchange",
+          "Mining",
+          "Municipal Wells",
+          "Ox-Pulled Plows",
+          "Potter Workshops",
+          "Public Granaries",
+          "Trade Tokens",
+          "Village Charters"
         ]
       }
     ]
@@ -752,7 +806,8 @@
         "row": 1,
         "prerequisites": [
           "Brick Kilns",
-          "Mining"
+          "Mining",
+          "Craft specialization"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -762,7 +817,8 @@
         "name": "Copper working",
         "row": 2,
         "prerequisites": [
-          "Food storage"
+          "Food storage",
+          "Craft specialization"
         ]
       },
       {
@@ -770,7 +826,8 @@
         "row": 3,
         "prerequisites": [
           "Canal Surveying",
-          "Mining"
+          "Mining",
+          "Craft specialization"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -781,7 +838,8 @@
         "row": 4,
         "prerequisites": [
           "Market Weights",
-          "Mining"
+          "Mining",
+          "Craft specialization"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -792,7 +850,8 @@
         "row": 5,
         "prerequisites": [
           "Water channels",
-          "Pottery"
+          "Pottery",
+          "Craft specialization"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -802,7 +861,8 @@
         "name": "Ore prospecting",
         "row": 6,
         "prerequisites": [
-          "Food storage"
+          "Food storage",
+          "Craft specialization"
         ]
       },
       {
@@ -810,7 +870,8 @@
         "row": 7,
         "prerequisites": [
           "Village Charters",
-          "Pottery"
+          "Pottery",
+          "Craft specialization"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -820,7 +881,8 @@
         "name": "Craft specialization",
         "row": 10,
         "prerequisites": [
-          "Food storage"
+          "Food storage",
+          "Village councils"
         ]
       }
     ]
@@ -903,7 +965,8 @@
         "row": 8,
         "prerequisites": [
           "Trade Tokens",
-          "Village Charters"
+          "Village Charters",
+          "Craft specialization"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -913,7 +976,17 @@
         "name": "Counting tokens",
         "row": 10,
         "prerequisites": [
-          "Craft specialization"
+          "Craft specialization",
+          "Artisan Apprenticeships",
+          "Copper Toolmaking",
+          "Ledger Keeping",
+          "Metal Trade Networks",
+          "Ore Roasting",
+          "Standardized Weights",
+          "Stone foundations",
+          "Trade routes",
+          "Water-Powered Workshops",
+          "Woodworking"
         ]
       }
     ]
@@ -930,7 +1003,8 @@
         "row": 1,
         "prerequisites": [
           "Pottery",
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -942,7 +1016,8 @@
         "row": 2,
         "prerequisites": [
           "Pottery",
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -954,7 +1029,8 @@
         "row": 3,
         "prerequisites": [
           "Pottery",
-          "Stone foundations"
+          "Stone foundations",
+          "Counting tokens"
         ],
         "uniques": [
           "Enables establishment of embassies <Civilopedia link [Tutorials/Embassies]>"
@@ -966,7 +1042,8 @@
         "row": 5,
         "prerequisites": [
           "Animal Husbandry",
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -979,7 +1056,8 @@
         "prerequisites": [
           "Animal Husbandry",
           "Archery",
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -991,7 +1069,8 @@
         "row": 9,
         "prerequisites": [
           "Mining",
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ],
         "quote": "'How happy are those whose walls already rise!' - Virgil"
       },
@@ -1000,7 +1079,8 @@
         "row": 10,
         "prerequisites": [
           "Mining",
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ],
         "uniques": [
           "[+50]% weight to this choice for AI decisions"
@@ -1031,7 +1111,8 @@
         "name": "Urban administration",
         "row": 2,
         "prerequisites": [
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ]
       },
       {
@@ -1071,7 +1152,8 @@
         "name": "Bronze casting",
         "row": 6,
         "prerequisites": [
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ]
       },
       {
@@ -1079,7 +1161,8 @@
         "row": 7,
         "prerequisites": [
           "Metal Trade Networks",
-          "Trade routes"
+          "Trade routes",
+          "Writing"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -1097,7 +1180,8 @@
         "name": "Scribal schools",
         "row": 10,
         "prerequisites": [
-          "Stone foundations"
+          "Stone foundations",
+          "Writing"
         ]
       }
     ]
@@ -1182,7 +1266,19 @@
         "name": "City temples",
         "row": 10,
         "prerequisites": [
-          "Scribal schools"
+          "Scribal schools",
+          "Brickmaking",
+          "Bronze Armor",
+          "Calendar",
+          "Chariot Engineering",
+          "Irrigation networks",
+          "Long-Distance Caravans",
+          "Maritime Law",
+          "Merchant contracts",
+          "Royal Bureaucracy",
+          "Siegecraft",
+          "Trapping",
+          "Treaty Diplomacy"
         ]
       }
     ]
@@ -1200,7 +1296,8 @@
         "row": 1,
         "prerequisites": [
           "Sailing",
-          "Irrigation networks"
+          "Irrigation networks",
+          "Horseback Riding"
         ],
         "uniques": [
           "Enables embarkation for land units"
@@ -1213,7 +1310,8 @@
         "prerequisites": [
           "Trapping",
           "The Wheel",
-          "Irrigation networks"
+          "Irrigation networks",
+          "City temples"
         ],
         "uniques": [
           "[+50]% weight to this choice for AI decisions"
@@ -1225,7 +1323,8 @@
         "row": 7,
         "prerequisites": [
           "The Wheel",
-          "Irrigation networks"
+          "Irrigation networks",
+          "Horseback Riding"
         ],
         "quote": "'Mathematics is the gate and key to the sciences.' - Roger Bacon"
       },
@@ -1235,7 +1334,8 @@
         "prerequisites": [
           "Masonry",
           "The Wheel",
-          "Irrigation networks"
+          "Irrigation networks",
+          "Horseback Riding"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -1256,7 +1356,8 @@
         "row": 1,
         "prerequisites": [
           "Bronze casting",
-          "Bronze Working"
+          "Bronze Working",
+          "Horseback Riding"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -1266,7 +1367,8 @@
         "name": "Iron working",
         "row": 2,
         "prerequisites": [
-          "Irrigation networks"
+          "Irrigation networks",
+          "Horseback Riding"
         ]
       },
       {
@@ -1285,7 +1387,8 @@
         "row": 4,
         "prerequisites": [
           "Siegecraft",
-          "Urban administration"
+          "Urban administration",
+          "Horseback Riding"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -1296,7 +1399,8 @@
         "row": 5,
         "prerequisites": [
           "Copper Toolmaking",
-          "Ore Roasting"
+          "Ore Roasting",
+          "Horseback Riding"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -1306,7 +1410,8 @@
         "name": "Regional roads",
         "row": 6,
         "prerequisites": [
-          "Irrigation networks"
+          "Irrigation networks",
+          "Horseback Riding"
         ]
       },
       {
@@ -1324,7 +1429,8 @@
         "name": "Agricultural terraces",
         "row": 10,
         "prerequisites": [
-          "Irrigation networks"
+          "Irrigation networks",
+          "Horseback Riding"
         ]
       }
     ]
@@ -1381,7 +1487,8 @@
         "row": 5,
         "prerequisites": [
           "Water channels",
-          "Irrigation networks"
+          "Irrigation networks",
+          "Horseback Riding"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -1409,7 +1516,17 @@
         "name": "Urban fortifications",
         "row": 10,
         "prerequisites": [
-          "Agricultural terraces"
+          "Agricultural terraces",
+          "Alphabetic writing",
+          "Bloomery Furnaces",
+          "Civil Engineering",
+          "Construction",
+          "Mathematics",
+          "Military Logistics",
+          "Military Roads",
+          "Public Waterworks",
+          "Surveyor Corps",
+          "Tax records"
         ]
       }
     ]
@@ -1427,7 +1544,8 @@
         "prerequisites": [
           "Writing",
           "Calendar",
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Urban fortifications"
         ],
         "quote": "'There is only one good, knowledge, and one evil, ignorance.' - Socrates"
       },
@@ -1436,7 +1554,8 @@
         "row": 3,
         "prerequisites": [
           "Writing",
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Philosophy"
         ],
         "quote": "'What is drama but life with the dull bits cut out.' - Alfred Hitchcock"
       },
@@ -1445,7 +1564,8 @@
         "row": 7,
         "prerequisites": [
           "Mathematics",
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Philosophy"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -1458,7 +1578,8 @@
         "prerequisites": [
           "Mathematics",
           "Construction",
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Philosophy"
         ],
         "uniques": [
           "Roads connect tiles across rivers <Civilopedia link [Terrain/River]>",
@@ -1471,7 +1592,8 @@
         "row": 10,
         "prerequisites": [
           "Bronze Working",
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Philosophy"
         ],
         "uniques": [
           "[-50]% weight to this choice for AI decisions"
@@ -1492,7 +1614,8 @@
         "row": 1,
         "prerequisites": [
           "Mathematics",
-          "Ledger Keeping"
+          "Ledger Keeping",
+          "Philosophy"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -1502,7 +1625,8 @@
         "name": "Classical scholarship",
         "row": 2,
         "prerequisites": [
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Philosophy"
         ]
       },
       {
@@ -1532,7 +1656,8 @@
         "row": 5,
         "prerequisites": [
           "Public Waterworks",
-          "Plant Medicine"
+          "Plant Medicine",
+          "Philosophy"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -1542,7 +1667,8 @@
         "name": "Formal logic",
         "row": 6,
         "prerequisites": [
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Philosophy"
         ]
       },
       {
@@ -1550,7 +1676,8 @@
         "row": 7,
         "prerequisites": [
           "Sailing",
-          "Surveyor Corps"
+          "Surveyor Corps",
+          "Philosophy"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -1560,7 +1687,8 @@
         "name": "Public assemblies",
         "row": 10,
         "prerequisites": [
-          "Alphabetic writing"
+          "Alphabetic writing",
+          "Philosophy"
         ]
       }
     ]
@@ -1595,7 +1723,8 @@
         "row": 3,
         "prerequisites": [
           "Writing",
-          "Scribal schools"
+          "Scribal schools",
+          "Philosophy"
         ],
         "uniques": [
           "Gain [2]-[2] [Culture]"
@@ -1645,7 +1774,18 @@
         "name": "Geographical surveys",
         "row": 10,
         "prerequisites": [
-          "Public assemblies"
+          "Public assemblies",
+          "Civic Archives",
+          "Classical Medicine",
+          "Classical Shipbuilding",
+          "Coinage Standards",
+          "Engineering",
+          "Euclidean Geometry",
+          "Iron Working",
+          "Republican Institutions",
+          "Road Administration",
+          "Theater Architecture",
+          "Water engineering"
         ]
       }
     ]
@@ -1663,7 +1803,8 @@
         "prerequisites": [
           "Philosophy",
           "Drama and Poetry",
-          "Civil law"
+          "Civil law",
+          "Guilds"
         ],
         "quote": "'Three things are necessary for the salvation of man: to know what he ought to believe; to know what he ought to desire; and to know what he ought to do' - St. Thomas Aquinas"
       },
@@ -1674,7 +1815,8 @@
           "Currency",
           "Horseback Riding",
           "Drama and Poetry",
-          "Civil law"
+          "Civil law",
+          "Guilds"
         ],
         "uniques": [
           "Enables Open Borders agreements <Civilopedia link [Tutorials/Open Borders]>",
@@ -1687,7 +1829,8 @@
         "row": 7,
         "prerequisites": [
           "Currency",
-          "Civil law"
+          "Civil law",
+          "Geographical surveys"
         ],
         "uniques": [
           "Enables conversion of city production to [Gold]"
@@ -1700,7 +1843,8 @@
         "prerequisites": [
           "Engineering",
           "Iron Working",
-          "Civil law"
+          "Civil law",
+          "Guilds"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -1810,7 +1954,8 @@
         "name": "Medieval institutions",
         "row": 2,
         "prerequisites": [
-          "Civil law"
+          "Civil law",
+          "Guilds"
         ]
       },
       {
@@ -1829,7 +1974,8 @@
         "row": 4,
         "prerequisites": [
           "Engineering",
-          "The Wheel"
+          "The Wheel",
+          "Guilds"
         ],
         "uniques": [
           "Gain [2]-[2] [Science]"
@@ -1850,7 +1996,8 @@
         "name": "Guild workshops",
         "row": 6,
         "prerequisites": [
-          "Civil law"
+          "Civil law",
+          "Guilds"
         ]
       },
       {
@@ -1868,7 +2015,8 @@
         "name": "Monastic learning",
         "row": 10,
         "prerequisites": [
-          "Civil law"
+          "Civil law",
+          "Guilds"
         ]
       }
     ]
@@ -1961,7 +2109,21 @@
         "name": "Municipal charters",
         "row": 10,
         "prerequisites": [
-          "Monastic learning"
+          "Monastic learning",
+          "Agronomy",
+          "Banking Houses",
+          "Compass",
+          "Feudal Land Tenure",
+          "Guild Apprenticeship",
+          "Heavy Cavalry",
+          "Medical Hospitals",
+          "Monastic Scriptoria",
+          "Physics",
+          "Regional markets",
+          "Siege Engines",
+          "Steel",
+          "University Curricula",
+          "Watermill Mechanics"
         ]
       }
     ]
@@ -1984,7 +2146,8 @@
         "prerequisites": [
           "Compass",
           "Education",
-          "Crop rotation"
+          "Crop rotation",
+          "Banking"
         ],
         "quote": "'Joyfully to the breeze royal Odysseus spread his sail, and with his rudder skillfully he steered.' - Homer"
       },
@@ -1993,7 +2156,8 @@
         "row": 4,
         "prerequisites": [
           "Education",
-          "Crop rotation"
+          "Crop rotation",
+          "Banking"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2006,7 +2170,8 @@
         "prerequisites": [
           "Chivalry",
           "Education",
-          "Crop rotation"
+          "Crop rotation",
+          "Municipal charters"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2020,7 +2185,8 @@
           "Machinery",
           "Physics",
           "Chivalry",
-          "Crop rotation"
+          "Crop rotation",
+          "Banking"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2033,7 +2199,8 @@
         "prerequisites": [
           "Physics",
           "Steel",
-          "Crop rotation"
+          "Crop rotation",
+          "Banking"
         ],
         "uniques": [
           "[-50]% weight to this choice for AI decisions"
@@ -2054,7 +2221,8 @@
         "row": 1,
         "prerequisites": [
           "Sailing",
-          "Compass"
+          "Compass",
+          "Banking"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -2064,7 +2232,8 @@
         "name": "Oceanic navigation",
         "row": 2,
         "prerequisites": [
-          "Crop rotation"
+          "Crop rotation",
+          "Banking"
         ]
       },
       {
@@ -2104,7 +2273,8 @@
         "name": "Cartography workshops",
         "row": 6,
         "prerequisites": [
-          "Crop rotation"
+          "Crop rotation",
+          "Banking"
         ]
       },
       {
@@ -2112,7 +2282,8 @@
         "row": 7,
         "prerequisites": [
           "Guild Apprenticeship",
-          "Compass"
+          "Compass",
+          "Banking"
         ],
         "uniques": [
           "Gain [2]-[2] [Gold]"
@@ -2122,7 +2293,8 @@
         "name": "Marine insurance",
         "row": 10,
         "prerequisites": [
-          "Crop rotation"
+          "Crop rotation",
+          "Banking"
         ]
       }
     ]
@@ -2207,7 +2379,18 @@
         "name": "Astronomical tables",
         "row": 10,
         "prerequisites": [
-          "Marine insurance"
+          "Marine insurance",
+          "Acoustics",
+          "Colonial Logistics",
+          "Diplomatic Embassies",
+          "Global Trade Finance",
+          "Naval Gunnery",
+          "Oceanic Shipyards",
+          "Overseas commerce",
+          "Portolan Navigation",
+          "Printed Commerce",
+          "Printing networks",
+          "Transoceanic Agriculture"
         ]
       }
     ]
@@ -2224,7 +2407,8 @@
         "row": 2,
         "prerequisites": [
           "Astronomy",
-          "Overseas commerce"
+          "Overseas commerce",
+          "Metallurgy"
         ],
         "quote": "'The winds and the waves are always on the side of the ablest navigators.' - Edward Gibbon"
       },
@@ -2234,7 +2418,8 @@
         "prerequisites": [
           "Acoustics",
           "Banking",
-          "Overseas commerce"
+          "Overseas commerce",
+          "Metallurgy"
         ],
         "quote": "'Architecture begins where engineering ends.' - Walter Gropius"
       },
@@ -2244,7 +2429,8 @@
         "prerequisites": [
           "Banking",
           "Printing Press",
-          "Overseas commerce"
+          "Overseas commerce",
+          "Metallurgy"
         ],
         "uniques": [
           "[+50]% weight to this choice for AI decisions"
@@ -2257,7 +2443,8 @@
         "prerequisites": [
           "Printing Press",
           "Gunpowder",
-          "Overseas commerce"
+          "Overseas commerce",
+          "Astronomical tables"
         ],
         "uniques": [
           "[-50]% weight to this choice for AI decisions"
@@ -2269,7 +2456,8 @@
         "row": 10,
         "prerequisites": [
           "Gunpowder",
-          "Overseas commerce"
+          "Overseas commerce",
+          "Metallurgy"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2300,7 +2488,8 @@
         "name": "Early modern administration",
         "row": 2,
         "prerequisites": [
-          "Overseas commerce"
+          "Overseas commerce",
+          "Metallurgy"
         ]
       },
       {
@@ -2330,7 +2519,8 @@
         "row": 5,
         "prerequisites": [
           "Legion Organization",
-          "Royal Bureaucracy"
+          "Royal Bureaucracy",
+          "Metallurgy"
         ],
         "uniques": [
           "Gain [3]-[3] [Science]"
@@ -2340,7 +2530,8 @@
         "name": "Public treasuries",
         "row": 6,
         "prerequisites": [
-          "Overseas commerce"
+          "Overseas commerce",
+          "Metallurgy"
         ]
       },
       {
@@ -2348,7 +2539,8 @@
         "row": 7,
         "prerequisites": [
           "Road Administration",
-          "Banking"
+          "Banking",
+          "Metallurgy"
         ],
         "uniques": [
           "Gain [3]-[3] [Culture]"
@@ -2358,7 +2550,8 @@
         "name": "State logistics",
         "row": 10,
         "prerequisites": [
-          "Overseas commerce"
+          "Overseas commerce",
+          "Metallurgy"
         ]
       }
     ]
@@ -2404,7 +2597,8 @@
         "row": 4,
         "prerequisites": [
           "Naval Gunnery",
-          "Maritime Law"
+          "Maritime Law",
+          "Metallurgy"
         ],
         "uniques": [
           "Gain [3]-[3] [Science]"
@@ -2415,7 +2609,8 @@
         "row": 5,
         "prerequisites": [
           "Public assemblies",
-          "Royal Bureaucracy"
+          "Royal Bureaucracy",
+          "Metallurgy"
         ],
         "uniques": [
           "Gain [3]-[3] [Culture]"
@@ -2443,7 +2638,19 @@
         "name": "Commercial exchanges",
         "row": 10,
         "prerequisites": [
-          "State logistics"
+          "State logistics",
+          "Ballistic Calculations",
+          "Bastion Fortifications",
+          "Canal engineering",
+          "Chemistry",
+          "Economics",
+          "Experimental science",
+          "Flintlock Mechanisms",
+          "Naval Broadside Tactics",
+          "Navigation",
+          "Professional Armies",
+          "Public Postal Service",
+          "State Censuses"
         ]
       }
     ]
@@ -2461,7 +2668,8 @@
         "prerequisites": [
           "Navigation",
           "Architecture",
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ],
         "uniques": [
           "[+50]% weight to this choice for AI decisions"
@@ -2474,7 +2682,8 @@
         "prerequisites": [
           "Architecture",
           "Economics",
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2486,7 +2695,8 @@
         "row": 6,
         "prerequisites": [
           "Economics",
-          "Experimental science"
+          "Experimental science",
+          "Commercial exchanges"
         ],
         "uniques": [
           "[+50]% weight to this choice for AI decisions"
@@ -2499,7 +2709,8 @@
         "prerequisites": [
           "Economics",
           "Metallurgy",
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ],
         "uniques": [
           "[-50]% weight to this choice for AI decisions"
@@ -2512,7 +2723,8 @@
         "prerequisites": [
           "Metallurgy",
           "Chemistry",
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ],
         "quote": "'Wars may be fought with weapons, but they are won by men. It is the spirit of the men who follow and of the man who leads that gains the victory.' - George S. Patton"
       },
@@ -2521,7 +2733,8 @@
         "row": 10,
         "prerequisites": [
           "Chemistry",
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2552,7 +2765,8 @@
         "name": "Mechanized production",
         "row": 2,
         "prerequisites": [
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ]
       },
       {
@@ -2592,7 +2806,8 @@
         "name": "Factory organization",
         "row": 6,
         "prerequisites": [
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ]
       },
       {
@@ -2610,7 +2825,8 @@
         "name": "Rail transport",
         "row": 10,
         "prerequisites": [
-          "Experimental science"
+          "Experimental science",
+          "Industrialization"
         ]
       }
     ]
@@ -2703,7 +2919,22 @@
         "name": "Public sanitation",
         "row": 10,
         "prerequisites": [
-          "Rail transport"
+          "Rail transport",
+          "Archaeology",
+          "Compulsory Education",
+          "Concrete engineering",
+          "Fertilizer",
+          "Labor Organization",
+          "Mechanical Telegraphy",
+          "Military Science",
+          "Precision Machine Tools",
+          "Public Works Engineering",
+          "Railway Signaling",
+          "Rifling",
+          "Scientific Theory",
+          "Steam logistics",
+          "Textile Mechanization",
+          "Urban Housing Standards"
         ]
       }
     ]
@@ -2721,7 +2952,8 @@
         "prerequisites": [
           "Archaeology",
           "Scientific Theory",
-          "Industrial chemistry"
+          "Industrial chemistry",
+          "Electricity"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2733,7 +2965,8 @@
         "row": 3,
         "prerequisites": [
           "Scientific Theory",
-          "Industrial chemistry"
+          "Industrial chemistry",
+          "Public sanitation"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2750,7 +2983,8 @@
           "Industrialization",
           "Scientific Theory",
           "Rifling",
-          "Industrial chemistry"
+          "Industrial chemistry",
+          "Electricity"
         ],
         "quote": "'The nations of the West hope that by means of steam communication all the world will become as one family.' - Townsend Harris"
       },
@@ -2760,7 +2994,8 @@
         "prerequisites": [
           "Fertilizer",
           "Military Science",
-          "Industrial chemistry"
+          "Industrial chemistry",
+          "Electricity"
         ],
         "quote": "'As soon as men decide that all means are permitted to fight an evil, then their good becomes indistinguishable from the evil that they set out to destroy.' - Christopher Dawson"
       }
@@ -2788,7 +3023,8 @@
         "name": "Electrical networks",
         "row": 2,
         "prerequisites": [
-          "Industrial chemistry"
+          "Industrial chemistry",
+          "Electricity"
         ]
       },
       {
@@ -2828,7 +3064,8 @@
         "name": "Power distribution",
         "row": 6,
         "prerequisites": [
-          "Industrial chemistry"
+          "Industrial chemistry",
+          "Electricity"
         ]
       },
       {
@@ -2846,7 +3083,8 @@
         "name": "Telegraph networks",
         "row": 10,
         "prerequisites": [
-          "Industrial chemistry"
+          "Industrial chemistry",
+          "Electricity"
         ]
       }
     ]
@@ -2931,7 +3169,19 @@
         "name": "Technical institutes",
         "row": 10,
         "prerequisites": [
-          "Telegraph networks"
+          "Telegraph networks",
+          "Alternating Current",
+          "Dynamite",
+          "Electric Lighting Systems",
+          "Electric manufacturing",
+          "Grid Storage",
+          "Mass Communication",
+          "Medical Imaging",
+          "Public Transit Networks",
+          "Steam Power",
+          "Telephone Exchanges",
+          "Urban lighting",
+          "Wireless Telegraphy"
         ]
       }
     ]
@@ -2949,7 +3199,8 @@
         "prerequisites": [
           "Biology",
           "Electricity",
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Flight"
         ],
         "uniques": [
           "[-75]% weight to this choice for AI decisions"
@@ -2961,7 +3212,8 @@
         "row": 3,
         "prerequisites": [
           "Electricity",
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Flight"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2974,7 +3226,8 @@
         "prerequisites": [
           "Electricity",
           "Steam Power",
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Flight"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -2986,7 +3239,8 @@
         "row": 6,
         "prerequisites": [
           "Steam Power",
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Technical institutes"
         ],
         "quote": "'Aeronautics was neither an industry nor a science. It was a miracle.' - Igor Sikorsky"
       },
@@ -2996,7 +3250,8 @@
         "prerequisites": [
           "Steam Power",
           "Dynamite",
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Flight"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -3076,7 +3331,8 @@
         "name": "Modern infrastructure",
         "row": 2,
         "prerequisites": [
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Flight"
         ]
       },
       {
@@ -3095,7 +3351,8 @@
         "row": 4,
         "prerequisites": [
           "Biology",
-          "Public Health"
+          "Public Health",
+          "Flight"
         ],
         "uniques": [
           "Gain [5]-[5] [Science]"
@@ -3116,7 +3373,8 @@
         "name": "Mass transit",
         "row": 6,
         "prerequisites": [
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Flight"
         ]
       },
       {
@@ -3134,7 +3392,8 @@
         "name": "Clinical medicine",
         "row": 10,
         "prerequisites": [
-          "Electric manufacturing"
+          "Electric manufacturing",
+          "Flight"
         ]
       }
     ]
@@ -3209,7 +3468,8 @@
         "row": 7,
         "prerequisites": [
           "Mass Production",
-          "Urban Housing Standards"
+          "Urban Housing Standards",
+          "Flight"
         ],
         "uniques": [
           "Gain [5]-[5] [Gold]"
@@ -3219,7 +3479,18 @@
         "name": "Public education",
         "row": 10,
         "prerequisites": [
-          "Clinical medicine"
+          "Clinical medicine",
+          "Aerial Surveying",
+          "Ballistics",
+          "Broadcast networks",
+          "Civil Aviation",
+          "Electronics Manufacturing",
+          "Industrial standards",
+          "Modern Logistics",
+          "Public Housing",
+          "Refrigeration",
+          "Synthetic Materials",
+          "Vaccination Programs"
         ]
       }
     ]
@@ -3237,7 +3508,8 @@
         "prerequisites": [
           "Plastics",
           "Refrigeration",
-          "Broadcast networks"
+          "Broadcast networks",
+          "Radar"
         ],
         "quote": "'In nothing do men more nearly approach the gods than in giving health to men.' - Cicero"
       },
@@ -3247,7 +3519,8 @@
         "prerequisites": [
           "Plastics",
           "Electronics",
-          "Broadcast networks"
+          "Broadcast networks",
+          "Radar"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -3260,7 +3533,8 @@
         "prerequisites": [
           "Ballistics",
           "Electronics",
-          "Broadcast networks"
+          "Broadcast networks",
+          "Public education"
         ],
         "uniques": [
           "[+100]% weight to this choice for AI decisions"
@@ -3273,7 +3547,8 @@
         "prerequisites": [
           "Ballistics",
           "Combustion",
-          "Broadcast networks"
+          "Broadcast networks",
+          "Radar"
         ],
         "quote": "'The root of the evil is not the construction of new, more dreadful weapons. It is the spirit of conquest.' - Ludwig von Mises"
       }
@@ -3348,7 +3623,8 @@
         "name": "Atomic research",
         "row": 2,
         "prerequisites": [
-          "Broadcast networks"
+          "Broadcast networks",
+          "Radar"
         ]
       },
       {
@@ -3388,7 +3664,8 @@
         "name": "Civil nuclear energy",
         "row": 6,
         "prerequisites": [
-          "Broadcast networks"
+          "Broadcast networks",
+          "Radar"
         ]
       },
       {
@@ -3406,7 +3683,8 @@
         "name": "Orbital observation",
         "row": 10,
         "prerequisites": [
-          "Broadcast networks"
+          "Broadcast networks",
+          "Radar"
         ],
         "uniques": [
           "Gain [7]-[7] [Science]"
@@ -3500,7 +3778,16 @@
         "name": "Systems engineering",
         "row": 10,
         "prerequisites": [
-          "Orbital observation"
+          "Orbital observation",
+          "Advanced materials",
+          "Civil Defense Planning",
+          "Computerized Control Systems",
+          "Ecology",
+          "Nuclear Medicine",
+          "Radiological monitoring",
+          "Reactor Waste Management",
+          "Remote Sensing",
+          "Space Suit Engineering"
         ],
         "uniques": [
           "Gain [7]-[7] [Science]"
@@ -3520,7 +3807,8 @@
         "row": 2,
         "prerequisites": [
           "Ecology",
-          "Advanced materials"
+          "Advanced materials",
+          "Systems engineering"
         ],
         "quote": "'The more we elaborate our means of communication, the less we communicate.' - J.B. Priestly"
       },
@@ -3530,7 +3818,8 @@
         "prerequisites": [
           "Ecology",
           "Nuclear Fission",
-          "Advanced materials"
+          "Advanced materials",
+          "Telecommunications"
         ],
         "quote": "'All men can see these tactics whereby I conquer, but what none can see is the strategy out of which victory is evolved.' - Sun Tzu"
       },
@@ -3540,7 +3829,8 @@
         "prerequisites": [
           "Nuclear Fission",
           "Rocketry",
-          "Advanced materials"
+          "Advanced materials",
+          "Telecommunications"
         ],
         "quote": "'Our scientific power has outrun our spiritual power, we have guided missiles and misguided men.' – Martin Luther King Jr."
       },
@@ -3549,7 +3839,8 @@
         "row": 6,
         "prerequisites": [
           "Rocketry",
-          "Advanced materials"
+          "Advanced materials",
+          "Telecommunications"
         ],
         "uniques": [
           "Reveals the entire map",
@@ -3563,7 +3854,8 @@
         "prerequisites": [
           "Rocketry",
           "Computers",
-          "Advanced materials"
+          "Advanced materials",
+          "Telecommunications"
         ],
         "quote": "'1. A robot may not injure a human being or, through inaction, allow a human being to come to harm. 2. A robot must obey any orders given to it by human beings, except when such orders would conflict with the First Law. 3. A robot must protect its own existence as long as such protection does not conflict with the First or Second Law.' - Isaac Asimov"
       },
@@ -3572,7 +3864,8 @@
         "row": 8,
         "prerequisites": [
           "Computers",
-          "Advanced materials"
+          "Advanced materials",
+          "Telecommunications"
         ],
         "uniques": [
           "[-100]% weight to this choice for AI decisions"
@@ -3604,7 +3897,8 @@
         "row": 2,
         "prerequisites": [
           "Computers",
-          "Advanced materials"
+          "Advanced materials",
+          "Telecommunications"
         ]
       },
       {
@@ -3634,7 +3928,8 @@
         "row": 5,
         "prerequisites": [
           "Computers",
-          "Advanced materials"
+          "Advanced materials",
+          "Telecommunications"
         ],
         "uniques": [
           "Gain [9]-[9] [Culture]"
@@ -3757,11 +4052,32 @@
         ]
       },
       {
+        "name": "Globalization",
+        "row": 9,
+        "prerequisites": [
+          "Telecommunications",
+          "Industrial automation"
+        ],
+        "uniques": [
+          "[-100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The new electronic interdependence recreates the world in the image of a global village.' - Marshall McLuhan"
+      },
+      {
         "name": "Machine learning",
         "row": 10,
         "prerequisites": [
           "Distributed computing",
-          "Information services"
+          "Information services",
+          "AI Governance",
+          "Advanced Ballistics",
+          "Autonomous Logistics",
+          "Climate Informatics",
+          "Digital Health Systems",
+          "Digital Public Services",
+          "Digital commerce",
+          "Lasers",
+          "Mobile Tactics"
         ],
         "uniques": [
           "Gain [9]-[9] [Gold]"
@@ -3777,25 +4093,14 @@
     "wonderCost": 1988,
     "techs": [
       {
-        "name": "Globalization",
-        "row": 2,
-        "prerequisites": [
-          "Telecommunications",
-          "Industrial automation"
-        ],
-        "uniques": [
-          "[-100]% weight to this choice for AI decisions"
-        ],
-        "quote": "'The new electronic interdependence recreates the world in the image of a global village.' - Marshall McLuhan"
-      },
-      {
         "name": "Particle Physics",
         "row": 3,
         "prerequisites": [
           "Telecommunications",
           "Mobile Tactics",
           "Advanced Ballistics",
-          "Industrial automation"
+          "Industrial automation",
+          "Nanotechnology"
         ],
         "quote": "'Every particle of matter is attracted by or gravitates to every other particle of matter with a force inversely proportional to the squares of their distances.' - Isaac Newton"
       },
@@ -3806,7 +4111,8 @@
           "Advanced Ballistics",
           "Satellites",
           "Robotics",
-          "Industrial automation"
+          "Industrial automation",
+          "Nanotechnology"
         ],
         "uniques": [
           "[-100]% weight to this choice for AI decisions"
@@ -3818,7 +4124,8 @@
         "row": 7,
         "prerequisites": [
           "Robotics",
-          "Industrial automation"
+          "Industrial automation",
+          "Machine learning"
         ],
         "quote": "'The impact of nanotechnology is expected to exceed the impact that the electronics revolution has had on our lives.' - Richard Schwartz"
       },
@@ -3828,7 +4135,8 @@
         "prerequisites": [
           "Robotics",
           "Lasers",
-          "Industrial automation"
+          "Industrial automation",
+          "Nanotechnology"
         ],
         "uniques": [
           "[-100]% weight to this choice for AI decisions"
@@ -3849,7 +4157,8 @@
         "row": 1,
         "prerequisites": [
           "Machine learning",
-          "Globalization"
+          "Globalization",
+          "Nanotechnology"
         ],
         "uniques": [
           "Gain [11]-[11] [Science]"
@@ -3860,7 +4169,8 @@
         "row": 2,
         "prerequisites": [
           "Globalization",
-          "Machine learning"
+          "Machine learning",
+          "Nanotechnology"
         ]
       },
       {
@@ -3890,7 +4200,8 @@
         "row": 5,
         "prerequisites": [
           "Globalization",
-          "Climate Informatics"
+          "Climate Informatics",
+          "Nanotechnology"
         ],
         "uniques": [
           "Gain [11]-[11] [Gold]"
@@ -3901,7 +4212,8 @@
         "row": 6,
         "prerequisites": [
           "Globalization",
-          "Machine learning"
+          "Machine learning",
+          "Nanotechnology"
         ]
       },
       {
@@ -4013,7 +4325,19 @@
         "name": "Synthetic ecology",
         "row": 10,
         "prerequisites": [
-          "Genomic medicine"
+          "Genomic medicine",
+          "Biodiversity monitoring",
+          "Biological manufacturing",
+          "Biotechnology Ethics",
+          "Disease Surveillance",
+          "Gene Editing",
+          "Nuclear Fusion",
+          "Particle Physics",
+          "Precision Agriculture",
+          "Precision Medicine",
+          "Regenerative Medicine",
+          "Stealth",
+          "Synthetic Biology"
         ],
         "uniques": [
           "Gain [11]-[11] [Science]"
@@ -4033,7 +4357,8 @@
         "row": 1,
         "prerequisites": [
           "Industrial automation",
-          "Robotics"
+          "Robotics",
+          "Synthetic ecology"
         ],
         "uniques": [
           "Gain [13]-[13] [Science]"
@@ -4044,7 +4369,8 @@
         "row": 2,
         "prerequisites": [
           "Biological manufacturing",
-          "Machine learning"
+          "Machine learning",
+          "Autonomous Systems"
         ]
       },
       {
@@ -4052,7 +4378,8 @@
         "row": 3,
         "prerequisites": [
           "Cellular medicine",
-          "Machine learning"
+          "Machine learning",
+          "Autonomous Systems"
         ],
         "uniques": [
           "Gain [13]-[13] [Gold]"
@@ -4063,7 +4390,8 @@
         "row": 4,
         "prerequisites": [
           "Cybersecurity",
-          "AI Governance"
+          "AI Governance",
+          "Autonomous Systems"
         ],
         "uniques": [
           "Gain [13]-[13] [Science]"
@@ -4074,7 +4402,8 @@
         "row": 5,
         "prerequisites": [
           "Synthetic Biology",
-          "Robotics"
+          "Robotics",
+          "Autonomous Systems"
         ],
         "uniques": [
           "Gain [13]-[13] [Science]"
@@ -4085,7 +4414,8 @@
         "row": 6,
         "prerequisites": [
           "Biological manufacturing",
-          "Robotics"
+          "Robotics",
+          "Autonomous Systems"
         ]
       },
       {
@@ -4093,7 +4423,8 @@
         "row": 7,
         "prerequisites": [
           "AI Governance",
-          "Biotechnology Ethics"
+          "Biotechnology Ethics",
+          "Autonomous Systems"
         ],
         "uniques": [
           "Gain [13]-[13] [Science]"
@@ -4104,7 +4435,8 @@
         "row": 10,
         "prerequisites": [
           "Cellular medicine",
-          "Machine learning"
+          "Machine learning",
+          "Autonomous Systems"
         ],
         "uniques": [
           "Gain [13]-[13] [Science]"
@@ -4201,7 +4533,14 @@
         "row": 10,
         "prerequisites": [
           "Cybernetic integration",
-          "Digital Public Services"
+          "Digital Public Services",
+          "AI Infrastructure",
+          "Advanced computation",
+          "Android Civic Institutions",
+          "Android Engineering",
+          "Android Safety Architecture",
+          "Autonomous industry",
+          "Robotic Manufacturing"
         ],
         "uniques": [
           "Gain [13]-[13] [Gold]"
@@ -4221,7 +4560,8 @@
         "row": 1,
         "prerequisites": [
           "Satellites",
-          "Advanced computation"
+          "Advanced computation",
+          "Space logistics"
         ],
         "uniques": [
           "Gain [17]-[17] [Culture]"
@@ -4240,7 +4580,8 @@
         "row": 3,
         "prerequisites": [
           "Orbital observation",
-          "Satellites"
+          "Satellites",
+          "Space logistics"
         ],
         "uniques": [
           "Gain [17]-[17] [Science]"
@@ -4251,7 +4592,8 @@
         "row": 4,
         "prerequisites": [
           "Autonomous Systems",
-          "Satellites"
+          "Satellites",
+          "Space logistics"
         ],
         "uniques": [
           "Gain [17]-[17] [Science]"
@@ -4262,7 +4604,8 @@
         "row": 5,
         "prerequisites": [
           "Cybersecurity Automation",
-          "Satellites"
+          "Satellites",
+          "Space logistics"
         ],
         "uniques": [
           "Gain [17]-[17] [Science]"
@@ -4273,7 +4616,8 @@
         "row": 6,
         "prerequisites": [
           "Advanced computation",
-          "Cybernetic integration"
+          "Cybernetic integration",
+          "Space logistics"
         ]
       },
       {
@@ -4281,7 +4625,8 @@
         "row": 7,
         "prerequisites": [
           "Satellites",
-          "AI Infrastructure"
+          "AI Infrastructure",
+          "Space logistics"
         ],
         "uniques": [
           "Gain [17]-[17] [Science]"
@@ -4292,7 +4637,8 @@
         "row": 10,
         "prerequisites": [
           "Robotics",
-          "Orbital observation"
+          "Orbital observation",
+          "Space logistics"
         ],
         "uniques": [
           "Gain [17]-[17] [Science]"
@@ -4389,7 +4735,17 @@
         "row": 10,
         "prerequisites": [
           "Space logistics",
-          "Orbital manufacturing"
+          "Orbital manufacturing",
+          "Asteroid Mining",
+          "Closed life support",
+          "Lunar Settlements",
+          "Orbital Communications",
+          "Orbital Security",
+          "Planetary Ecology",
+          "Planetary research",
+          "Space Agriculture",
+          "Space Medicine",
+          "Space Traffic Control"
         ],
         "uniques": [
           "Gain [17]-[17] [Science]"
@@ -4409,7 +4765,8 @@
         "row": 1,
         "prerequisites": [
           "Nuclear Fusion",
-          "Space habitats"
+          "Space habitats",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Science]"
@@ -4428,7 +4785,8 @@
         "row": 3,
         "prerequisites": [
           "Lasers",
-          "Orbital Communications"
+          "Orbital Communications",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Gold]"
@@ -4439,7 +4797,8 @@
         "row": 4,
         "prerequisites": [
           "Planetary Mapping",
-          "Space Traffic Control"
+          "Space Traffic Control",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Gold]"
@@ -4450,7 +4809,8 @@
         "row": 5,
         "prerequisites": [
           "Robotics",
-          "Asteroid Mining"
+          "Asteroid Mining",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Science]"
@@ -4461,7 +4821,8 @@
         "row": 6,
         "prerequisites": [
           "Nuclear Fusion",
-          "Space logistics"
+          "Space logistics",
+          "Interstellar planning"
         ]
       },
       {
@@ -4469,7 +4830,8 @@
         "row": 7,
         "prerequisites": [
           "Orbital Communications",
-          "Advanced computation"
+          "Advanced computation",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Culture]"
@@ -4480,7 +4842,8 @@
         "row": 10,
         "prerequisites": [
           "Planetary research",
-          "Satellites"
+          "Satellites",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Science]"
@@ -4500,7 +4863,8 @@
         "row": 1,
         "prerequisites": [
           "Space habitats",
-          "Closed life support"
+          "Closed life support",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Gold]"
@@ -4544,7 +4908,8 @@
         "row": 5,
         "prerequisites": [
           "Synthetic Biology",
-          "Planetary Ecology"
+          "Planetary Ecology",
+          "Interstellar planning"
         ],
         "uniques": [
           "Gain [21]-[21] [Science]"
@@ -4577,7 +4942,20 @@
         "row": 10,
         "prerequisites": [
           "Space habitats",
-          "Closed life support"
+          "Closed life support",
+          "Interstellar planning",
+          "Exoplanetary Biology",
+          "Fusion Propulsion",
+          "Generation Ships",
+          "Interstellar Communications",
+          "Interstellar Governance",
+          "Interstellar Navigation",
+          "Interstellar archives",
+          "Laser-Sail Navigation",
+          "Megastructure engineering",
+          "Self-Replicating Probes",
+          "Stellar Resource Extraction",
+          "Stellar observation"
         ],
         "uniques": [
           "Gain [21]-[21] [Science]"
@@ -4597,7 +4975,8 @@
         "row": 1,
         "prerequisites": [
           "Gene Editing",
-          "Genomic medicine"
+          "Genomic medicine",
+          "Digital personhood"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4608,7 +4987,8 @@
         "row": 2,
         "prerequisites": [
           "Genomic medicine",
-          "Neural interfaces"
+          "Neural interfaces",
+          "Digital personhood"
         ]
       },
       {
@@ -4616,7 +4996,8 @@
         "row": 3,
         "prerequisites": [
           "Human-Machine Interfaces",
-          "Regenerative Medicine"
+          "Regenerative Medicine",
+          "Digital personhood"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4627,7 +5008,8 @@
         "row": 4,
         "prerequisites": [
           "Synthetic Biology",
-          "Genomic medicine"
+          "Genomic medicine",
+          "Digital personhood"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4638,7 +5020,8 @@
         "row": 5,
         "prerequisites": [
           "AI Accountability",
-          "Digital Public Services"
+          "Digital Public Services",
+          "Digital personhood"
         ],
         "uniques": [
           "Gain [25]-[25] [Culture]"
@@ -4649,7 +5032,8 @@
         "row": 6,
         "prerequisites": [
           "AI Governance",
-          "Digital Identity"
+          "Digital Identity",
+          "Deep space habitats"
         ]
       },
       {
@@ -4657,7 +5041,8 @@
         "row": 7,
         "prerequisites": [
           "Gene Editing",
-          "Regenerative Medicine"
+          "Regenerative Medicine",
+          "Digital personhood"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4668,7 +5053,8 @@
         "row": 10,
         "prerequisites": [
           "Synthetic Biology",
-          "Biological manufacturing"
+          "Biological manufacturing",
+          "Digital personhood"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4732,7 +5118,8 @@
         "row": 5,
         "prerequisites": [
           "Autonomous industry",
-          "Robotic Manufacturing"
+          "Robotic Manufacturing",
+          "Digital personhood"
         ],
         "uniques": [
           "Gain [25]-[25] [Gold]"
@@ -4765,7 +5152,19 @@
         "row": 10,
         "prerequisites": [
           "Autonomous industry",
-          "Advanced computation"
+          "Advanced computation",
+          "Digital personhood",
+          "Adaptive Physiology",
+          "Artificial Organs",
+          "Augmentation Ethics",
+          "Brain-Computer Symbiosis",
+          "Cognitive networks",
+          "Digital Consciousness",
+          "Digital Rights Frameworks",
+          "Genetic Enhancement",
+          "Mind interfaces",
+          "Postscarcity Manufacturing",
+          "Synthetic Species"
         ],
         "uniques": [
           "Gain [25]-[25] [Gold]"
@@ -4781,41 +5180,12 @@
     "wonderCost": 4176,
     "techs": [
       {
-        "name": "Future Tech",
-        "row": 5,
-        "prerequisites": [
-          "Globalization",
-          "Particle Physics",
-          "Nuclear Fusion",
-          "Nanotechnology",
-          "Stealth",
-          "Mind interfaces"
-        ],
-        "uniques": [
-          "Can be continually researched"
-        ],
-        "quote": "'I think we agree, the past is over.' - George W. Bush",
-        "civilopediaText": [
-          {
-            "text": "Who knows what the future holds?"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 60,
-    "era": "Posthuman Era",
-    "techCost": 2168,
-    "buildingCost": 1544,
-    "wonderCost": 4176,
-    "techs": [
-      {
         "name": "Artificial Consciousness Architectures",
         "row": 1,
         "prerequisites": [
           "Digital Consciousness",
-          "Cognitive networks"
+          "Cognitive networks",
+          "Posthuman synthesis"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4826,7 +5196,8 @@
         "row": 2,
         "prerequisites": [
           "Digital Consciousness",
-          "Artificial organisms"
+          "Artificial organisms",
+          "Postscarcity logistics"
         ]
       },
       {
@@ -4834,7 +5205,8 @@
         "row": 3,
         "prerequisites": [
           "Postscarcity logistics",
-          "Android Civic Institutions"
+          "Android Civic Institutions",
+          "Posthuman synthesis"
         ],
         "uniques": [
           "Gain [25]-[25] [Culture]"
@@ -4845,7 +5217,8 @@
         "row": 4,
         "prerequisites": [
           "Nanotechnology",
-          "Advanced computation"
+          "Advanced computation",
+          "Posthuman synthesis"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4856,7 +5229,8 @@
         "row": 6,
         "prerequisites": [
           "Digital personhood",
-          "Interstellar archives"
+          "Interstellar archives",
+          "Posthuman synthesis"
         ]
       },
       {
@@ -4864,7 +5238,8 @@
         "row": 10,
         "prerequisites": [
           "Nanotechnology",
-          "Megastructure engineering"
+          "Megastructure engineering",
+          "Posthuman synthesis"
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
@@ -4873,7 +5248,7 @@
     ]
   },
   {
-    "columnNumber": 61,
+    "columnNumber": 60,
     "era": "Posthuman Era",
     "techCost": 2168,
     "buildingCost": 1544,
@@ -4944,6 +5319,44 @@
         ],
         "uniques": [
           "Gain [25]-[25] [Science]"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 61,
+    "era": "Posthuman Era",
+    "techCost": 2168,
+    "buildingCost": 1544,
+    "wonderCost": 4176,
+    "techs": [
+      {
+        "name": "Future Tech",
+        "row": 10,
+        "prerequisites": [
+          "Globalization",
+          "Particle Physics",
+          "Nuclear Fusion",
+          "Nanotechnology",
+          "Stealth",
+          "Mind interfaces",
+          "Posthuman synthesis",
+          "Advanced habitats",
+          "Artificial Consciousness Architectures",
+          "Interstellar Migration Networks",
+          "Planetary Climate Repair",
+          "Planetary restoration",
+          "Posthuman Culture",
+          "Synthetic institutions"
+        ],
+        "uniques": [
+          "Can be continually researched"
+        ],
+        "quote": "'I think we agree, the past is over.' - George W. Bush",
+        "civilopediaText": [
+          {
+            "text": "Who knows what the future holds?"
+          }
         ]
       }
     ]
