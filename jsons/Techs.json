@@ -11,6 +11,9 @@
         "row": 1,
         "prerequisites": [
           "Seasonal gathering"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -25,6 +28,9 @@
         "row": 3,
         "prerequisites": [
           "Seasonal gathering"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -32,6 +38,9 @@
         "row": 4,
         "prerequisites": [
           "Ancestral knowledge"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -39,6 +48,9 @@
         "row": 5,
         "prerequisites": [
           "Ancestral knowledge"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -50,6 +62,9 @@
         "row": 7,
         "prerequisites": [
           "Ancestral knowledge"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -71,6 +86,9 @@
         "prerequisites": [
           "Foraging Routes",
           "Oral traditions"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -86,6 +104,9 @@
         "prerequisites": [
           "Foraging Routes",
           "Primitive Toolmaking"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -94,6 +115,9 @@
         "prerequisites": [
           "Clan Councils",
           "Kinship networks"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -102,6 +126,9 @@
         "prerequisites": [
           "Medicinal Plants",
           "Oral traditions"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -117,6 +144,9 @@
         "prerequisites": [
           "Primitive Toolmaking",
           "Stone shaping"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -141,6 +171,9 @@
         "prerequisites": [
           "Primitive Toolmaking",
           "Stone shaping"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -156,6 +189,9 @@
         "prerequisites": [
           "Foraging Routes",
           "Primitive Toolmaking"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -164,6 +200,9 @@
         "prerequisites": [
           "Food Preservation",
           "Seasonal migration"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -172,6 +211,9 @@
         "prerequisites": [
           "Controlled fire",
           "Food Preservation"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -187,6 +229,9 @@
         "prerequisites": [
           "Communal Hunting",
           "Seasonal migration"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -211,6 +256,9 @@
         "prerequisites": [
           "Bone Harpoons",
           "Seasonal migration"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -226,6 +274,9 @@
         "prerequisites": [
           "Flint Knapping",
           "Bone working"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -234,6 +285,9 @@
         "prerequisites": [
           "Animal Tracking",
           "Cave art"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -242,6 +296,9 @@
         "prerequisites": [
           "Animal Tracking",
           "Cooperative Hunting"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -257,6 +314,9 @@
         "prerequisites": [
           "Hide Clothing",
           "Rock shelters"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -299,6 +359,9 @@
         "prerequisites": [
           "Seasonal Camps",
           "Agriculture"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -314,6 +377,9 @@
         "prerequisites": [
           "Cooperative Hunting",
           "Agriculture"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -322,6 +388,9 @@
         "prerequisites": [
           "Crop Domestication",
           "Seasonal Calendars"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -330,6 +399,9 @@
         "prerequisites": [
           "Food Preservation",
           "Crop Domestication"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -345,6 +417,9 @@
         "prerequisites": [
           "Medicinal Plants",
           "Crop Domestication"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -369,6 +444,9 @@
         "prerequisites": [
           "Irrigation Canals",
           "Agriculture"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -384,6 +462,9 @@
         "prerequisites": [
           "Irrigation Canals",
           "Crop Domestication"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -392,6 +473,9 @@
         "prerequisites": [
           "Herd Management",
           "Animal tending"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -400,6 +484,9 @@
         "prerequisites": [
           "Granary Construction",
           "Bone working"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -415,6 +502,9 @@
         "prerequisites": [
           "Crop Domestication",
           "Clan Councils"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -493,6 +583,9 @@
         "prerequisites": [
           "Draft Animal Husbandry",
           "Agriculture"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -508,6 +601,9 @@
         "prerequisites": [
           "Irrigation Canals",
           "Rural Land Tenure"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -516,6 +612,9 @@
         "prerequisites": [
           "Pottery",
           "Ceramic Storage"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -524,6 +623,9 @@
         "prerequisites": [
           "Rural Land Tenure",
           "Animal Husbandry"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -539,6 +641,9 @@
         "prerequisites": [
           "Irrigation Canals",
           "Terraced Farming"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -563,6 +668,9 @@
         "prerequisites": [
           "Brick Kilns",
           "Granary Construction"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -578,6 +686,9 @@
         "prerequisites": [
           "Rural Land Tenure",
           "Village organization"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -586,6 +697,9 @@
         "prerequisites": [
           "Brick Kilns",
           "Ceramic Storage"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -594,6 +708,9 @@
         "prerequisites": [
           "Market Weights",
           "Rural Land Tenure"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -609,6 +726,9 @@
         "prerequisites": [
           "Canal Surveying",
           "Irrigation Dikes"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -633,6 +753,9 @@
         "prerequisites": [
           "Brick Kilns",
           "Mining"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -648,6 +771,9 @@
         "prerequisites": [
           "Canal Surveying",
           "Mining"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -656,6 +782,9 @@
         "prerequisites": [
           "Market Weights",
           "Mining"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -664,6 +793,9 @@
         "prerequisites": [
           "Water channels",
           "Pottery"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -679,6 +811,9 @@
         "prerequisites": [
           "Village Charters",
           "Pottery"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -703,6 +838,9 @@
         "prerequisites": [
           "Copper Smelting",
           "Flint Knapping"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -718,6 +856,9 @@
         "prerequisites": [
           "Copper Smelting",
           "Craft specialization"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -734,6 +875,9 @@
         "prerequisites": [
           "Mineral Assaying",
           "Market Weights"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -749,6 +893,9 @@
         "prerequisites": [
           "Foundry Furnaces",
           "Local exchange"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -757,6 +904,9 @@
         "prerequisites": [
           "Trade Tokens",
           "Village Charters"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -872,6 +1022,9 @@
         "prerequisites": [
           "Copper Smelting",
           "Bronze Working"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -887,6 +1040,9 @@
         "prerequisites": [
           "Ox-Pulled Plows",
           "The Wheel"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -895,6 +1051,9 @@
         "prerequisites": [
           "Writing",
           "Ledger Keeping"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -903,6 +1062,9 @@
         "prerequisites": [
           "Sailing",
           "Water channels"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -918,6 +1080,9 @@
         "prerequisites": [
           "Metal Trade Networks",
           "Trade routes"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -950,6 +1115,9 @@
         "prerequisites": [
           "Bronze Weaponry",
           "Masonry"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -965,6 +1133,9 @@
         "prerequisites": [
           "Urban administration",
           "Writing"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -973,6 +1144,9 @@
         "prerequisites": [
           "Harbor Construction",
           "Writing"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -981,6 +1155,9 @@
         "prerequisites": [
           "Bronze Weaponry",
           "Foundry Furnaces"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -996,6 +1173,9 @@
         "prerequisites": [
           "Urban administration",
           "Cuneiform Accounting"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1077,6 +1257,9 @@
         "prerequisites": [
           "Bronze casting",
           "Bronze Working"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1092,6 +1275,9 @@
         "prerequisites": [
           "Horseback Riding",
           "Chariot Engineering"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1100,6 +1286,9 @@
         "prerequisites": [
           "Siegecraft",
           "Urban administration"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1108,6 +1297,9 @@
         "prerequisites": [
           "Copper Toolmaking",
           "Ore Roasting"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1123,6 +1315,9 @@
         "prerequisites": [
           "The Wheel",
           "Fortified Outposts"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1147,6 +1342,9 @@
         "prerequisites": [
           "Cavalry Tactics",
           "Fortified Outposts"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1162,6 +1360,9 @@
         "prerequisites": [
           "Legion Organization",
           "Regional roads"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1170,6 +1371,9 @@
         "prerequisites": [
           "Iron Tools",
           "Stone foundations"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1178,6 +1382,9 @@
         "prerequisites": [
           "Water channels",
           "Irrigation networks"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1193,6 +1400,9 @@
         "prerequisites": [
           "Canal Surveying",
           "Optics"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1283,6 +1493,9 @@
         "prerequisites": [
           "Mathematics",
           "Ledger Keeping"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1298,6 +1511,9 @@
         "prerequisites": [
           "Philosophy",
           "Village councils"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1306,6 +1522,9 @@
         "prerequisites": [
           "Drama and Poetry",
           "Brick Kilns"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1314,6 +1533,9 @@
         "prerequisites": [
           "Public Waterworks",
           "Plant Medicine"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1329,6 +1551,9 @@
         "prerequisites": [
           "Sailing",
           "Surveyor Corps"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1353,6 +1578,9 @@
         "prerequisites": [
           "Legion Organization",
           "Civil law"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1368,6 +1596,9 @@
         "prerequisites": [
           "Writing",
           "Scribal schools"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1376,6 +1607,9 @@
         "prerequisites": [
           "Civic Philosophy",
           "Village Charters"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1384,6 +1618,9 @@
         "prerequisites": [
           "Currency",
           "Market Weights"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1399,6 +1636,9 @@
         "prerequisites": [
           "Public Health",
           "Plant Medicine"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1561,6 +1801,9 @@
         "prerequisites": [
           "Theology",
           "Scribal schools"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1576,6 +1819,9 @@
         "prerequisites": [
           "Education",
           "Classical scholarship"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1584,6 +1830,9 @@
         "prerequisites": [
           "Engineering",
           "The Wheel"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1592,6 +1841,9 @@
         "prerequisites": [
           "Siegecraft",
           "Machinery"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1607,6 +1859,9 @@
         "prerequisites": [
           "Guilds",
           "Craft specialization"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1631,6 +1886,9 @@
         "prerequisites": [
           "Public Health",
           "Theology"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1646,6 +1904,9 @@
         "prerequisites": [
           "Civil Service",
           "Urban administration"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1662,6 +1923,9 @@
         "prerequisites": [
           "Currency",
           "Guilds"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1677,6 +1941,9 @@
         "prerequisites": [
           "Chivalry",
           "Horseback Riding"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1685,6 +1952,9 @@
         "prerequisites": [
           "Windmill Engineering",
           "Water engineering"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1785,6 +2055,9 @@
         "prerequisites": [
           "Sailing",
           "Compass"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1800,6 +2073,9 @@
         "prerequisites": [
           "Astronomy",
           "Compass"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1808,6 +2084,9 @@
         "prerequisites": [
           "Banking",
           "Tax records"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1816,6 +2095,9 @@
         "prerequisites": [
           "Gunpowder",
           "Bronze Weaponry"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Science]"
         ]
       },
       {
@@ -1831,6 +2113,9 @@
         "prerequisites": [
           "Guild Apprenticeship",
           "Compass"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1855,6 +2140,9 @@
         "prerequisites": [
           "Banking",
           "Marine insurance"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1870,6 +2158,9 @@
         "prerequisites": [
           "Oceanic navigation",
           "Star Charts"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1878,6 +2169,9 @@
         "prerequisites": [
           "Crop rotation",
           "Caravel Construction"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1886,6 +2180,9 @@
         "prerequisites": [
           "Municipal charters",
           "Banking"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Culture]"
         ]
       },
       {
@@ -1901,6 +2198,9 @@
         "prerequisites": [
           "Printing Press",
           "Local exchange"
+        ],
+        "uniques": [
+          "Gain [2]-[2] [Gold]"
         ]
       },
       {
@@ -1991,6 +2291,9 @@
         "prerequisites": [
           "Gunpowder",
           "Metallurgy"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2006,6 +2309,9 @@
         "prerequisites": [
           "Metallurgy",
           "Siege Engines"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2014,6 +2320,9 @@
         "prerequisites": [
           "Architecture",
           "Fortified Outposts"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2022,6 +2331,9 @@
         "prerequisites": [
           "Legion Organization",
           "Royal Bureaucracy"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2037,6 +2349,9 @@
         "prerequisites": [
           "Road Administration",
           "Banking"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Culture]"
         ]
       },
       {
@@ -2061,6 +2376,9 @@
         "prerequisites": [
           "Matchlock Firearms",
           "Metallurgy"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2076,6 +2394,9 @@
         "prerequisites": [
           "Mathematics",
           "Artillery Foundries"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2084,6 +2405,9 @@
         "prerequisites": [
           "Naval Gunnery",
           "Maritime Law"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2092,6 +2416,9 @@
         "prerequisites": [
           "Public assemblies",
           "Royal Bureaucracy"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Culture]"
         ]
       },
       {
@@ -2107,6 +2434,9 @@
         "prerequisites": [
           "Postal Roads",
           "State logistics"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Culture]"
         ]
       },
       {
@@ -2213,6 +2543,9 @@
         "prerequisites": [
           "Industrialization",
           "Guild Apprenticeship"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Gold]"
         ]
       },
       {
@@ -2228,6 +2561,9 @@
         "prerequisites": [
           "Industrialization",
           "Public Health"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Gold]"
         ]
       },
       {
@@ -2236,6 +2572,9 @@
         "prerequisites": [
           "Industrialization",
           "Postal Roads"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Gold]"
         ]
       },
       {
@@ -2244,6 +2583,9 @@
         "prerequisites": [
           "Industrialization",
           "Factory organization"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Gold]"
         ]
       },
       {
@@ -2259,6 +2601,9 @@
         "prerequisites": [
           "Civil Engineering",
           "Industrialization"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2283,6 +2628,9 @@
         "prerequisites": [
           "Industrial Safety",
           "Mass Production"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Gold]"
         ]
       },
       {
@@ -2298,6 +2646,9 @@
         "prerequisites": [
           "Industrialization",
           "Printed Commerce"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Science]"
         ]
       },
       {
@@ -2314,6 +2665,9 @@
         "prerequisites": [
           "University Curricula",
           "Factory organization"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Culture]"
         ]
       },
       {
@@ -2329,6 +2683,9 @@
         "prerequisites": [
           "Industrial Safety",
           "Public treasuries"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Culture]"
         ]
       },
       {
@@ -2337,6 +2694,9 @@
         "prerequisites": [
           "Mass Production",
           "Factory organization"
+        ],
+        "uniques": [
+          "Gain [3]-[3] [Gold]"
         ]
       },
       {
@@ -2419,6 +2779,9 @@
         "prerequisites": [
           "Electricity",
           "Industrialization"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Science]"
         ]
       },
       {
@@ -2434,6 +2797,9 @@
         "prerequisites": [
           "Electricity",
           "Mechanized production"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Science]"
         ]
       },
       {
@@ -2442,6 +2808,9 @@
         "prerequisites": [
           "Electricity",
           "Mechanical Telegraphy"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Science]"
         ]
       },
       {
@@ -2450,6 +2819,9 @@
         "prerequisites": [
           "Electricity",
           "Railway Signaling"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Science]"
         ]
       },
       {
@@ -2465,6 +2837,9 @@
         "prerequisites": [
           "Electricity",
           "Mass Production"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Science]"
         ]
       },
       {
@@ -2489,6 +2864,9 @@
         "prerequisites": [
           "Telegraph networks",
           "Signal Networks"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Science]"
         ]
       },
       {
@@ -2504,6 +2882,9 @@
         "prerequisites": [
           "Power distribution",
           "Electric Motors"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Gold]"
         ]
       },
       {
@@ -2512,6 +2893,9 @@
         "prerequisites": [
           "Telegraph networks",
           "Compulsory Education"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Culture]"
         ]
       },
       {
@@ -2520,6 +2904,9 @@
         "prerequisites": [
           "Steam logistics",
           "Electric Motors"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Gold]"
         ]
       },
       {
@@ -2535,6 +2922,9 @@
         "prerequisites": [
           "Biology",
           "Electrical networks"
+        ],
+        "uniques": [
+          "Gain [4]-[4] [Science]"
         ]
       },
       {
@@ -2677,6 +3067,9 @@
         "prerequisites": [
           "Combustion",
           "Railroads"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Science]"
         ]
       },
       {
@@ -2692,6 +3085,9 @@
         "prerequisites": [
           "Flight",
           "Radio"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Gold]"
         ]
       },
       {
@@ -2700,6 +3096,9 @@
         "prerequisites": [
           "Biology",
           "Public Health"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Science]"
         ]
       },
       {
@@ -2708,6 +3107,9 @@
         "prerequisites": [
           "Plastics",
           "Industrial chemistry"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Science]"
         ]
       },
       {
@@ -2723,6 +3125,9 @@
         "prerequisites": [
           "Flight",
           "Radio"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Science]"
         ]
       },
       {
@@ -2747,6 +3152,9 @@
         "prerequisites": [
           "Antibiotic Medicine",
           "Biology"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Science]"
         ]
       },
       {
@@ -2762,6 +3170,9 @@
         "prerequisites": [
           "Aviation Navigation",
           "Flight"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Science]"
         ]
       },
       {
@@ -2770,6 +3181,9 @@
         "prerequisites": [
           "Electronics",
           "Mass Production"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Gold]"
         ]
       },
       {
@@ -2778,6 +3192,9 @@
         "prerequisites": [
           "Automotive Engineering",
           "Railroads"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Gold]"
         ]
       },
       {
@@ -2793,6 +3210,9 @@
         "prerequisites": [
           "Mass Production",
           "Urban Housing Standards"
+        ],
+        "uniques": [
+          "Gain [5]-[5] [Gold]"
         ]
       },
       {
@@ -2919,6 +3339,9 @@
         "prerequisites": [
           "Nuclear Fission",
           "Electricity"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -2934,6 +3357,9 @@
         "prerequisites": [
           "Rocketry",
           "Ballistics"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -2942,6 +3368,9 @@
         "prerequisites": [
           "Rocketry",
           "Radio"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Culture]"
         ]
       },
       {
@@ -2950,6 +3379,9 @@
         "prerequisites": [
           "Nuclear Fission",
           "Clinical medicine"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -2965,6 +3397,9 @@
         "prerequisites": [
           "Radar",
           "Rocketry"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -2972,6 +3407,9 @@
         "row": 10,
         "prerequisites": [
           "Broadcast networks"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       }
     ]
@@ -2989,6 +3427,9 @@
         "prerequisites": [
           "Jet Propulsion",
           "Pharmaceuticals"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -2996,6 +3437,9 @@
         "row": 2,
         "prerequisites": [
           "Atomic research"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -3004,6 +3448,9 @@
         "prerequisites": [
           "Nuclear Reactor Safety",
           "Civil nuclear energy"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -3012,6 +3459,9 @@
         "prerequisites": [
           "Radar",
           "Satellite Communications"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -3020,6 +3470,9 @@
         "prerequisites": [
           "Computers",
           "Electronics Manufacturing"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -3027,6 +3480,9 @@
         "row": 6,
         "prerequisites": [
           "Civil nuclear energy"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -3035,6 +3491,9 @@
         "prerequisites": [
           "Combined Arms",
           "Missile Guidance"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       },
       {
@@ -3042,6 +3501,9 @@
         "row": 10,
         "prerequisites": [
           "Orbital observation"
+        ],
+        "uniques": [
+          "Gain [7]-[7] [Science]"
         ]
       }
     ]
@@ -3132,6 +3594,9 @@
         "prerequisites": [
           "Computers",
           "Telecommunications"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Science]"
         ]
       },
       {
@@ -3148,6 +3613,9 @@
         "prerequisites": [
           "Telecommunications",
           "Advanced materials"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Culture]"
         ]
       },
       {
@@ -3156,6 +3624,9 @@
         "prerequisites": [
           "Computers",
           "Robotics"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Science]"
         ]
       },
       {
@@ -3164,6 +3635,9 @@
         "prerequisites": [
           "Computers",
           "Advanced materials"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Culture]"
         ]
       },
       {
@@ -3180,6 +3654,9 @@
         "prerequisites": [
           "Satellites",
           "Telecommunications"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Culture]"
         ]
       },
       {
@@ -3188,6 +3665,9 @@
         "prerequisites": [
           "Digital networks",
           "Telecommunications"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Science]"
         ]
       }
     ]
@@ -3205,6 +3685,9 @@
         "prerequisites": [
           "Cybersecurity",
           "Digital Identity"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Culture]"
         ]
       },
       {
@@ -3213,6 +3696,9 @@
         "prerequisites": [
           "Digital networks",
           "Robotics"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Gold]"
         ]
       },
       {
@@ -3221,6 +3707,9 @@
         "prerequisites": [
           "Public Digital Education",
           "Digital Identity"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Science]"
         ]
       },
       {
@@ -3229,6 +3718,9 @@
         "prerequisites": [
           "Distributed computing",
           "Robotics"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Gold]"
         ]
       },
       {
@@ -3237,6 +3729,9 @@
         "prerequisites": [
           "Data Science",
           "Satellites"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Science]"
         ]
       },
       {
@@ -3245,6 +3740,9 @@
         "prerequisites": [
           "Information services",
           "Globalization"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Gold]"
         ]
       },
       {
@@ -3253,6 +3751,9 @@
         "prerequisites": [
           "Digital Archives",
           "Telecommunications"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Science]"
         ]
       },
       {
@@ -3261,6 +3762,9 @@
         "prerequisites": [
           "Distributed computing",
           "Information services"
+        ],
+        "uniques": [
+          "Gain [9]-[9] [Gold]"
         ]
       }
     ]
@@ -3346,6 +3850,9 @@
         "prerequisites": [
           "Machine learning",
           "Globalization"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3362,6 +3869,9 @@
         "prerequisites": [
           "Nanotechnology",
           "Machine learning"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3370,6 +3880,9 @@
         "prerequisites": [
           "Nanotechnology",
           "Machine learning"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3378,6 +3891,9 @@
         "prerequisites": [
           "Globalization",
           "Climate Informatics"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Gold]"
         ]
       },
       {
@@ -3394,6 +3910,9 @@
         "prerequisites": [
           "Nanotechnology",
           "Globalization"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3402,6 +3921,9 @@
         "prerequisites": [
           "Biotechnology platforms",
           "Machine learning"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       }
     ]
@@ -3419,6 +3941,9 @@
         "prerequisites": [
           "Genome Sequencing",
           "Bioinformatics"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3427,6 +3952,9 @@
         "prerequisites": [
           "Biotechnology platforms",
           "Genomic medicine"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Gold]"
         ]
       },
       {
@@ -3435,6 +3963,9 @@
         "prerequisites": [
           "Bioinformatics",
           "Genomic medicine"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3443,6 +3974,9 @@
         "prerequisites": [
           "Biomedical Sensors",
           "Genome Sequencing"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3451,6 +3985,9 @@
         "prerequisites": [
           "Digital Health Systems",
           "Bioinformatics"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       },
       {
@@ -3467,6 +4004,9 @@
         "prerequisites": [
           "Digital Public Services",
           "Bioinformatics"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Culture]"
         ]
       },
       {
@@ -3474,6 +4014,9 @@
         "row": 10,
         "prerequisites": [
           "Genomic medicine"
+        ],
+        "uniques": [
+          "Gain [11]-[11] [Science]"
         ]
       }
     ]
@@ -3491,6 +4034,9 @@
         "prerequisites": [
           "Industrial automation",
           "Robotics"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       },
       {
@@ -3507,6 +4053,9 @@
         "prerequisites": [
           "Cellular medicine",
           "Machine learning"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Gold]"
         ]
       },
       {
@@ -3515,6 +4064,9 @@
         "prerequisites": [
           "Cybersecurity",
           "AI Governance"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       },
       {
@@ -3523,6 +4075,9 @@
         "prerequisites": [
           "Synthetic Biology",
           "Robotics"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       },
       {
@@ -3539,6 +4094,9 @@
         "prerequisites": [
           "AI Governance",
           "Biotechnology Ethics"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       },
       {
@@ -3547,6 +4105,9 @@
         "prerequisites": [
           "Cellular medicine",
           "Machine learning"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       }
     ]
@@ -3564,6 +4125,9 @@
         "prerequisites": [
           "Autonomous Systems",
           "Human-Machine Interfaces"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       },
       {
@@ -3572,6 +4136,9 @@
         "prerequisites": [
           "Cybernetic integration",
           "Adaptive robotics"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Gold]"
         ]
       },
       {
@@ -3580,6 +4147,9 @@
         "prerequisites": [
           "AI Accountability",
           "Digital Public Services"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Culture]"
         ]
       },
       {
@@ -3588,6 +4158,9 @@
         "prerequisites": [
           "Cybersecurity Automation",
           "Biohybrid Robotics"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       },
       {
@@ -3596,6 +4169,9 @@
         "prerequisites": [
           "Autonomous Systems",
           "AI Accountability"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Gold]"
         ]
       },
       {
@@ -3604,6 +4180,9 @@
         "prerequisites": [
           "Distributed computing",
           "Neural interfaces"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Science]"
         ]
       },
       {
@@ -3612,6 +4191,9 @@
         "prerequisites": [
           "Biohybrid Robotics",
           "Autonomous Systems"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Gold]"
         ]
       },
       {
@@ -3620,6 +4202,9 @@
         "prerequisites": [
           "Cybernetic integration",
           "Digital Public Services"
+        ],
+        "uniques": [
+          "Gain [13]-[13] [Gold]"
         ]
       }
     ]
@@ -3637,6 +4222,9 @@
         "prerequisites": [
           "Satellites",
           "Advanced computation"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Culture]"
         ]
       },
       {
@@ -3653,6 +4241,9 @@
         "prerequisites": [
           "Orbital observation",
           "Satellites"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3661,6 +4252,9 @@
         "prerequisites": [
           "Autonomous Systems",
           "Satellites"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3669,6 +4263,9 @@
         "prerequisites": [
           "Cybersecurity Automation",
           "Satellites"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3685,6 +4282,9 @@
         "prerequisites": [
           "Satellites",
           "AI Infrastructure"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3693,6 +4293,9 @@
         "prerequisites": [
           "Robotics",
           "Orbital observation"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       }
     ]
@@ -3710,6 +4313,9 @@
         "prerequisites": [
           "Space logistics",
           "Robotic Spaceflight"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3718,6 +4324,9 @@
         "prerequisites": [
           "Space logistics",
           "Synthetic ecology"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3726,6 +4335,9 @@
         "prerequisites": [
           "Asteroid surveying",
           "Robotic Spaceflight"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Gold]"
         ]
       },
       {
@@ -3734,6 +4346,9 @@
         "prerequisites": [
           "Precision Agriculture",
           "Orbital manufacturing"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Gold]"
         ]
       },
       {
@@ -3742,6 +4357,9 @@
         "prerequisites": [
           "Regenerative Medicine",
           "Orbital manufacturing"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3750,6 +4368,9 @@
         "prerequisites": [
           "Asteroid surveying",
           "Synthetic ecology"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3758,6 +4379,9 @@
         "prerequisites": [
           "Synthetic ecology",
           "Planetary Mapping"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       },
       {
@@ -3766,6 +4390,9 @@
         "prerequisites": [
           "Space logistics",
           "Orbital manufacturing"
+        ],
+        "uniques": [
+          "Gain [17]-[17] [Science]"
         ]
       }
     ]
@@ -3783,6 +4410,9 @@
         "prerequisites": [
           "Nuclear Fusion",
           "Space habitats"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Science]"
         ]
       },
       {
@@ -3799,6 +4429,9 @@
         "prerequisites": [
           "Lasers",
           "Orbital Communications"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Gold]"
         ]
       },
       {
@@ -3807,6 +4440,9 @@
         "prerequisites": [
           "Planetary Mapping",
           "Space Traffic Control"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Gold]"
         ]
       },
       {
@@ -3815,6 +4451,9 @@
         "prerequisites": [
           "Robotics",
           "Asteroid Mining"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Science]"
         ]
       },
       {
@@ -3831,6 +4470,9 @@
         "prerequisites": [
           "Orbital Communications",
           "Advanced computation"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Culture]"
         ]
       },
       {
@@ -3839,6 +4481,9 @@
         "prerequisites": [
           "Planetary research",
           "Satellites"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Science]"
         ]
       }
     ]
@@ -3856,6 +4501,9 @@
         "prerequisites": [
           "Space habitats",
           "Closed life support"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Gold]"
         ]
       },
       {
@@ -3864,6 +4512,9 @@
         "prerequisites": [
           "Interstellar planning",
           "Orbital manufacturing"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Science]"
         ]
       },
       {
@@ -3872,6 +4523,9 @@
         "prerequisites": [
           "Long-Distance Communication",
           "Digital networks"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Culture]"
         ]
       },
       {
@@ -3880,6 +4534,9 @@
         "prerequisites": [
           "Asteroid Mining",
           "Interstellar planning"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Gold]"
         ]
       },
       {
@@ -3888,6 +4545,9 @@
         "prerequisites": [
           "Synthetic Biology",
           "Planetary Ecology"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Science]"
         ]
       },
       {
@@ -3896,6 +4556,9 @@
         "prerequisites": [
           "Advanced propulsion",
           "Digital networks"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Culture]"
         ]
       },
       {
@@ -3904,6 +4567,9 @@
         "prerequisites": [
           "Digital Public Services",
           "Interstellar planning"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Culture]"
         ]
       },
       {
@@ -3912,6 +4578,9 @@
         "prerequisites": [
           "Space habitats",
           "Closed life support"
+        ],
+        "uniques": [
+          "Gain [21]-[21] [Science]"
         ]
       }
     ]
@@ -3929,6 +4598,9 @@
         "prerequisites": [
           "Gene Editing",
           "Genomic medicine"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -3945,6 +4617,9 @@
         "prerequisites": [
           "Human-Machine Interfaces",
           "Regenerative Medicine"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -3953,6 +4628,9 @@
         "prerequisites": [
           "Synthetic Biology",
           "Genomic medicine"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -3961,6 +4639,9 @@
         "prerequisites": [
           "AI Accountability",
           "Digital Public Services"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Culture]"
         ]
       },
       {
@@ -3977,6 +4658,9 @@
         "prerequisites": [
           "Gene Editing",
           "Regenerative Medicine"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -3985,6 +4669,9 @@
         "prerequisites": [
           "Synthetic Biology",
           "Biological manufacturing"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       }
     ]
@@ -4002,6 +4689,9 @@
         "prerequisites": [
           "Digital personhood",
           "Neural interfaces"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4010,6 +4700,9 @@
         "prerequisites": [
           "Human augmentation",
           "Neural interfaces"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4018,6 +4711,9 @@
         "prerequisites": [
           "Neural Prosthetics",
           "Human-Machine Interfaces"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4026,6 +4722,9 @@
         "prerequisites": [
           "Artificial organisms",
           "Synthetic Biology"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4034,6 +4733,9 @@
         "prerequisites": [
           "Autonomous industry",
           "Robotic Manufacturing"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Gold]"
         ]
       },
       {
@@ -4042,6 +4744,9 @@
         "prerequisites": [
           "Digital personhood",
           "Machine learning"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4050,6 +4755,9 @@
         "prerequisites": [
           "Digital personhood",
           "Android Civic Institutions"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Culture]"
         ]
       },
       {
@@ -4058,6 +4766,9 @@
         "prerequisites": [
           "Autonomous industry",
           "Advanced computation"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Gold]"
         ]
       }
     ]
@@ -4105,6 +4816,9 @@
         "prerequisites": [
           "Digital Consciousness",
           "Cognitive networks"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4121,6 +4835,9 @@
         "prerequisites": [
           "Postscarcity logistics",
           "Android Civic Institutions"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Culture]"
         ]
       },
       {
@@ -4129,6 +4846,9 @@
         "prerequisites": [
           "Nanotechnology",
           "Advanced computation"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4145,6 +4865,9 @@
         "prerequisites": [
           "Nanotechnology",
           "Megastructure engineering"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       }
     ]
@@ -4162,6 +4885,9 @@
         "prerequisites": [
           "Posthuman synthesis",
           "Digital Rights Frameworks"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Culture]"
         ]
       },
       {
@@ -4171,6 +4897,9 @@
           "Synthetic ecology",
           "Planetary Ecology",
           "Posthuman synthesis"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4179,6 +4908,9 @@
         "prerequisites": [
           "Distributed societies",
           "Generation Ships"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Culture]"
         ]
       },
       {
@@ -4187,6 +4919,9 @@
         "prerequisites": [
           "Planetary Ecology",
           "Molecular Fabrication"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       },
       {
@@ -4195,6 +4930,9 @@
         "prerequisites": [
           "Distributed societies",
           "Postscarcity Governance"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Culture]"
         ]
       },
       {
@@ -4203,6 +4941,9 @@
         "prerequisites": [
           "Matter engineering",
           "Closed life support"
+        ],
+        "uniques": [
+          "Gain [25]-[25] [Science]"
         ]
       }
     ]

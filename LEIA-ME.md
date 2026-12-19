@@ -1,6 +1,6 @@
 # UNICIV — Evolution of Civilizations
 
-## Versão 0.4.3
+## Versão 0.4.4
 
 Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 432 pesquisas, 200 recursos, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. Materiais consumidos por edifícios e melhorias estão marcados como recursos armazenáveis. A base Gods & Kings fornece os demais objetos e as regras nativas.
 
@@ -27,6 +27,10 @@ Nesta versão foram adicionados 150 recursos inéditos, chegando a 200 recursos.
 As novas pesquisas dobram a árvore original, passando de 216 para 432 tecnologias distribuídas pelas 22 eras. As ramificações ampliam bem-estar, felicidade, guerra, agronomia, sobrevivência, política, segurança, artes, logística, ferramentas, direito, educação, reflorestamento, futurismo, inteligência artificial, engenharia Android, facções Android, cultura, religião, espaço, astronomia, medicina, biologia, química, física, economia, comércio, mineração e construção.
 
 As 216 pesquisas adicionadas foram integradas às colunas históricas corretas, em vez de ficarem após a Era Pós-Humana. A árvore contém ramos conectados, com pré-requisitos entre tecnologias de cada período; as eras Digital e futuras também incluem caminhos de computação, biotecnologia, cibernética, Androids, espaço, exploração interestelar e tecnologias pós-humanas. A estrutura foi verificada para garantir que os pré-requisitos existam e não formem ciclos.
+
+Agora todas as 432 pesquisas têm um resultado de jogo: tecnologias que já liberam unidades, construções, melhorias ou recursos mantêm esses efeitos; pesquisas sem um desbloqueio ou efeito próprio concedem um bônus único de Ciência, Cultura ou Ouro ao serem concluídas. O valor aumenta conforme o custo tecnológico, com limite para evitar desequilíbrio.
+
+No início padrão, na Era Ancestral, cada civilização começa com um Colonizador e sem unidade militar gratuita. As configurações de início das eras posteriores permanecem inalteradas.
 
 ## Produção automática das cidades
 
