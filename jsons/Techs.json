@@ -7,6 +7,13 @@
     "wonderCost": 185,
     "techs": [
       {
+        "name": "Foraging Routes",
+        "row": 1,
+        "prerequisites": [
+          "Seasonal gathering"
+        ]
+      },
+      {
         "name": "Ancestral knowledge",
         "row": 2,
         "uniques": [
@@ -14,8 +21,36 @@
         ]
       },
       {
+        "name": "Food Preservation",
+        "row": 3,
+        "prerequisites": [
+          "Seasonal gathering"
+        ]
+      },
+      {
+        "name": "Medicinal Plants",
+        "row": 4,
+        "prerequisites": [
+          "Ancestral knowledge"
+        ]
+      },
+      {
+        "name": "Primitive Toolmaking",
+        "row": 5,
+        "prerequisites": [
+          "Ancestral knowledge"
+        ]
+      },
+      {
         "name": "Seasonal gathering",
         "row": 6
+      },
+      {
+        "name": "Clan Councils",
+        "row": 7,
+        "prerequisites": [
+          "Ancestral knowledge"
+        ]
       },
       {
         "name": "Shelter making",
@@ -31,6 +66,14 @@
     "wonderCost": 185,
     "techs": [
       {
+        "name": "Seasonal Calendars",
+        "row": 1,
+        "prerequisites": [
+          "Foraging Routes",
+          "Oral traditions"
+        ]
+      },
+      {
         "name": "Stone shaping",
         "row": 2,
         "prerequisites": [
@@ -38,10 +81,42 @@
         ]
       },
       {
+        "name": "Communal Hunting",
+        "row": 3,
+        "prerequisites": [
+          "Foraging Routes",
+          "Primitive Toolmaking"
+        ]
+      },
+      {
+        "name": "Shared Territories",
+        "row": 4,
+        "prerequisites": [
+          "Clan Councils",
+          "Kinship networks"
+        ]
+      },
+      {
+        "name": "Ritual Practices",
+        "row": 5,
+        "prerequisites": [
+          "Medicinal Plants",
+          "Oral traditions"
+        ]
+      },
+      {
         "name": "Oral traditions",
         "row": 6,
         "prerequisites": [
           "Seasonal gathering"
+        ]
+      },
+      {
+        "name": "Animal Tracking",
+        "row": 7,
+        "prerequisites": [
+          "Primitive Toolmaking",
+          "Stone shaping"
         ]
       },
       {
@@ -61,6 +136,14 @@
     "wonderCost": 215,
     "techs": [
       {
+        "name": "Flint Knapping",
+        "row": 1,
+        "prerequisites": [
+          "Primitive Toolmaking",
+          "Stone shaping"
+        ]
+      },
+      {
         "name": "Controlled fire",
         "row": 2,
         "prerequisites": [
@@ -68,10 +151,42 @@
         ]
       },
       {
+        "name": "Bone Harpoons",
+        "row": 3,
+        "prerequisites": [
+          "Foraging Routes",
+          "Primitive Toolmaking"
+        ]
+      },
+      {
+        "name": "Hide Clothing",
+        "row": 4,
+        "prerequisites": [
+          "Food Preservation",
+          "Seasonal migration"
+        ]
+      },
+      {
+        "name": "Fire Management",
+        "row": 5,
+        "prerequisites": [
+          "Controlled fire",
+          "Food Preservation"
+        ]
+      },
+      {
         "name": "Rock shelters",
         "row": 6,
         "prerequisites": [
           "Stone shaping"
+        ]
+      },
+      {
+        "name": "Cooperative Hunting",
+        "row": 7,
+        "prerequisites": [
+          "Communal Hunting",
+          "Seasonal migration"
         ]
       },
       {
@@ -91,6 +206,14 @@
     "wonderCost": 215,
     "techs": [
       {
+        "name": "Spearfishing",
+        "row": 1,
+        "prerequisites": [
+          "Bone Harpoons",
+          "Seasonal migration"
+        ]
+      },
+      {
         "name": "Bone working",
         "row": 2,
         "prerequisites": [
@@ -98,9 +221,41 @@
         ]
       },
       {
+        "name": "Stone Spearheads",
+        "row": 3,
+        "prerequisites": [
+          "Flint Knapping",
+          "Bone working"
+        ]
+      },
+      {
+        "name": "Cave Cartography",
+        "row": 4,
+        "prerequisites": [
+          "Animal Tracking",
+          "Cave art"
+        ]
+      },
+      {
+        "name": "Wildlife Tracking",
+        "row": 5,
+        "prerequisites": [
+          "Animal Tracking",
+          "Cooperative Hunting"
+        ]
+      },
+      {
         "name": "Collective gathering",
         "row": 6,
         "prerequisites": [
+          "Rock shelters"
+        ]
+      },
+      {
+        "name": "Seasonal Camps",
+        "row": 7,
+        "prerequisites": [
+          "Hide Clothing",
           "Rock shelters"
         ]
       },
@@ -139,6 +294,14 @@
     "wonderCost": 249,
     "techs": [
       {
+        "name": "Crop Domestication",
+        "row": 1,
+        "prerequisites": [
+          "Seasonal Camps",
+          "Agriculture"
+        ]
+      },
+      {
         "name": "Cultivation practices",
         "row": 2,
         "prerequisites": [
@@ -146,10 +309,42 @@
         ]
       },
       {
+        "name": "Herd Management",
+        "row": 3,
+        "prerequisites": [
+          "Cooperative Hunting",
+          "Agriculture"
+        ]
+      },
+      {
+        "name": "Irrigation Canals",
+        "row": 4,
+        "prerequisites": [
+          "Crop Domestication",
+          "Seasonal Calendars"
+        ]
+      },
+      {
+        "name": "Granary Construction",
+        "row": 5,
+        "prerequisites": [
+          "Food Preservation",
+          "Crop Domestication"
+        ]
+      },
+      {
         "name": "Seed selection",
         "row": 6,
         "prerequisites": [
           "Bone working"
+        ]
+      },
+      {
+        "name": "Plant Medicine",
+        "row": 7,
+        "prerequisites": [
+          "Medicinal Plants",
+          "Crop Domestication"
         ]
       },
       {
@@ -169,6 +364,14 @@
     "wonderCost": 249,
     "techs": [
       {
+        "name": "Terraced Farming",
+        "row": 1,
+        "prerequisites": [
+          "Irrigation Canals",
+          "Agriculture"
+        ]
+      },
+      {
         "name": "Ground stone tools",
         "row": 2,
         "prerequisites": [
@@ -176,10 +379,42 @@
         ]
       },
       {
+        "name": "Wetland Cultivation",
+        "row": 3,
+        "prerequisites": [
+          "Irrigation Canals",
+          "Crop Domestication"
+        ]
+      },
+      {
+        "name": "Draft Animal Husbandry",
+        "row": 4,
+        "prerequisites": [
+          "Herd Management",
+          "Animal tending"
+        ]
+      },
+      {
+        "name": "Ceramic Storage",
+        "row": 5,
+        "prerequisites": [
+          "Granary Construction",
+          "Bone working"
+        ]
+      },
+      {
         "name": "Permanent homes",
         "row": 6,
         "prerequisites": [
           "Seed selection"
+        ]
+      },
+      {
+        "name": "Rural Land Tenure",
+        "row": 7,
+        "prerequisites": [
+          "Crop Domestication",
+          "Clan Councils"
         ]
       },
       {
@@ -253,6 +488,14 @@
     "wonderCost": 289,
     "techs": [
       {
+        "name": "Ox-Pulled Plows",
+        "row": 1,
+        "prerequisites": [
+          "Draft Animal Husbandry",
+          "Agriculture"
+        ]
+      },
+      {
         "name": "Village organization",
         "row": 2,
         "prerequisites": [
@@ -260,10 +503,42 @@
         ]
       },
       {
+        "name": "Canal Surveying",
+        "row": 3,
+        "prerequisites": [
+          "Irrigation Canals",
+          "Rural Land Tenure"
+        ]
+      },
+      {
+        "name": "Brick Kilns",
+        "row": 4,
+        "prerequisites": [
+          "Pottery",
+          "Ceramic Storage"
+        ]
+      },
+      {
+        "name": "Market Weights",
+        "row": 5,
+        "prerequisites": [
+          "Rural Land Tenure",
+          "Animal Husbandry"
+        ]
+      },
+      {
         "name": "Pottery kilns",
         "row": 6,
         "prerequisites": [
           "Ground stone tools"
+        ]
+      },
+      {
+        "name": "Irrigation Dikes",
+        "row": 7,
+        "prerequisites": [
+          "Irrigation Canals",
+          "Terraced Farming"
         ]
       },
       {
@@ -283,6 +558,14 @@
     "wonderCost": 289,
     "techs": [
       {
+        "name": "Public Granaries",
+        "row": 1,
+        "prerequisites": [
+          "Brick Kilns",
+          "Granary Construction"
+        ]
+      },
+      {
         "name": "Food storage",
         "row": 2,
         "prerequisites": [
@@ -290,10 +573,42 @@
         ]
       },
       {
+        "name": "Village Charters",
+        "row": 3,
+        "prerequisites": [
+          "Rural Land Tenure",
+          "Village organization"
+        ]
+      },
+      {
+        "name": "Potter Workshops",
+        "row": 4,
+        "prerequisites": [
+          "Brick Kilns",
+          "Ceramic Storage"
+        ]
+      },
+      {
+        "name": "Trade Tokens",
+        "row": 5,
+        "prerequisites": [
+          "Market Weights",
+          "Rural Land Tenure"
+        ]
+      },
+      {
         "name": "Local exchange",
         "row": 6,
         "prerequisites": [
           "Pottery kilns"
+        ]
+      },
+      {
+        "name": "Municipal Wells",
+        "row": 7,
+        "prerequisites": [
+          "Canal Surveying",
+          "Irrigation Dikes"
         ]
       },
       {
@@ -313,6 +628,14 @@
     "wonderCost": 335,
     "techs": [
       {
+        "name": "Copper Smelting",
+        "row": 1,
+        "prerequisites": [
+          "Brick Kilns",
+          "Mining"
+        ]
+      },
+      {
         "name": "Copper working",
         "row": 2,
         "prerequisites": [
@@ -320,10 +643,42 @@
         ]
       },
       {
+        "name": "Ore Roasting",
+        "row": 3,
+        "prerequisites": [
+          "Canal Surveying",
+          "Mining"
+        ]
+      },
+      {
+        "name": "Mineral Assaying",
+        "row": 4,
+        "prerequisites": [
+          "Market Weights",
+          "Mining"
+        ]
+      },
+      {
+        "name": "Water-Powered Workshops",
+        "row": 5,
+        "prerequisites": [
+          "Water channels",
+          "Pottery"
+        ]
+      },
+      {
         "name": "Ore prospecting",
         "row": 6,
         "prerequisites": [
           "Food storage"
+        ]
+      },
+      {
+        "name": "Artisan Apprenticeships",
+        "row": 7,
+        "prerequisites": [
+          "Village Charters",
+          "Pottery"
         ]
       },
       {
@@ -343,10 +698,26 @@
     "wonderCost": 335,
     "techs": [
       {
+        "name": "Copper Toolmaking",
+        "row": 1,
+        "prerequisites": [
+          "Copper Smelting",
+          "Flint Knapping"
+        ]
+      },
+      {
         "name": "Stone foundations",
         "row": 2,
         "prerequisites": [
           "Copper working"
+        ]
+      },
+      {
+        "name": "Foundry Furnaces",
+        "row": 3,
+        "prerequisites": [
+          "Copper Smelting",
+          "Craft specialization"
         ]
       },
       {
@@ -358,10 +729,34 @@
         ]
       },
       {
+        "name": "Standardized Weights",
+        "row": 5,
+        "prerequisites": [
+          "Mineral Assaying",
+          "Market Weights"
+        ]
+      },
+      {
         "name": "Trade routes",
         "row": 6,
         "prerequisites": [
           "Ore prospecting"
+        ]
+      },
+      {
+        "name": "Metal Trade Networks",
+        "row": 7,
+        "prerequisites": [
+          "Foundry Furnaces",
+          "Local exchange"
+        ]
+      },
+      {
+        "name": "Ledger Keeping",
+        "row": 8,
+        "prerequisites": [
+          "Trade Tokens",
+          "Village Charters"
         ]
       },
       {
@@ -472,6 +867,14 @@
     "wonderCost": 389,
     "techs": [
       {
+        "name": "Bronze Weaponry",
+        "row": 1,
+        "prerequisites": [
+          "Copper Smelting",
+          "Bronze Working"
+        ]
+      },
+      {
         "name": "Urban administration",
         "row": 2,
         "prerequisites": [
@@ -479,10 +882,42 @@
         ]
       },
       {
+        "name": "Chariot Engineering",
+        "row": 3,
+        "prerequisites": [
+          "Ox-Pulled Plows",
+          "The Wheel"
+        ]
+      },
+      {
+        "name": "Cuneiform Accounting",
+        "row": 4,
+        "prerequisites": [
+          "Writing",
+          "Ledger Keeping"
+        ]
+      },
+      {
+        "name": "Harbor Construction",
+        "row": 5,
+        "prerequisites": [
+          "Sailing",
+          "Water channels"
+        ]
+      },
+      {
         "name": "Bronze casting",
         "row": 6,
         "prerequisites": [
           "Stone foundations"
+        ]
+      },
+      {
+        "name": "Long-Distance Caravans",
+        "row": 7,
+        "prerequisites": [
+          "Metal Trade Networks",
+          "Trade routes"
         ]
       },
       {
@@ -510,6 +945,14 @@
     "wonderCost": 389,
     "techs": [
       {
+        "name": "Siegecraft",
+        "row": 1,
+        "prerequisites": [
+          "Bronze Weaponry",
+          "Masonry"
+        ]
+      },
+      {
         "name": "Irrigation networks",
         "row": 2,
         "prerequisites": [
@@ -517,10 +960,42 @@
         ]
       },
       {
+        "name": "Royal Bureaucracy",
+        "row": 3,
+        "prerequisites": [
+          "Urban administration",
+          "Writing"
+        ]
+      },
+      {
+        "name": "Maritime Law",
+        "row": 4,
+        "prerequisites": [
+          "Harbor Construction",
+          "Writing"
+        ]
+      },
+      {
+        "name": "Bronze Armor",
+        "row": 5,
+        "prerequisites": [
+          "Bronze Weaponry",
+          "Foundry Furnaces"
+        ]
+      },
+      {
         "name": "Merchant contracts",
         "row": 6,
         "prerequisites": [
           "Bronze casting"
+        ]
+      },
+      {
+        "name": "Treaty Diplomacy",
+        "row": 7,
+        "prerequisites": [
+          "Urban administration",
+          "Cuneiform Accounting"
         ]
       },
       {
@@ -597,6 +1072,14 @@
     "wonderCost": 451,
     "techs": [
       {
+        "name": "Bloomery Furnaces",
+        "row": 1,
+        "prerequisites": [
+          "Bronze casting",
+          "Bronze Working"
+        ]
+      },
+      {
         "name": "Iron working",
         "row": 2,
         "prerequisites": [
@@ -604,10 +1087,42 @@
         ]
       },
       {
+        "name": "Cavalry Tactics",
+        "row": 3,
+        "prerequisites": [
+          "Horseback Riding",
+          "Chariot Engineering"
+        ]
+      },
+      {
+        "name": "Fortified Outposts",
+        "row": 4,
+        "prerequisites": [
+          "Siegecraft",
+          "Urban administration"
+        ]
+      },
+      {
+        "name": "Iron Tools",
+        "row": 5,
+        "prerequisites": [
+          "Copper Toolmaking",
+          "Ore Roasting"
+        ]
+      },
+      {
         "name": "Regional roads",
         "row": 6,
         "prerequisites": [
           "Irrigation networks"
+        ]
+      },
+      {
+        "name": "Military Roads",
+        "row": 7,
+        "prerequisites": [
+          "The Wheel",
+          "Fortified Outposts"
         ]
       },
       {
@@ -627,6 +1142,14 @@
     "wonderCost": 451,
     "techs": [
       {
+        "name": "Legion Organization",
+        "row": 1,
+        "prerequisites": [
+          "Cavalry Tactics",
+          "Fortified Outposts"
+        ]
+      },
+      {
         "name": "Alphabetic writing",
         "row": 2,
         "prerequisites": [
@@ -634,10 +1157,42 @@
         ]
       },
       {
+        "name": "Military Logistics",
+        "row": 3,
+        "prerequisites": [
+          "Legion Organization",
+          "Regional roads"
+        ]
+      },
+      {
+        "name": "Civil Engineering",
+        "row": 4,
+        "prerequisites": [
+          "Iron Tools",
+          "Stone foundations"
+        ]
+      },
+      {
+        "name": "Public Waterworks",
+        "row": 5,
+        "prerequisites": [
+          "Water channels",
+          "Irrigation networks"
+        ]
+      },
+      {
         "name": "Tax records",
         "row": 6,
         "prerequisites": [
           "Regional roads"
+        ]
+      },
+      {
+        "name": "Surveyor Corps",
+        "row": 7,
+        "prerequisites": [
+          "Canal Surveying",
+          "Optics"
         ]
       },
       {
@@ -723,6 +1278,14 @@
     "wonderCost": 523,
     "techs": [
       {
+        "name": "Euclidean Geometry",
+        "row": 1,
+        "prerequisites": [
+          "Mathematics",
+          "Ledger Keeping"
+        ]
+      },
+      {
         "name": "Classical scholarship",
         "row": 2,
         "prerequisites": [
@@ -730,10 +1293,42 @@
         ]
       },
       {
+        "name": "Civic Philosophy",
+        "row": 3,
+        "prerequisites": [
+          "Philosophy",
+          "Village councils"
+        ]
+      },
+      {
+        "name": "Theater Architecture",
+        "row": 4,
+        "prerequisites": [
+          "Drama and Poetry",
+          "Brick Kilns"
+        ]
+      },
+      {
+        "name": "Public Health",
+        "row": 5,
+        "prerequisites": [
+          "Public Waterworks",
+          "Plant Medicine"
+        ]
+      },
+      {
         "name": "Formal logic",
         "row": 6,
         "prerequisites": [
           "Alphabetic writing"
+        ]
+      },
+      {
+        "name": "Classical Shipbuilding",
+        "row": 7,
+        "prerequisites": [
+          "Sailing",
+          "Surveyor Corps"
         ]
       },
       {
@@ -753,6 +1348,14 @@
     "wonderCost": 523,
     "techs": [
       {
+        "name": "Road Administration",
+        "row": 1,
+        "prerequisites": [
+          "Legion Organization",
+          "Civil law"
+        ]
+      },
+      {
         "name": "Civil law",
         "row": 2,
         "prerequisites": [
@@ -760,10 +1363,42 @@
         ]
       },
       {
+        "name": "Civic Archives",
+        "row": 3,
+        "prerequisites": [
+          "Writing",
+          "Scribal schools"
+        ]
+      },
+      {
+        "name": "Republican Institutions",
+        "row": 4,
+        "prerequisites": [
+          "Civic Philosophy",
+          "Village Charters"
+        ]
+      },
+      {
+        "name": "Coinage Standards",
+        "row": 5,
+        "prerequisites": [
+          "Currency",
+          "Market Weights"
+        ]
+      },
+      {
         "name": "Water engineering",
         "row": 6,
         "prerequisites": [
           "Formal logic"
+        ]
+      },
+      {
+        "name": "Classical Medicine",
+        "row": 7,
+        "prerequisites": [
+          "Public Health",
+          "Plant Medicine"
         ]
       },
       {
@@ -921,6 +1556,14 @@
     "wonderCost": 607,
     "techs": [
       {
+        "name": "Monastic Scriptoria",
+        "row": 1,
+        "prerequisites": [
+          "Theology",
+          "Scribal schools"
+        ]
+      },
+      {
         "name": "Medieval institutions",
         "row": 2,
         "prerequisites": [
@@ -928,10 +1571,42 @@
         ]
       },
       {
+        "name": "University Curricula",
+        "row": 3,
+        "prerequisites": [
+          "Education",
+          "Classical scholarship"
+        ]
+      },
+      {
+        "name": "Windmill Engineering",
+        "row": 4,
+        "prerequisites": [
+          "Engineering",
+          "The Wheel"
+        ]
+      },
+      {
+        "name": "Siege Engines",
+        "row": 5,
+        "prerequisites": [
+          "Siegecraft",
+          "Machinery"
+        ]
+      },
+      {
         "name": "Guild workshops",
         "row": 6,
         "prerequisites": [
           "Civil law"
+        ]
+      },
+      {
+        "name": "Guild Apprenticeship",
+        "row": 7,
+        "prerequisites": [
+          "Guilds",
+          "Craft specialization"
         ]
       },
       {
@@ -951,10 +1626,42 @@
     "wonderCost": 607,
     "techs": [
       {
+        "name": "Medical Hospitals",
+        "row": 1,
+        "prerequisites": [
+          "Public Health",
+          "Theology"
+        ]
+      },
+      {
         "name": "Crop rotation",
         "row": 2,
         "prerequisites": [
           "Medieval institutions"
+        ]
+      },
+      {
+        "name": "Feudal Land Tenure",
+        "row": 3,
+        "prerequisites": [
+          "Civil Service",
+          "Urban administration"
+        ]
+      },
+      {
+        "name": "Agronomy",
+        "row": 4,
+        "prerequisites": [
+          "Crop rotation",
+          "Agricultural terraces"
+        ]
+      },
+      {
+        "name": "Banking Houses",
+        "row": 5,
+        "prerequisites": [
+          "Currency",
+          "Guilds"
         ]
       },
       {
@@ -965,18 +1672,26 @@
         ]
       },
       {
+        "name": "Heavy Cavalry",
+        "row": 7,
+        "prerequisites": [
+          "Chivalry",
+          "Horseback Riding"
+        ]
+      },
+      {
+        "name": "Watermill Mechanics",
+        "row": 8,
+        "prerequisites": [
+          "Windmill Engineering",
+          "Water engineering"
+        ]
+      },
+      {
         "name": "Municipal charters",
         "row": 10,
         "prerequisites": [
           "Monastic learning"
-        ]
-      },
-      {
-        "name": "Agronomy",
-        "row": 4,
-        "prerequisites": [
-          "Crop rotation",
-          "Agricultural terraces"
         ]
       }
     ]
@@ -1065,6 +1780,14 @@
     "wonderCost": 704,
     "techs": [
       {
+        "name": "Caravel Construction",
+        "row": 1,
+        "prerequisites": [
+          "Sailing",
+          "Compass"
+        ]
+      },
+      {
         "name": "Oceanic navigation",
         "row": 2,
         "prerequisites": [
@@ -1072,10 +1795,42 @@
         ]
       },
       {
+        "name": "Star Charts",
+        "row": 3,
+        "prerequisites": [
+          "Astronomy",
+          "Compass"
+        ]
+      },
+      {
+        "name": "Colonial Logistics",
+        "row": 4,
+        "prerequisites": [
+          "Banking",
+          "Tax records"
+        ]
+      },
+      {
+        "name": "Naval Gunnery",
+        "row": 5,
+        "prerequisites": [
+          "Gunpowder",
+          "Bronze Weaponry"
+        ]
+      },
+      {
         "name": "Cartography workshops",
         "row": 6,
         "prerequisites": [
           "Crop rotation"
+        ]
+      },
+      {
+        "name": "Oceanic Shipyards",
+        "row": 7,
+        "prerequisites": [
+          "Guild Apprenticeship",
+          "Compass"
         ]
       },
       {
@@ -1095,6 +1850,14 @@
     "wonderCost": 704,
     "techs": [
       {
+        "name": "Global Trade Finance",
+        "row": 1,
+        "prerequisites": [
+          "Banking",
+          "Marine insurance"
+        ]
+      },
+      {
         "name": "Overseas commerce",
         "row": 2,
         "prerequisites": [
@@ -1102,10 +1865,42 @@
         ]
       },
       {
+        "name": "Portolan Navigation",
+        "row": 3,
+        "prerequisites": [
+          "Oceanic navigation",
+          "Star Charts"
+        ]
+      },
+      {
+        "name": "Transoceanic Agriculture",
+        "row": 4,
+        "prerequisites": [
+          "Crop rotation",
+          "Caravel Construction"
+        ]
+      },
+      {
+        "name": "Diplomatic Embassies",
+        "row": 5,
+        "prerequisites": [
+          "Municipal charters",
+          "Banking"
+        ]
+      },
+      {
         "name": "Printing networks",
         "row": 6,
         "prerequisites": [
           "Cartography workshops"
+        ]
+      },
+      {
+        "name": "Printed Commerce",
+        "row": 7,
+        "prerequisites": [
+          "Printing Press",
+          "Local exchange"
         ]
       },
       {
@@ -1191,6 +1986,14 @@
     "wonderCost": 816,
     "techs": [
       {
+        "name": "Matchlock Firearms",
+        "row": 1,
+        "prerequisites": [
+          "Gunpowder",
+          "Metallurgy"
+        ]
+      },
+      {
         "name": "Early modern administration",
         "row": 2,
         "prerequisites": [
@@ -1198,10 +2001,42 @@
         ]
       },
       {
+        "name": "Artillery Foundries",
+        "row": 3,
+        "prerequisites": [
+          "Metallurgy",
+          "Siege Engines"
+        ]
+      },
+      {
+        "name": "Bastion Fortifications",
+        "row": 4,
+        "prerequisites": [
+          "Architecture",
+          "Fortified Outposts"
+        ]
+      },
+      {
+        "name": "Professional Armies",
+        "row": 5,
+        "prerequisites": [
+          "Legion Organization",
+          "Royal Bureaucracy"
+        ]
+      },
+      {
         "name": "Public treasuries",
         "row": 6,
         "prerequisites": [
           "Overseas commerce"
+        ]
+      },
+      {
+        "name": "Postal Roads",
+        "row": 7,
+        "prerequisites": [
+          "Road Administration",
+          "Banking"
         ]
       },
       {
@@ -1221,6 +2056,14 @@
     "wonderCost": 816,
     "techs": [
       {
+        "name": "Flintlock Mechanisms",
+        "row": 1,
+        "prerequisites": [
+          "Matchlock Firearms",
+          "Metallurgy"
+        ]
+      },
+      {
         "name": "Experimental science",
         "row": 2,
         "prerequisites": [
@@ -1228,10 +2071,42 @@
         ]
       },
       {
+        "name": "Ballistic Calculations",
+        "row": 3,
+        "prerequisites": [
+          "Mathematics",
+          "Artillery Foundries"
+        ]
+      },
+      {
+        "name": "Naval Broadside Tactics",
+        "row": 4,
+        "prerequisites": [
+          "Naval Gunnery",
+          "Maritime Law"
+        ]
+      },
+      {
+        "name": "State Censuses",
+        "row": 5,
+        "prerequisites": [
+          "Public assemblies",
+          "Royal Bureaucracy"
+        ]
+      },
+      {
         "name": "Canal engineering",
         "row": 6,
         "prerequisites": [
           "Public treasuries"
+        ]
+      },
+      {
+        "name": "Public Postal Service",
+        "row": 7,
+        "prerequisites": [
+          "Postal Roads",
+          "State logistics"
         ]
       },
       {
@@ -1333,6 +2208,14 @@
     "wonderCost": 947,
     "techs": [
       {
+        "name": "Textile Mechanization",
+        "row": 1,
+        "prerequisites": [
+          "Industrialization",
+          "Guild Apprenticeship"
+        ]
+      },
+      {
         "name": "Mechanized production",
         "row": 2,
         "prerequisites": [
@@ -1340,10 +2223,42 @@
         ]
       },
       {
+        "name": "Industrial Safety",
+        "row": 3,
+        "prerequisites": [
+          "Industrialization",
+          "Public Health"
+        ]
+      },
+      {
+        "name": "Railway Signaling",
+        "row": 4,
+        "prerequisites": [
+          "Industrialization",
+          "Postal Roads"
+        ]
+      },
+      {
+        "name": "Mass Production",
+        "row": 5,
+        "prerequisites": [
+          "Industrialization",
+          "Factory organization"
+        ]
+      },
+      {
         "name": "Factory organization",
         "row": 6,
         "prerequisites": [
           "Experimental science"
+        ]
+      },
+      {
+        "name": "Public Works Engineering",
+        "row": 7,
+        "prerequisites": [
+          "Civil Engineering",
+          "Industrialization"
         ]
       },
       {
@@ -1363,10 +2278,42 @@
     "wonderCost": 947,
     "techs": [
       {
+        "name": "Urban Housing Standards",
+        "row": 1,
+        "prerequisites": [
+          "Industrial Safety",
+          "Mass Production"
+        ]
+      },
+      {
         "name": "Industrial chemistry",
         "row": 2,
         "prerequisites": [
           "Mechanized production"
+        ]
+      },
+      {
+        "name": "Mechanical Telegraphy",
+        "row": 3,
+        "prerequisites": [
+          "Industrialization",
+          "Printed Commerce"
+        ]
+      },
+      {
+        "name": "Concrete engineering",
+        "row": 4,
+        "prerequisites": [
+          "Industrial chemistry",
+          "Architecture"
+        ]
+      },
+      {
+        "name": "Compulsory Education",
+        "row": 5,
+        "prerequisites": [
+          "University Curricula",
+          "Factory organization"
         ]
       },
       {
@@ -1377,18 +2324,26 @@
         ]
       },
       {
+        "name": "Labor Organization",
+        "row": 7,
+        "prerequisites": [
+          "Industrial Safety",
+          "Public treasuries"
+        ]
+      },
+      {
+        "name": "Precision Machine Tools",
+        "row": 8,
+        "prerequisites": [
+          "Mass Production",
+          "Factory organization"
+        ]
+      },
+      {
         "name": "Public sanitation",
         "row": 10,
         "prerequisites": [
           "Rail transport"
-        ]
-      },
-      {
-        "name": "Concrete engineering",
-        "row": 4,
-        "prerequisites": [
-          "Industrial chemistry",
-          "Architecture"
         ]
       }
     ]
@@ -1459,6 +2414,14 @@
     "wonderCost": 1098,
     "techs": [
       {
+        "name": "Alternating Current",
+        "row": 1,
+        "prerequisites": [
+          "Electricity",
+          "Industrialization"
+        ]
+      },
+      {
         "name": "Electrical networks",
         "row": 2,
         "prerequisites": [
@@ -1466,10 +2429,42 @@
         ]
       },
       {
+        "name": "Electric Motors",
+        "row": 3,
+        "prerequisites": [
+          "Electricity",
+          "Mechanized production"
+        ]
+      },
+      {
+        "name": "Wireless Telegraphy",
+        "row": 4,
+        "prerequisites": [
+          "Electricity",
+          "Mechanical Telegraphy"
+        ]
+      },
+      {
+        "name": "Signal Networks",
+        "row": 5,
+        "prerequisites": [
+          "Electricity",
+          "Railway Signaling"
+        ]
+      },
+      {
         "name": "Power distribution",
         "row": 6,
         "prerequisites": [
           "Industrial chemistry"
+        ]
+      },
+      {
+        "name": "Electric Lighting Systems",
+        "row": 7,
+        "prerequisites": [
+          "Electricity",
+          "Mass Production"
         ]
       },
       {
@@ -1489,6 +2484,14 @@
     "wonderCost": 1098,
     "techs": [
       {
+        "name": "Telephone Exchanges",
+        "row": 1,
+        "prerequisites": [
+          "Telegraph networks",
+          "Signal Networks"
+        ]
+      },
+      {
         "name": "Electric manufacturing",
         "row": 2,
         "prerequisites": [
@@ -1496,10 +2499,42 @@
         ]
       },
       {
+        "name": "Grid Storage",
+        "row": 3,
+        "prerequisites": [
+          "Power distribution",
+          "Electric Motors"
+        ]
+      },
+      {
+        "name": "Mass Communication",
+        "row": 4,
+        "prerequisites": [
+          "Telegraph networks",
+          "Compulsory Education"
+        ]
+      },
+      {
+        "name": "Public Transit Networks",
+        "row": 5,
+        "prerequisites": [
+          "Steam logistics",
+          "Electric Motors"
+        ]
+      },
+      {
         "name": "Urban lighting",
         "row": 6,
         "prerequisites": [
           "Power distribution"
+        ]
+      },
+      {
+        "name": "Medical Imaging",
+        "row": 7,
+        "prerequisites": [
+          "Biology",
+          "Electrical networks"
         ]
       },
       {
@@ -1637,6 +2672,14 @@
     "wonderCost": 1274,
     "techs": [
       {
+        "name": "Automotive Engineering",
+        "row": 1,
+        "prerequisites": [
+          "Combustion",
+          "Railroads"
+        ]
+      },
+      {
         "name": "Modern infrastructure",
         "row": 2,
         "prerequisites": [
@@ -1644,10 +2687,42 @@
         ]
       },
       {
+        "name": "Aviation Navigation",
+        "row": 3,
+        "prerequisites": [
+          "Flight",
+          "Radio"
+        ]
+      },
+      {
+        "name": "Antibiotic Medicine",
+        "row": 4,
+        "prerequisites": [
+          "Biology",
+          "Public Health"
+        ]
+      },
+      {
+        "name": "Synthetic Materials",
+        "row": 5,
+        "prerequisites": [
+          "Plastics",
+          "Industrial chemistry"
+        ]
+      },
+      {
         "name": "Mass transit",
         "row": 6,
         "prerequisites": [
           "Electric manufacturing"
+        ]
+      },
+      {
+        "name": "Aerial Surveying",
+        "row": 7,
+        "prerequisites": [
+          "Flight",
+          "Radio"
         ]
       },
       {
@@ -1667,6 +2742,14 @@
     "wonderCost": 1274,
     "techs": [
       {
+        "name": "Vaccination Programs",
+        "row": 1,
+        "prerequisites": [
+          "Antibiotic Medicine",
+          "Biology"
+        ]
+      },
+      {
         "name": "Broadcast networks",
         "row": 2,
         "prerequisites": [
@@ -1674,10 +2757,42 @@
         ]
       },
       {
+        "name": "Civil Aviation",
+        "row": 3,
+        "prerequisites": [
+          "Aviation Navigation",
+          "Flight"
+        ]
+      },
+      {
+        "name": "Electronics Manufacturing",
+        "row": 4,
+        "prerequisites": [
+          "Electronics",
+          "Mass Production"
+        ]
+      },
+      {
+        "name": "Modern Logistics",
+        "row": 5,
+        "prerequisites": [
+          "Automotive Engineering",
+          "Railroads"
+        ]
+      },
+      {
         "name": "Industrial standards",
         "row": 6,
         "prerequisites": [
           "Mass transit"
+        ]
+      },
+      {
+        "name": "Public Housing",
+        "row": 7,
+        "prerequisites": [
+          "Mass Production",
+          "Urban Housing Standards"
         ]
       },
       {
@@ -1799,6 +2914,14 @@
     "wonderCost": 1478,
     "techs": [
       {
+        "name": "Nuclear Reactor Safety",
+        "row": 1,
+        "prerequisites": [
+          "Nuclear Fission",
+          "Electricity"
+        ]
+      },
+      {
         "name": "Atomic research",
         "row": 2,
         "prerequisites": [
@@ -1806,10 +2929,42 @@
         ]
       },
       {
+        "name": "Jet Propulsion",
+        "row": 3,
+        "prerequisites": [
+          "Rocketry",
+          "Ballistics"
+        ]
+      },
+      {
+        "name": "Satellite Communications",
+        "row": 4,
+        "prerequisites": [
+          "Rocketry",
+          "Radio"
+        ]
+      },
+      {
+        "name": "Nuclear Medicine",
+        "row": 5,
+        "prerequisites": [
+          "Nuclear Fission",
+          "Clinical medicine"
+        ]
+      },
+      {
         "name": "Civil nuclear energy",
         "row": 6,
         "prerequisites": [
           "Broadcast networks"
+        ]
+      },
+      {
+        "name": "Missile Guidance",
+        "row": 7,
+        "prerequisites": [
+          "Radar",
+          "Rocketry"
         ]
       },
       {
@@ -1829,6 +2984,14 @@
     "wonderCost": 1478,
     "techs": [
       {
+        "name": "Space Suit Engineering",
+        "row": 1,
+        "prerequisites": [
+          "Jet Propulsion",
+          "Pharmaceuticals"
+        ]
+      },
+      {
         "name": "Advanced materials",
         "row": 2,
         "prerequisites": [
@@ -1836,10 +2999,42 @@
         ]
       },
       {
+        "name": "Reactor Waste Management",
+        "row": 3,
+        "prerequisites": [
+          "Nuclear Reactor Safety",
+          "Civil nuclear energy"
+        ]
+      },
+      {
+        "name": "Remote Sensing",
+        "row": 4,
+        "prerequisites": [
+          "Radar",
+          "Satellite Communications"
+        ]
+      },
+      {
+        "name": "Computerized Control Systems",
+        "row": 5,
+        "prerequisites": [
+          "Computers",
+          "Electronics Manufacturing"
+        ]
+      },
+      {
         "name": "Radiological monitoring",
         "row": 6,
         "prerequisites": [
           "Civil nuclear energy"
+        ]
+      },
+      {
+        "name": "Civil Defense Planning",
+        "row": 7,
+        "prerequisites": [
+          "Combined Arms",
+          "Missile Guidance"
         ]
       },
       {
@@ -3008,1191 +4203,6 @@
         "prerequisites": [
           "Matter engineering",
           "Closed life support"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 62,
-    "era": "Ancestral Era",
-    "techCost": 40,
-    "buildingCost": 80,
-    "wonderCost": 360,
-    "techs": [
-      {
-        "name": "Well-being of Ancestral",
-        "row": 1,
-        "prerequisites": [
-          "Kinship networks"
-        ]
-      },
-      {
-        "name": "Happiness of Ancestral",
-        "row": 2,
-        "prerequisites": [
-          "Well-being of Ancestral"
-        ]
-      },
-      {
-        "name": "War Doctrine of Ancestral",
-        "row": 3,
-        "prerequisites": [
-          "Happiness of Ancestral"
-        ]
-      },
-      {
-        "name": "Agronomy of Ancestral",
-        "row": 4,
-        "prerequisites": [
-          "War Doctrine of Ancestral"
-        ]
-      },
-      {
-        "name": "Survival of Ancestral",
-        "row": 5,
-        "prerequisites": [
-          "Agronomy of Ancestral"
-        ]
-      },
-      {
-        "name": "Politics of Ancestral",
-        "row": 6,
-        "prerequisites": [
-          "Survival of Ancestral"
-        ]
-      },
-      {
-        "name": "Security of Ancestral",
-        "row": 7,
-        "prerequisites": [
-          "Politics of Ancestral"
-        ]
-      },
-      {
-        "name": "Arts of Ancestral",
-        "row": 8,
-        "prerequisites": [
-          "Security of Ancestral"
-        ]
-      },
-      {
-        "name": "Logistics of Ancestral",
-        "row": 9,
-        "prerequisites": [
-          "Arts of Ancestral"
-        ]
-      },
-      {
-        "name": "Tools of Ancestral",
-        "row": 10,
-        "prerequisites": [
-          "Logistics of Ancestral"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 63,
-    "era": "Paleolithic Era",
-    "techCost": 50,
-    "buildingCost": 100,
-    "wonderCost": 450,
-    "techs": [
-      {
-        "name": "Law of Paleolithic",
-        "row": 1,
-        "prerequisites": [
-          "Cave art"
-        ]
-      },
-      {
-        "name": "Education of Paleolithic",
-        "row": 2,
-        "prerequisites": [
-          "Law of Paleolithic"
-        ]
-      },
-      {
-        "name": "Reforestation of Paleolithic",
-        "row": 3,
-        "prerequisites": [
-          "Education of Paleolithic"
-        ]
-      },
-      {
-        "name": "Futurism of Paleolithic",
-        "row": 4,
-        "prerequisites": [
-          "Reforestation of Paleolithic"
-        ]
-      },
-      {
-        "name": "Artificial Intelligence of Paleolithic",
-        "row": 5,
-        "prerequisites": [
-          "Futurism of Paleolithic"
-        ]
-      },
-      {
-        "name": "Android Engineering of Paleolithic",
-        "row": 6,
-        "prerequisites": [
-          "Artificial Intelligence of Paleolithic"
-        ]
-      },
-      {
-        "name": "Android Factions of Paleolithic",
-        "row": 7,
-        "prerequisites": [
-          "Android Engineering of Paleolithic"
-        ]
-      },
-      {
-        "name": "Culture of Paleolithic",
-        "row": 8,
-        "prerequisites": [
-          "Android Factions of Paleolithic"
-        ]
-      },
-      {
-        "name": "Religion of Paleolithic",
-        "row": 9,
-        "prerequisites": [
-          "Culture of Paleolithic"
-        ]
-      },
-      {
-        "name": "Spaceflight of Paleolithic",
-        "row": 10,
-        "prerequisites": [
-          "Religion of Paleolithic"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 64,
-    "era": "Neolithic Era",
-    "techCost": 62,
-    "buildingCost": 124,
-    "wonderCost": 558,
-    "techs": [
-      {
-        "name": "Astronomy of Neolithic",
-        "row": 1,
-        "prerequisites": [
-          "Fiber weaving"
-        ]
-      },
-      {
-        "name": "Medicine of Neolithic",
-        "row": 2,
-        "prerequisites": [
-          "Astronomy of Neolithic"
-        ]
-      },
-      {
-        "name": "Biology of Neolithic",
-        "row": 3,
-        "prerequisites": [
-          "Medicine of Neolithic"
-        ]
-      },
-      {
-        "name": "Chemistry of Neolithic",
-        "row": 4,
-        "prerequisites": [
-          "Biology of Neolithic"
-        ]
-      },
-      {
-        "name": "Physics of Neolithic",
-        "row": 5,
-        "prerequisites": [
-          "Chemistry of Neolithic"
-        ]
-      },
-      {
-        "name": "Economy of Neolithic",
-        "row": 6,
-        "prerequisites": [
-          "Physics of Neolithic"
-        ]
-      },
-      {
-        "name": "Trade of Neolithic",
-        "row": 7,
-        "prerequisites": [
-          "Economy of Neolithic"
-        ]
-      },
-      {
-        "name": "Maritime Systems of Neolithic",
-        "row": 8,
-        "prerequisites": [
-          "Trade of Neolithic"
-        ]
-      },
-      {
-        "name": "Mining of Neolithic",
-        "row": 9,
-        "prerequisites": [
-          "Maritime Systems of Neolithic"
-        ]
-      },
-      {
-        "name": "Construction of Neolithic",
-        "row": 10,
-        "prerequisites": [
-          "Mining of Neolithic"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 65,
-    "era": "First Settlements Era",
-    "techCost": 78,
-    "buildingCost": 156,
-    "wonderCost": 702,
-    "techs": [
-      {
-        "name": "Ecology of First Settlements",
-        "row": 1,
-        "prerequisites": [
-          "Village councils"
-        ]
-      },
-      {
-        "name": "Cybernetics of First Settlements",
-        "row": 2,
-        "prerequisites": [
-          "Ecology of First Settlements"
-        ]
-      },
-      {
-        "name": "Well-being of First Settlements",
-        "row": 3,
-        "prerequisites": [
-          "Cybernetics of First Settlements"
-        ]
-      },
-      {
-        "name": "Happiness of First Settlements",
-        "row": 4,
-        "prerequisites": [
-          "Well-being of First Settlements"
-        ]
-      },
-      {
-        "name": "War Doctrine of First Settlements",
-        "row": 5,
-        "prerequisites": [
-          "Happiness of First Settlements"
-        ]
-      },
-      {
-        "name": "Agronomy of First Settlements",
-        "row": 6,
-        "prerequisites": [
-          "War Doctrine of First Settlements"
-        ]
-      },
-      {
-        "name": "Survival of First Settlements",
-        "row": 7,
-        "prerequisites": [
-          "Agronomy of First Settlements"
-        ]
-      },
-      {
-        "name": "Politics of First Settlements",
-        "row": 8,
-        "prerequisites": [
-          "Survival of First Settlements"
-        ]
-      },
-      {
-        "name": "Security of First Settlements",
-        "row": 9,
-        "prerequisites": [
-          "Politics of First Settlements"
-        ]
-      },
-      {
-        "name": "Arts of First Settlements",
-        "row": 10,
-        "prerequisites": [
-          "Security of First Settlements"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 66,
-    "era": "Copper Era",
-    "techCost": 98,
-    "buildingCost": 196,
-    "wonderCost": 882,
-    "techs": [
-      {
-        "name": "Logistics of Copper",
-        "row": 1,
-        "prerequisites": [
-          "Counting tokens"
-        ]
-      },
-      {
-        "name": "Tools of Copper",
-        "row": 2,
-        "prerequisites": [
-          "Logistics of Copper"
-        ]
-      },
-      {
-        "name": "Law of Copper",
-        "row": 3,
-        "prerequisites": [
-          "Tools of Copper"
-        ]
-      },
-      {
-        "name": "Education of Copper",
-        "row": 4,
-        "prerequisites": [
-          "Law of Copper"
-        ]
-      },
-      {
-        "name": "Reforestation of Copper",
-        "row": 5,
-        "prerequisites": [
-          "Education of Copper"
-        ]
-      },
-      {
-        "name": "Futurism of Copper",
-        "row": 6,
-        "prerequisites": [
-          "Reforestation of Copper"
-        ]
-      },
-      {
-        "name": "Artificial Intelligence of Copper",
-        "row": 7,
-        "prerequisites": [
-          "Futurism of Copper"
-        ]
-      },
-      {
-        "name": "Android Engineering of Copper",
-        "row": 8,
-        "prerequisites": [
-          "Artificial Intelligence of Copper"
-        ]
-      },
-      {
-        "name": "Android Factions of Copper",
-        "row": 9,
-        "prerequisites": [
-          "Android Engineering of Copper"
-        ]
-      },
-      {
-        "name": "Culture of Copper",
-        "row": 10,
-        "prerequisites": [
-          "Android Factions of Copper"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 67,
-    "era": "Bronze Era",
-    "techCost": 122,
-    "buildingCost": 244,
-    "wonderCost": 1098,
-    "techs": [
-      {
-        "name": "Religion of Bronze",
-        "row": 1,
-        "prerequisites": [
-          "City temples"
-        ]
-      },
-      {
-        "name": "Spaceflight of Bronze",
-        "row": 2,
-        "prerequisites": [
-          "Religion of Bronze"
-        ]
-      },
-      {
-        "name": "Astronomy of Bronze",
-        "row": 3,
-        "prerequisites": [
-          "Spaceflight of Bronze"
-        ]
-      },
-      {
-        "name": "Medicine of Bronze",
-        "row": 4,
-        "prerequisites": [
-          "Astronomy of Bronze"
-        ]
-      },
-      {
-        "name": "Biology of Bronze",
-        "row": 5,
-        "prerequisites": [
-          "Medicine of Bronze"
-        ]
-      },
-      {
-        "name": "Chemistry of Bronze",
-        "row": 6,
-        "prerequisites": [
-          "Biology of Bronze"
-        ]
-      },
-      {
-        "name": "Physics of Bronze",
-        "row": 7,
-        "prerequisites": [
-          "Chemistry of Bronze"
-        ]
-      },
-      {
-        "name": "Economy of Bronze",
-        "row": 8,
-        "prerequisites": [
-          "Physics of Bronze"
-        ]
-      },
-      {
-        "name": "Trade of Bronze",
-        "row": 9,
-        "prerequisites": [
-          "Economy of Bronze"
-        ]
-      },
-      {
-        "name": "Maritime Systems of Bronze",
-        "row": 10,
-        "prerequisites": [
-          "Trade of Bronze"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 68,
-    "era": "Iron Era",
-    "techCost": 152,
-    "buildingCost": 304,
-    "wonderCost": 1368,
-    "techs": [
-      {
-        "name": "Mining of Iron",
-        "row": 1,
-        "prerequisites": [
-          "Urban fortifications"
-        ]
-      },
-      {
-        "name": "Construction of Iron",
-        "row": 2,
-        "prerequisites": [
-          "Mining of Iron"
-        ]
-      },
-      {
-        "name": "Ecology of Iron",
-        "row": 3,
-        "prerequisites": [
-          "Construction of Iron"
-        ]
-      },
-      {
-        "name": "Cybernetics of Iron",
-        "row": 4,
-        "prerequisites": [
-          "Ecology of Iron"
-        ]
-      },
-      {
-        "name": "Well-being of Iron",
-        "row": 5,
-        "prerequisites": [
-          "Cybernetics of Iron"
-        ]
-      },
-      {
-        "name": "Happiness of Iron",
-        "row": 6,
-        "prerequisites": [
-          "Well-being of Iron"
-        ]
-      },
-      {
-        "name": "War Doctrine of Iron",
-        "row": 7,
-        "prerequisites": [
-          "Happiness of Iron"
-        ]
-      },
-      {
-        "name": "Agronomy of Iron",
-        "row": 8,
-        "prerequisites": [
-          "War Doctrine of Iron"
-        ]
-      },
-      {
-        "name": "Survival of Iron",
-        "row": 9,
-        "prerequisites": [
-          "Agronomy of Iron"
-        ]
-      },
-      {
-        "name": "Politics of Iron",
-        "row": 10,
-        "prerequisites": [
-          "Survival of Iron"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 69,
-    "era": "Classical Era",
-    "techCost": 190,
-    "buildingCost": 380,
-    "wonderCost": 1710,
-    "techs": [
-      {
-        "name": "Security of Classical",
-        "row": 1,
-        "prerequisites": [
-          "Geographical surveys"
-        ]
-      },
-      {
-        "name": "Arts of Classical",
-        "row": 2,
-        "prerequisites": [
-          "Security of Classical"
-        ]
-      },
-      {
-        "name": "Logistics of Classical",
-        "row": 3,
-        "prerequisites": [
-          "Arts of Classical"
-        ]
-      },
-      {
-        "name": "Tools of Classical",
-        "row": 4,
-        "prerequisites": [
-          "Logistics of Classical"
-        ]
-      },
-      {
-        "name": "Law of Classical",
-        "row": 5,
-        "prerequisites": [
-          "Tools of Classical"
-        ]
-      },
-      {
-        "name": "Education of Classical",
-        "row": 6,
-        "prerequisites": [
-          "Law of Classical"
-        ]
-      },
-      {
-        "name": "Reforestation of Classical",
-        "row": 7,
-        "prerequisites": [
-          "Education of Classical"
-        ]
-      },
-      {
-        "name": "Futurism of Classical",
-        "row": 8,
-        "prerequisites": [
-          "Reforestation of Classical"
-        ]
-      },
-      {
-        "name": "Artificial Intelligence of Classical",
-        "row": 9,
-        "prerequisites": [
-          "Futurism of Classical"
-        ]
-      },
-      {
-        "name": "Android Engineering of Classical",
-        "row": 10,
-        "prerequisites": [
-          "Artificial Intelligence of Classical"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 70,
-    "era": "Medieval Era",
-    "techCost": 238,
-    "buildingCost": 476,
-    "wonderCost": 2142,
-    "techs": [
-      {
-        "name": "Android Factions of Medieval",
-        "row": 1,
-        "prerequisites": [
-          "Agronomy"
-        ]
-      },
-      {
-        "name": "Culture of Medieval",
-        "row": 2,
-        "prerequisites": [
-          "Android Factions of Medieval"
-        ]
-      },
-      {
-        "name": "Religion of Medieval",
-        "row": 3,
-        "prerequisites": [
-          "Culture of Medieval"
-        ]
-      },
-      {
-        "name": "Spaceflight of Medieval",
-        "row": 4,
-        "prerequisites": [
-          "Religion of Medieval"
-        ]
-      },
-      {
-        "name": "Astronomy of Medieval",
-        "row": 5,
-        "prerequisites": [
-          "Spaceflight of Medieval"
-        ]
-      },
-      {
-        "name": "Medicine of Medieval",
-        "row": 6,
-        "prerequisites": [
-          "Astronomy of Medieval"
-        ]
-      },
-      {
-        "name": "Biology of Medieval",
-        "row": 7,
-        "prerequisites": [
-          "Medicine of Medieval"
-        ]
-      },
-      {
-        "name": "Chemistry of Medieval",
-        "row": 8,
-        "prerequisites": [
-          "Biology of Medieval"
-        ]
-      },
-      {
-        "name": "Physics of Medieval",
-        "row": 9,
-        "prerequisites": [
-          "Chemistry of Medieval"
-        ]
-      },
-      {
-        "name": "Economy of Medieval",
-        "row": 10,
-        "prerequisites": [
-          "Physics of Medieval"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 71,
-    "era": "Great Voyages Era",
-    "techCost": 298,
-    "buildingCost": 596,
-    "wonderCost": 2682,
-    "techs": [
-      {
-        "name": "Trade of Great Voyages",
-        "row": 1,
-        "prerequisites": [
-          "Astronomical tables"
-        ]
-      },
-      {
-        "name": "Maritime Systems of Great Voyages",
-        "row": 2,
-        "prerequisites": [
-          "Trade of Great Voyages"
-        ]
-      },
-      {
-        "name": "Mining of Great Voyages",
-        "row": 3,
-        "prerequisites": [
-          "Maritime Systems of Great Voyages"
-        ]
-      },
-      {
-        "name": "Construction of Great Voyages",
-        "row": 4,
-        "prerequisites": [
-          "Mining of Great Voyages"
-        ]
-      },
-      {
-        "name": "Ecology of Great Voyages",
-        "row": 5,
-        "prerequisites": [
-          "Construction of Great Voyages"
-        ]
-      },
-      {
-        "name": "Cybernetics of Great Voyages",
-        "row": 6,
-        "prerequisites": [
-          "Ecology of Great Voyages"
-        ]
-      },
-      {
-        "name": "Well-being of Great Voyages",
-        "row": 7,
-        "prerequisites": [
-          "Cybernetics of Great Voyages"
-        ]
-      },
-      {
-        "name": "Happiness of Great Voyages",
-        "row": 8,
-        "prerequisites": [
-          "Well-being of Great Voyages"
-        ]
-      },
-      {
-        "name": "War Doctrine of Great Voyages",
-        "row": 9,
-        "prerequisites": [
-          "Happiness of Great Voyages"
-        ]
-      },
-      {
-        "name": "Agronomy of Great Voyages",
-        "row": 10,
-        "prerequisites": [
-          "War Doctrine of Great Voyages"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 72,
-    "era": "Gunpowder Era",
-    "techCost": 372,
-    "buildingCost": 744,
-    "wonderCost": 3348,
-    "techs": [
-      {
-        "name": "Survival of Gunpowder",
-        "row": 1,
-        "prerequisites": [
-          "Commercial exchanges"
-        ]
-      },
-      {
-        "name": "Politics of Gunpowder",
-        "row": 2,
-        "prerequisites": [
-          "Survival of Gunpowder"
-        ]
-      },
-      {
-        "name": "Security of Gunpowder",
-        "row": 3,
-        "prerequisites": [
-          "Politics of Gunpowder"
-        ]
-      },
-      {
-        "name": "Arts of Gunpowder",
-        "row": 4,
-        "prerequisites": [
-          "Security of Gunpowder"
-        ]
-      },
-      {
-        "name": "Logistics of Gunpowder",
-        "row": 5,
-        "prerequisites": [
-          "Arts of Gunpowder"
-        ]
-      },
-      {
-        "name": "Tools of Gunpowder",
-        "row": 6,
-        "prerequisites": [
-          "Logistics of Gunpowder"
-        ]
-      },
-      {
-        "name": "Law of Gunpowder",
-        "row": 7,
-        "prerequisites": [
-          "Tools of Gunpowder"
-        ]
-      },
-      {
-        "name": "Education of Gunpowder",
-        "row": 8,
-        "prerequisites": [
-          "Law of Gunpowder"
-        ]
-      },
-      {
-        "name": "Reforestation of Gunpowder",
-        "row": 9,
-        "prerequisites": [
-          "Education of Gunpowder"
-        ]
-      },
-      {
-        "name": "Futurism of Gunpowder",
-        "row": 10,
-        "prerequisites": [
-          "Reforestation of Gunpowder"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 73,
-    "era": "Industrial Era",
-    "techCost": 466,
-    "buildingCost": 932,
-    "wonderCost": 4194,
-    "techs": [
-      {
-        "name": "Artificial Intelligence of Industrial",
-        "row": 1,
-        "prerequisites": [
-          "Concrete engineering"
-        ]
-      },
-      {
-        "name": "Android Engineering of Industrial",
-        "row": 2,
-        "prerequisites": [
-          "Artificial Intelligence of Industrial"
-        ]
-      },
-      {
-        "name": "Android Factions of Industrial",
-        "row": 3,
-        "prerequisites": [
-          "Android Engineering of Industrial"
-        ]
-      },
-      {
-        "name": "Culture of Industrial",
-        "row": 4,
-        "prerequisites": [
-          "Android Factions of Industrial"
-        ]
-      },
-      {
-        "name": "Religion of Industrial",
-        "row": 5,
-        "prerequisites": [
-          "Culture of Industrial"
-        ]
-      },
-      {
-        "name": "Spaceflight of Industrial",
-        "row": 6,
-        "prerequisites": [
-          "Religion of Industrial"
-        ]
-      },
-      {
-        "name": "Astronomy of Industrial",
-        "row": 7,
-        "prerequisites": [
-          "Spaceflight of Industrial"
-        ]
-      },
-      {
-        "name": "Medicine of Industrial",
-        "row": 8,
-        "prerequisites": [
-          "Astronomy of Industrial"
-        ]
-      },
-      {
-        "name": "Biology of Industrial",
-        "row": 9,
-        "prerequisites": [
-          "Medicine of Industrial"
-        ]
-      },
-      {
-        "name": "Chemistry of Industrial",
-        "row": 10,
-        "prerequisites": [
-          "Biology of Industrial"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 74,
-    "era": "Electrical Era",
-    "techCost": 582,
-    "buildingCost": 1164,
-    "wonderCost": 5238,
-    "techs": [
-      {
-        "name": "Physics of Electrical",
-        "row": 1,
-        "prerequisites": [
-          "Technical institutes"
-        ]
-      },
-      {
-        "name": "Economy of Electrical",
-        "row": 2,
-        "prerequisites": [
-          "Physics of Electrical"
-        ]
-      },
-      {
-        "name": "Trade of Electrical",
-        "row": 3,
-        "prerequisites": [
-          "Economy of Electrical"
-        ]
-      },
-      {
-        "name": "Maritime Systems of Electrical",
-        "row": 4,
-        "prerequisites": [
-          "Trade of Electrical"
-        ]
-      },
-      {
-        "name": "Mining of Electrical",
-        "row": 5,
-        "prerequisites": [
-          "Maritime Systems of Electrical"
-        ]
-      },
-      {
-        "name": "Construction of Electrical",
-        "row": 6,
-        "prerequisites": [
-          "Mining of Electrical"
-        ]
-      },
-      {
-        "name": "Ecology of Electrical",
-        "row": 7,
-        "prerequisites": [
-          "Construction of Electrical"
-        ]
-      },
-      {
-        "name": "Cybernetics of Electrical",
-        "row": 8,
-        "prerequisites": [
-          "Ecology of Electrical"
-        ]
-      },
-      {
-        "name": "Well-being of Electrical",
-        "row": 9,
-        "prerequisites": [
-          "Cybernetics of Electrical"
-        ]
-      },
-      {
-        "name": "Happiness of Electrical",
-        "row": 10,
-        "prerequisites": [
-          "Well-being of Electrical"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 75,
-    "era": "Modern Era",
-    "techCost": 728,
-    "buildingCost": 1456,
-    "wonderCost": 6552,
-    "techs": [
-      {
-        "name": "War Doctrine of Modern",
-        "row": 1,
-        "prerequisites": [
-          "Public education"
-        ]
-      },
-      {
-        "name": "Agronomy of Modern",
-        "row": 2,
-        "prerequisites": [
-          "War Doctrine of Modern"
-        ]
-      },
-      {
-        "name": "Survival of Modern",
-        "row": 3,
-        "prerequisites": [
-          "Agronomy of Modern"
-        ]
-      },
-      {
-        "name": "Politics of Modern",
-        "row": 4,
-        "prerequisites": [
-          "Survival of Modern"
-        ]
-      },
-      {
-        "name": "Security of Modern",
-        "row": 5,
-        "prerequisites": [
-          "Politics of Modern"
-        ]
-      },
-      {
-        "name": "Arts of Modern",
-        "row": 6,
-        "prerequisites": [
-          "Security of Modern"
-        ]
-      },
-      {
-        "name": "Logistics of Modern",
-        "row": 7,
-        "prerequisites": [
-          "Arts of Modern"
-        ]
-      },
-      {
-        "name": "Tools of Modern",
-        "row": 8,
-        "prerequisites": [
-          "Logistics of Modern"
-        ]
-      },
-      {
-        "name": "Law of Modern",
-        "row": 9,
-        "prerequisites": [
-          "Tools of Modern"
-        ]
-      },
-      {
-        "name": "Education of Modern",
-        "row": 10,
-        "prerequisites": [
-          "Law of Modern"
-        ]
-      }
-    ]
-  },
-  {
-    "columnNumber": 76,
-    "era": "Atomic Era",
-    "techCost": 910,
-    "buildingCost": 1820,
-    "wonderCost": 8190,
-    "techs": [
-      {
-        "name": "Reforestation of Atomic",
-        "row": 1,
-        "prerequisites": [
-          "Systems engineering"
-        ]
-      },
-      {
-        "name": "Futurism of Atomic",
-        "row": 2,
-        "prerequisites": [
-          "Reforestation of Atomic"
-        ]
-      },
-      {
-        "name": "Artificial Intelligence of Atomic",
-        "row": 3,
-        "prerequisites": [
-          "Futurism of Atomic"
-        ]
-      },
-      {
-        "name": "Android Engineering of Atomic",
-        "row": 4,
-        "prerequisites": [
-          "Artificial Intelligence of Atomic"
-        ]
-      },
-      {
-        "name": "Android Factions of Atomic",
-        "row": 5,
-        "prerequisites": [
-          "Android Engineering of Atomic"
-        ]
-      },
-      {
-        "name": "Culture of Atomic",
-        "row": 6,
-        "prerequisites": [
-          "Android Factions of Atomic"
-        ]
-      },
-      {
-        "name": "Religion of Atomic",
-        "row": 7,
-        "prerequisites": [
-          "Culture of Atomic"
-        ]
-      },
-      {
-        "name": "Spaceflight of Atomic",
-        "row": 8,
-        "prerequisites": [
-          "Religion of Atomic"
-        ]
-      },
-      {
-        "name": "Astronomy of Atomic",
-        "row": 9,
-        "prerequisites": [
-          "Spaceflight of Atomic"
-        ]
-      },
-      {
-        "name": "Medicine of Atomic",
-        "row": 10,
-        "prerequisites": [
-          "Astronomy of Atomic"
         ]
       }
     ]

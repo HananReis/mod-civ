@@ -1,6 +1,6 @@
 # UNICIV — Evolution of Civilizations
 
-## Versão 0.4.2
+## Versão 0.4.3
 
 Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 432 pesquisas, 200 recursos, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. Materiais consumidos por edifícios e melhorias estão marcados como recursos armazenáveis. A base Gods & Kings fornece os demais objetos e as regras nativas.
 
@@ -26,7 +26,11 @@ Nesta versão foram adicionados 150 recursos inéditos, chegando a 200 recursos.
 
 As novas pesquisas dobram a árvore original, passando de 216 para 432 tecnologias distribuídas pelas 22 eras. As ramificações ampliam bem-estar, felicidade, guerra, agronomia, sobrevivência, política, segurança, artes, logística, ferramentas, direito, educação, reflorestamento, futurismo, inteligência artificial, engenharia Android, facções Android, cultura, religião, espaço, astronomia, medicina, biologia, química, física, economia, comércio, mineração e construção.
 
-Da Era Digital em diante, as 66 pesquisas adicionadas foram integradas às colunas de suas eras e reorganizadas em ramos conectados, com pré-requisitos cruzados entre computação, biotecnologia, cibernética, Androids, espaço, exploração interestelar e tecnologias pós-humanas. A estrutura foi verificada para garantir que os pré-requisitos existam e não formem ciclos.
+As 216 pesquisas adicionadas foram integradas às colunas históricas corretas, em vez de ficarem após a Era Pós-Humana. A árvore contém ramos conectados, com pré-requisitos entre tecnologias de cada período; as eras Digital e futuras também incluem caminhos de computação, biotecnologia, cibernética, Androids, espaço, exploração interestelar e tecnologias pós-humanas. A estrutura foi verificada para garantir que os pré-requisitos existam e não formem ciclos.
+
+## Produção automática das cidades
+
+Se uma cidade controlada pelo jogador começar automaticamente a produzir um trabalhador ao ficar sem construções disponíveis, desative **Auto-assign city production** em **Opções → Automação**. Essa escolha é uma configuração do Unciv, não do mod. Cidades-marionete continuam escolhendo a própria produção segundo as regras do jogo; para controlar sua fila, é necessário anexá-las quando essa opção estiver disponível.
 
 ## Civilizações jogáveis
 
