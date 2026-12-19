@@ -1,8 +1,8 @@
 # UNICIV — Evolution of Civilizations
 
-## Versão 0.1
+## Versão 0.2
 
-Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 212 pesquisas, 168 construções, seis novas ramificações de políticas, cinco melhorias territoriais, três crenças e ícones originais para pesquisas e construções adicionadas. A base Gods & Kings fornece os demais objetos e as regras nativas.
+Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 216 pesquisas, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. A base Gods & Kings fornece os demais objetos e as regras nativas.
 
 ## Instalação
 
@@ -22,9 +22,13 @@ Novas culturas (arroz, milho, batata e mandioca), cultivos de luxo (chá, café 
 
 Madeira, pedra, tijolos, cimento e aço sustentam uma cadeia de melhorias e edifícios residenciais. Os edifícios consomem os materiais indicados quando a produção começa; olarias, cimenteiras e fundições transformam recursos extraídos em materiais de construção. O Unciv não tem um limite de moradia configurável por mods: estas construções representam a evolução da infraestrutura urbana com efeitos de jogo nativos, não um novo sistema de capacidade populacional.
 
+## Civilizações jogáveis
+
+O conjunto agora oferece 56 civilizações jogáveis — 22 adicionadas ao elenco anterior de 34 — além de 47 cidades-estado. As novas opções ampliam a representação da Suméria, Assíria, Fenícia, Hititas, Núbia, Axum, Gana, Mali, Congo, Khmer, Đại Việt, Majapahit, Tibete, Chola, Portugal, Polônia, Hungria, Brasil, Mapuche, Muisca, Zapotecas e Canadá. Cada uma tem líder, personalidade de IA existente, cidades, cores e habilidades compatíveis com o motor. É uma seleção histórica ampliada, não uma lista literal de todos os povos e Estados que já existiram.
+
 ## Validação
 
-O comando mod-ci do Unciv 5.0.7 terminou com código 0, sem erros de regras. A validação em modo de linha de comando registrou avisos sobre imagens de tutoriais do jogo base ausentes nesse ambiente. Uma partida foi iniciada com sucesso pelo comando de criação de jogo no desktop. Não foi realizado teste em aparelho Android, partida completa, teste prolongado de IA ou salvamento e recarga.
+Nesta atualização, todos os JSONs foram lidos e verificados quanto à contagem de civilizações, perfis de IA, vieses de início, habilidades existentes e traduções pt-BR. O comando mod-ci do Unciv 5.0.7 e a criação de uma partida no desktop foram executados com sucesso na versão anterior; esses testes de jogo não foram repetidos após a inclusão das 22 civilizações. Não foi realizado teste em aparelho Android, partida completa, teste prolongado de IA ou salvamento e recarga.
 
 ## Escopo atual
 

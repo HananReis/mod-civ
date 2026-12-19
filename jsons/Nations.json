@@ -3022,6 +3022,380 @@
     ]
   },
   {
+    "name": "Sumeria",
+    "leaderName": "Ur-Nammu",
+    "adjective": ["Sumerian"],
+    "startBias": ["Plains", "Grassland"],
+    "preferredVictoryType": "Scientific",
+    "personality": "Nebuchadnezzar II",
+    "outerColor": [35, 101, 139],
+    "innerColor": [226, 180, 77],
+    "uniqueName": "First Cities",
+    "uniques": [
+      "[+1 Production] from every [Strategic resource]",
+      "Receive a tech boost when scientific buildings/wonders are built in capital"
+    ],
+    "cities": ["Ur", "Uruk", "Lagash", "Nippur", "Eridu", "Umma", "Kish", "Adab", "Larsa", "Isin"],
+    "spyNames": ["Enheduanna", "Shulgi", "Gudea", "Utu-hengal", "Lugalzagesi"]
+  },
+  {
+    "name": "Assyria",
+    "leaderName": "Ashurbanipal",
+    "adjective": ["Assyrian"],
+    "startBias": ["Desert", "Plains"],
+    "preferredVictoryType": "Domination",
+    "personality": "Ashurbanipal",
+    "outerColor": [76, 39, 106],
+    "innerColor": [232, 143, 54],
+    "uniqueName": "Royal Roads",
+    "uniques": [
+      "[-25]% maintenance costs <for [Land] units>",
+      "[+20]% Strength <when fighting units from a Civilization with more Cities than you>"
+    ],
+    "cities": ["Assur", "Nineveh", "Nimrud", "Dur-Sharrukin", "Arbela", "Harran", "Kalhu", "Til Barsip", "Karkemish", "Guzana"],
+    "spyNames": ["Sennacherib", "Tiglath-Pileser", "Sargon", "Esarhaddon", "Shamshi-Adad"]
+  },
+  {
+    "name": "Phoenicia",
+    "leaderName": "Hiram I",
+    "adjective": ["Phoenician"],
+    "startBias": ["Coast"],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Dido",
+    "outerColor": [7, 116, 132],
+    "innerColor": [243, 198, 85],
+    "uniqueName": "Phoenician Trade",
+    "uniques": [
+      "Gain a free [Harbor] [in all coastal cities]",
+      "[+2] Movement <for [Water] units>"
+    ],
+    "cities": ["Tyre", "Sidon", "Byblos", "Arwad", "Beirut", "Sarepta", "Tripoli", "Ugarit", "Gadir", "Carthage"],
+    "spyNames": ["Astarte", "Hanno", "Himilco", "Mago", "Pygmalion"]
+  },
+  {
+    "name": "Hittites",
+    "leaderName": "Suppiluliuma I",
+    "adjective": ["Hittite"],
+    "startBias": ["Hill", "Plains"],
+    "preferredVictoryType": "Domination",
+    "personality": "Darius I",
+    "outerColor": [145, 40, 52],
+    "innerColor": [235, 190, 126],
+    "uniqueName": "Imperial Archives",
+    "uniques": [
+      "Great General provides double combat bonus",
+      "[+20]% Production when constructing [All] wonders [in all cities]"
+    ],
+    "cities": ["Hattusa", "Carchemish", "Kültepe", "Alaca Höyük", "Zippalanda", "Nerik", "Šapinuwa", "Samuha", "Arinna", "Tarhuntassa"],
+    "spyNames": ["Puduhepa", "Mursili", "Hattusili", "Telipinu", "Tudhaliya"]
+  },
+  {
+    "name": "Nubia",
+    "leaderName": "Amanitore",
+    "adjective": ["Nubian"],
+    "startBias": ["Desert", "Plains"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Haile Selassie",
+    "outerColor": [186, 114, 49],
+    "innerColor": [35, 43, 38],
+    "uniqueName": "Kingdoms of Kush",
+    "uniques": [
+      "[+1 Gold] from each Trade Route",
+      "[+1 Production] from every [Strategic resource]"
+    ],
+    "cities": ["Napata", "Meroe", "Kerma", "Dongola", "Faras", "Sai", "Kawa", "Amara", "Soleb", "Ballana"],
+    "spyNames": ["Amanishakheto", "Shanakdakhete", "Piye", "Taharqa", "Kashta"]
+  },
+  {
+    "name": "Aksum",
+    "leaderName": "Ezana",
+    "adjective": ["Aksumite"],
+    "startBias": ["Hill", "Coast"],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Haile Selassie",
+    "outerColor": [111, 34, 38],
+    "innerColor": [242, 217, 129],
+    "uniqueName": "Aksumite Crossroads",
+    "uniques": [
+      "[+2 Culture] [in all cities] <before discovering [Steam Power]>",
+      "[+1 Gold] from each Trade Route"
+    ],
+    "cities": ["Aksum", "Adulis", "Yeha", "Matara", "Qohaito", "Hawulti", "Kaskase", "Koloe", "Dahlak", "Dera"],
+    "spyNames": ["Ezana", "Kaleb", "Gudit", "Ella Amida", "Armah"]
+  },
+  {
+    "name": "Ghana Empire",
+    "leaderName": "Tunka Manin",
+    "adjective": ["Ghanaian"],
+    "startBias": ["Plains", "Desert"],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Askia",
+    "outerColor": [156, 88, 31],
+    "innerColor": [0, 92, 76],
+    "uniqueName": "Trans-Saharan Gold",
+    "uniques": [
+      "[+1 Gold] from each Trade Route",
+      "Receive [+200]% Gold from Barbarian encampments and pillaging Cities"
+    ],
+    "cities": ["Koumbi Saleh", "Awdaghost", "Tegdaoust", "Oualata", "Djenné", "Timbuktu", "Gao", "Niani", "Sijilmasa", "Bamako"],
+    "spyNames": ["Tunka Manin", "Bassi", "Majan Dyabe", "Kaya Maghan", "Sosso"]
+  },
+  {
+    "name": "Mali Empire",
+    "leaderName": "Mansa Musa",
+    "adjective": ["Malian"],
+    "startBias": ["Desert", "Plains"],
+    "preferredVictoryType": "Scientific",
+    "personality": "Askia",
+    "outerColor": [25, 118, 92],
+    "innerColor": [240, 195, 77],
+    "uniqueName": "Mansa's Wealth",
+    "uniques": [
+      "[+2 Science] from every specialist [in all cities]",
+      "[+1 Gold] from each Trade Route"
+    ],
+    "cities": ["Niani", "Timbuktu", "Gao", "Djenné", "Walata", "Ségou", "Kayes", "Kankan", "Kita", "Koulikoro"],
+    "spyNames": ["Sundiata", "Mansa Musa", "Sakura", "Kanku Musa", "Mahmud"]
+  },
+  {
+    "name": "Kingdom of Kongo",
+    "leaderName": "Afonso I",
+    "adjective": ["Kongolese"],
+    "startBias": ["Jungle", "Coast"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Pedro II",
+    "outerColor": [83, 52, 92],
+    "innerColor": [236, 191, 126],
+    "uniqueName": "Kingdom of Kongo",
+    "uniques": [
+      "[+50]% Golden Age length",
+      "[+1 Faith] [in all cities] <with [1] to [2] neighboring [{unimproved} {Forest}] tiles>"
+    ],
+    "cities": ["Mbanza Kongo", "Mbata", "Nsundi", "Mpangu", "Soyo", "Loango", "Kakongo", "Ngoyo", "Matamba", "Ndongo"],
+    "spyNames": ["Afonso", "Nzinga", "Mvemba", "Lukeni", "Nimi"]
+  },
+  {
+    "name": "Khmer Empire",
+    "leaderName": "Jayavarman VII",
+    "adjective": ["Khmer"],
+    "startBias": ["Jungle", "Grassland"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Ramkhamhaeng",
+    "outerColor": [168, 59, 46],
+    "innerColor": [227, 189, 86],
+    "uniqueName": "Angkorian Hydraulics",
+    "uniques": [
+      "[+50]% [Food] from City-States",
+      "[+50]% [Culture] from City-States"
+    ],
+    "cities": ["Angkor", "Angkor Thom", "Hariharalaya", "Koh Ker", "Sambor Prei Kuk", "Banteay Chhmar", "Lovek", "Oudong", "Phnom Penh", "Preah Vihear"],
+    "spyNames": ["Jayavarman", "Suryavarman", "Yasovarman", "Indravarman", "Harshavarman"]
+  },
+  {
+    "name": "Dai Viet",
+    "leaderName": "Le Loi",
+    "adjective": ["Vietnamese"],
+    "startBias": ["Plains", "Jungle"],
+    "preferredVictoryType": "Domination",
+    "personality": "Wu Zetian",
+    "outerColor": [179, 36, 49],
+    "innerColor": [251, 210, 61],
+    "uniqueName": "Vietnamese Resistance",
+    "uniques": [
+      "No damage penalty for wounded units <for [non-[Air]] units>",
+      "[+1] Sight <for [{Military} {Land}] units>"
+    ],
+    "cities": ["Thang Long", "Hoa Lu", "Hue", "Dong Kinh", "Hoi An", "Co Loa", "Thanh Hoa", "Nam Dinh", "Gia Dinh", "Viet Tri"],
+    "spyNames": ["Trung Trac", "Trung Nhi", "Ngo Quyen", "Ly Thuong Kiet", "Tran Hung Dao"]
+  },
+  {
+    "name": "Majapahit",
+    "leaderName": "Hayam Wuruk",
+    "adjective": ["Majapahit"],
+    "startBias": ["Coast", "Jungle"],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Gajah Mada",
+    "outerColor": [155, 35, 42],
+    "innerColor": [240, 222, 160],
+    "uniqueName": "Maritime Archipelago",
+    "uniques": [
+      "[+1] Movement <for [Embarked] units>",
+      "[+1 Gold] from each Trade Route"
+    ],
+    "cities": ["Trowulan", "Daha", "Singhasari", "Kediri", "Tuban", "Gresik", "Surabaya", "Malang", "Blitar", "Madura"],
+    "spyNames": ["Gajah Mada", "Hayam Wuruk", "Tribuwana", "Raden Wijaya", "Adityawarman"]
+  },
+  {
+    "name": "Tibet",
+    "leaderName": "Songtsen Gampo",
+    "adjective": ["Tibetan"],
+    "startBias": ["Hill", "Avoid [Jungle]"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Gandhi",
+    "outerColor": [173, 48, 57],
+    "innerColor": [245, 191, 62],
+    "uniqueName": "Himalayan Faith",
+    "uniques": [
+      "[+50]% [Faith] from City-States",
+      "[+50]% [Culture] from City-States"
+    ],
+    "cities": ["Lhasa", "Shigatse", "Gyantse", "Samye", "Yarlung", "Ngari", "Chamdo", "Tsetang", "Sakya", "Drepung"],
+    "spyNames": ["Songtsen", "Trisong Detsen", "Ralpachen", "Yeshe", "Nyatri"]
+  },
+  {
+    "name": "Chola",
+    "leaderName": "Rajaraja Chola I",
+    "adjective": ["Chola"],
+    "startBias": ["Coast", "Grassland"],
+    "preferredVictoryType": "Domination",
+    "personality": "Gajah Mada",
+    "outerColor": [43, 100, 169],
+    "innerColor": [230, 185, 69],
+    "uniqueName": "Chola Naval Power",
+    "uniques": [
+      "Gain a free [Harbor] [in all coastal cities]",
+      "[+2] Movement <for [Water] units>"
+    ],
+    "cities": ["Thanjavur", "Gangaikonda Cholapuram", "Kanchipuram", "Madurai", "Nagapattinam", "Chidambaram", "Uraiyur", "Kaveripattinam", "Pazhaiyarai", "Vengi"],
+    "spyNames": ["Rajaraja", "Rajendra", "Kundavai", "Aditya", "Parantaka"]
+  },
+  {
+    "name": "Portugal",
+    "leaderName": "Manuel I",
+    "adjective": ["Portuguese"],
+    "startBias": ["Coast"],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Isabella",
+    "outerColor": [33, 111, 75],
+    "innerColor": [206, 44, 55],
+    "uniqueName": "Age of Discoveries",
+    "uniques": [
+      "[+1 Gold] from each Trade Route",
+      "[+2] Movement <for [Water] units>"
+    ],
+    "cities": ["Lisbon", "Porto", "Coimbra", "Braga", "Evora", "Faro", "Guimaraes", "Setubal", "Viseu", "Funchal"],
+    "spyNames": ["Vasco da Gama", "Bartolomeu Dias", "Pedro Alvares Cabral", "Fernao de Magalhaes", "Afonso de Albuquerque"]
+  },
+  {
+    "name": "Poland",
+    "leaderName": "Casimir III",
+    "adjective": ["Polish"],
+    "startBias": ["Plains", "Avoid [Tundra]"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Casimir III",
+    "outerColor": [200, 45, 57],
+    "innerColor": [255, 255, 255],
+    "uniqueName": "Golden Liberty",
+    "uniques": [
+      "[+2 Culture] [in all cities] <before discovering [Steam Power]>",
+      "Gain an extra spy <upon entering the [Great Voyages Era]>"
+    ],
+    "cities": ["Krakow", "Warsaw", "Gdansk", "Poznan", "Wroclaw", "Lublin", "Torun", "Lodz", "Szczecin", "Gniezno"],
+    "spyNames": ["Jadwiga", "Sobieski", "Pilsudski", "Copernicus", "Kosciuszko"]
+  },
+  {
+    "name": "Hungary",
+    "leaderName": "Stephen I",
+    "adjective": ["Hungarian"],
+    "startBias": ["Plains", "Forest"],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Maria Theresa",
+    "outerColor": [55, 105, 73],
+    "innerColor": [219, 53, 60],
+    "uniqueName": "Carpathian Kingdom",
+    "uniques": [
+      "[+1] Movement <for [Mounted] units>",
+      "[-25]% maintenance costs <for [Land] units>"
+    ],
+    "cities": ["Buda", "Pest", "Esztergom", "Szekesfehervar", "Pecs", "Debrecen", "Szeged", "Eger", "Gyor", "Veszprem"],
+    "spyNames": ["Stephen", "Matthias Corvinus", "Arpad", "Bela", "Elizabeth Bathory"]
+  },
+  {
+    "name": "Brazil",
+    "leaderName": "Pedro II",
+    "adjective": ["Brazilian"],
+    "startBias": ["Jungle", "Coast"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Pedro II",
+    "outerColor": [28, 128, 71],
+    "innerColor": [246, 218, 58],
+    "uniqueName": "Brazilian Carnival",
+    "uniques": [
+      "[+50]% Golden Age length",
+      "[+1 Happiness] for every known Natural Wonder"
+    ],
+    "cities": ["Brasilia", "Rio de Janeiro", "Salvador", "Sao Paulo", "Recife", "Manaus", "Belem", "Ouro Preto", "Curitiba", "Porto Alegre"],
+    "spyNames": ["Pedro", "Tiradentes", "Zumbi", "Anita Garibaldi", "Oswaldo Cruz"]
+  },
+  {
+    "name": "Mapuche",
+    "leaderName": "Lautaro",
+    "adjective": ["Mapuche"],
+    "startBias": ["Hill", "Forest"],
+    "preferredVictoryType": "Domination",
+    "personality": "Pocatello",
+    "outerColor": [58, 82, 150],
+    "innerColor": [211, 198, 113],
+    "uniqueName": "Mapuche Resistance",
+    "uniques": [
+      "[+1] Movement <for [Mounted] units>",
+      "[+20]% Strength <when fighting units from a Civilization with more Cities than you>"
+    ],
+    "cities": ["Temuco", "Villarrica", "Concepcion", "Valdivia", "Osorno", "Pucon", "Arauco", "Angol", "Lumaco", "Canete"],
+    "spyNames": ["Lautaro", "Caupolican", "Galvarino", "Janequeo", "Pelantaro"]
+  },
+  {
+    "name": "Muisca",
+    "leaderName": "Nemequene",
+    "adjective": ["Muisca"],
+    "startBias": ["Hill", "Plains"],
+    "preferredVictoryType": "Cultural",
+    "personality": "Pacal",
+    "outerColor": [230, 180, 44],
+    "innerColor": [31, 93, 128],
+    "uniqueName": "Salt of the Andes",
+    "uniques": [
+      "[+1 Gold] from each Trade Route",
+      "[+20]% Production when constructing [All] wonders [in all cities]"
+    ],
+    "cities": ["Bacata", "Hunza", "Sogamoso", "Zipaquira", "Chia", "Guatavita", "Facatativa", "Tunja", "Ubate", "Tenza"],
+    "spyNames": ["Nemequene", "Tisquesusa", "Quemuenchatocha", "Sagipa", "Bachue"]
+  },
+  {
+    "name": "Zapotec",
+    "leaderName": "Cosijoeza",
+    "adjective": ["Zapotec"],
+    "startBias": ["Hill", "Jungle"],
+    "preferredVictoryType": "Scientific",
+    "personality": "Pacal",
+    "outerColor": [133, 64, 100],
+    "innerColor": [229, 186, 100],
+    "uniqueName": "Zapotec Calendar",
+    "uniques": [
+      "May choose [1] additional belief(s) of any type when [founding] a religion",
+      "[+2 Science] from every specialist [in all cities]"
+    ],
+    "cities": ["Monte Alban", "Mitla", "Zaachila", "Yagul", "Dainzu", "Lambityeco", "Tehuantepec", "Juchitan", "Tlacolula", "Oaxaca"],
+    "spyNames": ["Cosijoeza", "Cocijo", "Zaachila", "Pitao", "Cocijopii"]
+  },
+  {
+    "name": "Canada",
+    "leaderName": "John A. Macdonald",
+    "adjective": ["Canadian"],
+    "startBias": ["Forest", "Avoid [Desert]"],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "George Washington",
+    "outerColor": [191, 35, 50],
+    "innerColor": [238, 242, 243],
+    "uniqueName": "Northern Confederation",
+    "uniques": [
+      "[+1] Sight <for [{Military} {Land}] units>",
+      "[-50]% Gold cost of acquiring tiles [in all cities]"
+    ],
+    "cities": ["Ottawa", "Toronto", "Montreal", "Quebec", "Vancouver", "Winnipeg", "Halifax", "Calgary", "Edmonton", "Victoria"],
+    "spyNames": ["Macdonald", "Laurier", "Tupper", "Borden", "Lester Pearson"]
+  },
+  {
     "name": "Brussels",
     "adjective": [
       "Bruxellois"
