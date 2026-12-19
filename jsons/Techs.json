@@ -2441,5 +2441,1715 @@
         ]
       }
     ]
+  },
+  {
+    "columnNumber": 62,
+    "era": "Ancestral Era",
+    "techCost": 40,
+    "buildingCost": 80,
+    "wonderCost": 360,
+    "techs": [
+      {
+        "name": "Well-being of Ancestral",
+        "row": 1,
+        "prerequisites": [
+          "Kinship networks"
+        ]
+      },
+      {
+        "name": "Happiness of Ancestral",
+        "row": 2,
+        "prerequisites": [
+          "Well-being of Ancestral"
+        ]
+      },
+      {
+        "name": "War Doctrine of Ancestral",
+        "row": 3,
+        "prerequisites": [
+          "Happiness of Ancestral"
+        ]
+      },
+      {
+        "name": "Agronomy of Ancestral",
+        "row": 4,
+        "prerequisites": [
+          "War Doctrine of Ancestral"
+        ]
+      },
+      {
+        "name": "Survival of Ancestral",
+        "row": 5,
+        "prerequisites": [
+          "Agronomy of Ancestral"
+        ]
+      },
+      {
+        "name": "Politics of Ancestral",
+        "row": 6,
+        "prerequisites": [
+          "Survival of Ancestral"
+        ]
+      },
+      {
+        "name": "Security of Ancestral",
+        "row": 7,
+        "prerequisites": [
+          "Politics of Ancestral"
+        ]
+      },
+      {
+        "name": "Arts of Ancestral",
+        "row": 8,
+        "prerequisites": [
+          "Security of Ancestral"
+        ]
+      },
+      {
+        "name": "Logistics of Ancestral",
+        "row": 9,
+        "prerequisites": [
+          "Arts of Ancestral"
+        ]
+      },
+      {
+        "name": "Tools of Ancestral",
+        "row": 10,
+        "prerequisites": [
+          "Logistics of Ancestral"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 63,
+    "era": "Paleolithic Era",
+    "techCost": 50,
+    "buildingCost": 100,
+    "wonderCost": 450,
+    "techs": [
+      {
+        "name": "Law of Paleolithic",
+        "row": 1,
+        "prerequisites": [
+          "Cave art"
+        ]
+      },
+      {
+        "name": "Education of Paleolithic",
+        "row": 2,
+        "prerequisites": [
+          "Law of Paleolithic"
+        ]
+      },
+      {
+        "name": "Reforestation of Paleolithic",
+        "row": 3,
+        "prerequisites": [
+          "Education of Paleolithic"
+        ]
+      },
+      {
+        "name": "Futurism of Paleolithic",
+        "row": 4,
+        "prerequisites": [
+          "Reforestation of Paleolithic"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence of Paleolithic",
+        "row": 5,
+        "prerequisites": [
+          "Futurism of Paleolithic"
+        ]
+      },
+      {
+        "name": "Android Engineering of Paleolithic",
+        "row": 6,
+        "prerequisites": [
+          "Artificial Intelligence of Paleolithic"
+        ]
+      },
+      {
+        "name": "Android Factions of Paleolithic",
+        "row": 7,
+        "prerequisites": [
+          "Android Engineering of Paleolithic"
+        ]
+      },
+      {
+        "name": "Culture of Paleolithic",
+        "row": 8,
+        "prerequisites": [
+          "Android Factions of Paleolithic"
+        ]
+      },
+      {
+        "name": "Religion of Paleolithic",
+        "row": 9,
+        "prerequisites": [
+          "Culture of Paleolithic"
+        ]
+      },
+      {
+        "name": "Spaceflight of Paleolithic",
+        "row": 10,
+        "prerequisites": [
+          "Religion of Paleolithic"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 64,
+    "era": "Neolithic Era",
+    "techCost": 62,
+    "buildingCost": 124,
+    "wonderCost": 558,
+    "techs": [
+      {
+        "name": "Astronomy of Neolithic",
+        "row": 1,
+        "prerequisites": [
+          "Fiber weaving"
+        ]
+      },
+      {
+        "name": "Medicine of Neolithic",
+        "row": 2,
+        "prerequisites": [
+          "Astronomy of Neolithic"
+        ]
+      },
+      {
+        "name": "Biology of Neolithic",
+        "row": 3,
+        "prerequisites": [
+          "Medicine of Neolithic"
+        ]
+      },
+      {
+        "name": "Chemistry of Neolithic",
+        "row": 4,
+        "prerequisites": [
+          "Biology of Neolithic"
+        ]
+      },
+      {
+        "name": "Physics of Neolithic",
+        "row": 5,
+        "prerequisites": [
+          "Chemistry of Neolithic"
+        ]
+      },
+      {
+        "name": "Economy of Neolithic",
+        "row": 6,
+        "prerequisites": [
+          "Physics of Neolithic"
+        ]
+      },
+      {
+        "name": "Trade of Neolithic",
+        "row": 7,
+        "prerequisites": [
+          "Economy of Neolithic"
+        ]
+      },
+      {
+        "name": "Maritime Systems of Neolithic",
+        "row": 8,
+        "prerequisites": [
+          "Trade of Neolithic"
+        ]
+      },
+      {
+        "name": "Mining of Neolithic",
+        "row": 9,
+        "prerequisites": [
+          "Maritime Systems of Neolithic"
+        ]
+      },
+      {
+        "name": "Construction of Neolithic",
+        "row": 10,
+        "prerequisites": [
+          "Mining of Neolithic"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 65,
+    "era": "First Settlements Era",
+    "techCost": 78,
+    "buildingCost": 156,
+    "wonderCost": 702,
+    "techs": [
+      {
+        "name": "Ecology of First Settlements",
+        "row": 1,
+        "prerequisites": [
+          "Village councils"
+        ]
+      },
+      {
+        "name": "Cybernetics of First Settlements",
+        "row": 2,
+        "prerequisites": [
+          "Ecology of First Settlements"
+        ]
+      },
+      {
+        "name": "Well-being of First Settlements",
+        "row": 3,
+        "prerequisites": [
+          "Cybernetics of First Settlements"
+        ]
+      },
+      {
+        "name": "Happiness of First Settlements",
+        "row": 4,
+        "prerequisites": [
+          "Well-being of First Settlements"
+        ]
+      },
+      {
+        "name": "War Doctrine of First Settlements",
+        "row": 5,
+        "prerequisites": [
+          "Happiness of First Settlements"
+        ]
+      },
+      {
+        "name": "Agronomy of First Settlements",
+        "row": 6,
+        "prerequisites": [
+          "War Doctrine of First Settlements"
+        ]
+      },
+      {
+        "name": "Survival of First Settlements",
+        "row": 7,
+        "prerequisites": [
+          "Agronomy of First Settlements"
+        ]
+      },
+      {
+        "name": "Politics of First Settlements",
+        "row": 8,
+        "prerequisites": [
+          "Survival of First Settlements"
+        ]
+      },
+      {
+        "name": "Security of First Settlements",
+        "row": 9,
+        "prerequisites": [
+          "Politics of First Settlements"
+        ]
+      },
+      {
+        "name": "Arts of First Settlements",
+        "row": 10,
+        "prerequisites": [
+          "Security of First Settlements"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 66,
+    "era": "Copper Era",
+    "techCost": 98,
+    "buildingCost": 196,
+    "wonderCost": 882,
+    "techs": [
+      {
+        "name": "Logistics of Copper",
+        "row": 1,
+        "prerequisites": [
+          "Counting tokens"
+        ]
+      },
+      {
+        "name": "Tools of Copper",
+        "row": 2,
+        "prerequisites": [
+          "Logistics of Copper"
+        ]
+      },
+      {
+        "name": "Law of Copper",
+        "row": 3,
+        "prerequisites": [
+          "Tools of Copper"
+        ]
+      },
+      {
+        "name": "Education of Copper",
+        "row": 4,
+        "prerequisites": [
+          "Law of Copper"
+        ]
+      },
+      {
+        "name": "Reforestation of Copper",
+        "row": 5,
+        "prerequisites": [
+          "Education of Copper"
+        ]
+      },
+      {
+        "name": "Futurism of Copper",
+        "row": 6,
+        "prerequisites": [
+          "Reforestation of Copper"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence of Copper",
+        "row": 7,
+        "prerequisites": [
+          "Futurism of Copper"
+        ]
+      },
+      {
+        "name": "Android Engineering of Copper",
+        "row": 8,
+        "prerequisites": [
+          "Artificial Intelligence of Copper"
+        ]
+      },
+      {
+        "name": "Android Factions of Copper",
+        "row": 9,
+        "prerequisites": [
+          "Android Engineering of Copper"
+        ]
+      },
+      {
+        "name": "Culture of Copper",
+        "row": 10,
+        "prerequisites": [
+          "Android Factions of Copper"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 67,
+    "era": "Bronze Era",
+    "techCost": 122,
+    "buildingCost": 244,
+    "wonderCost": 1098,
+    "techs": [
+      {
+        "name": "Religion of Bronze",
+        "row": 1,
+        "prerequisites": [
+          "City temples"
+        ]
+      },
+      {
+        "name": "Spaceflight of Bronze",
+        "row": 2,
+        "prerequisites": [
+          "Religion of Bronze"
+        ]
+      },
+      {
+        "name": "Astronomy of Bronze",
+        "row": 3,
+        "prerequisites": [
+          "Spaceflight of Bronze"
+        ]
+      },
+      {
+        "name": "Medicine of Bronze",
+        "row": 4,
+        "prerequisites": [
+          "Astronomy of Bronze"
+        ]
+      },
+      {
+        "name": "Biology of Bronze",
+        "row": 5,
+        "prerequisites": [
+          "Medicine of Bronze"
+        ]
+      },
+      {
+        "name": "Chemistry of Bronze",
+        "row": 6,
+        "prerequisites": [
+          "Biology of Bronze"
+        ]
+      },
+      {
+        "name": "Physics of Bronze",
+        "row": 7,
+        "prerequisites": [
+          "Chemistry of Bronze"
+        ]
+      },
+      {
+        "name": "Economy of Bronze",
+        "row": 8,
+        "prerequisites": [
+          "Physics of Bronze"
+        ]
+      },
+      {
+        "name": "Trade of Bronze",
+        "row": 9,
+        "prerequisites": [
+          "Economy of Bronze"
+        ]
+      },
+      {
+        "name": "Maritime Systems of Bronze",
+        "row": 10,
+        "prerequisites": [
+          "Trade of Bronze"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 68,
+    "era": "Iron Era",
+    "techCost": 152,
+    "buildingCost": 304,
+    "wonderCost": 1368,
+    "techs": [
+      {
+        "name": "Mining of Iron",
+        "row": 1,
+        "prerequisites": [
+          "Urban fortifications"
+        ]
+      },
+      {
+        "name": "Construction of Iron",
+        "row": 2,
+        "prerequisites": [
+          "Mining of Iron"
+        ]
+      },
+      {
+        "name": "Ecology of Iron",
+        "row": 3,
+        "prerequisites": [
+          "Construction of Iron"
+        ]
+      },
+      {
+        "name": "Cybernetics of Iron",
+        "row": 4,
+        "prerequisites": [
+          "Ecology of Iron"
+        ]
+      },
+      {
+        "name": "Well-being of Iron",
+        "row": 5,
+        "prerequisites": [
+          "Cybernetics of Iron"
+        ]
+      },
+      {
+        "name": "Happiness of Iron",
+        "row": 6,
+        "prerequisites": [
+          "Well-being of Iron"
+        ]
+      },
+      {
+        "name": "War Doctrine of Iron",
+        "row": 7,
+        "prerequisites": [
+          "Happiness of Iron"
+        ]
+      },
+      {
+        "name": "Agronomy of Iron",
+        "row": 8,
+        "prerequisites": [
+          "War Doctrine of Iron"
+        ]
+      },
+      {
+        "name": "Survival of Iron",
+        "row": 9,
+        "prerequisites": [
+          "Agronomy of Iron"
+        ]
+      },
+      {
+        "name": "Politics of Iron",
+        "row": 10,
+        "prerequisites": [
+          "Survival of Iron"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 69,
+    "era": "Classical Era",
+    "techCost": 190,
+    "buildingCost": 380,
+    "wonderCost": 1710,
+    "techs": [
+      {
+        "name": "Security of Classical",
+        "row": 1,
+        "prerequisites": [
+          "Geographical surveys"
+        ]
+      },
+      {
+        "name": "Arts of Classical",
+        "row": 2,
+        "prerequisites": [
+          "Security of Classical"
+        ]
+      },
+      {
+        "name": "Logistics of Classical",
+        "row": 3,
+        "prerequisites": [
+          "Arts of Classical"
+        ]
+      },
+      {
+        "name": "Tools of Classical",
+        "row": 4,
+        "prerequisites": [
+          "Logistics of Classical"
+        ]
+      },
+      {
+        "name": "Law of Classical",
+        "row": 5,
+        "prerequisites": [
+          "Tools of Classical"
+        ]
+      },
+      {
+        "name": "Education of Classical",
+        "row": 6,
+        "prerequisites": [
+          "Law of Classical"
+        ]
+      },
+      {
+        "name": "Reforestation of Classical",
+        "row": 7,
+        "prerequisites": [
+          "Education of Classical"
+        ]
+      },
+      {
+        "name": "Futurism of Classical",
+        "row": 8,
+        "prerequisites": [
+          "Reforestation of Classical"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence of Classical",
+        "row": 9,
+        "prerequisites": [
+          "Futurism of Classical"
+        ]
+      },
+      {
+        "name": "Android Engineering of Classical",
+        "row": 10,
+        "prerequisites": [
+          "Artificial Intelligence of Classical"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 70,
+    "era": "Medieval Era",
+    "techCost": 238,
+    "buildingCost": 476,
+    "wonderCost": 2142,
+    "techs": [
+      {
+        "name": "Android Factions of Medieval",
+        "row": 1,
+        "prerequisites": [
+          "Agronomy"
+        ]
+      },
+      {
+        "name": "Culture of Medieval",
+        "row": 2,
+        "prerequisites": [
+          "Android Factions of Medieval"
+        ]
+      },
+      {
+        "name": "Religion of Medieval",
+        "row": 3,
+        "prerequisites": [
+          "Culture of Medieval"
+        ]
+      },
+      {
+        "name": "Spaceflight of Medieval",
+        "row": 4,
+        "prerequisites": [
+          "Religion of Medieval"
+        ]
+      },
+      {
+        "name": "Astronomy of Medieval",
+        "row": 5,
+        "prerequisites": [
+          "Spaceflight of Medieval"
+        ]
+      },
+      {
+        "name": "Medicine of Medieval",
+        "row": 6,
+        "prerequisites": [
+          "Astronomy of Medieval"
+        ]
+      },
+      {
+        "name": "Biology of Medieval",
+        "row": 7,
+        "prerequisites": [
+          "Medicine of Medieval"
+        ]
+      },
+      {
+        "name": "Chemistry of Medieval",
+        "row": 8,
+        "prerequisites": [
+          "Biology of Medieval"
+        ]
+      },
+      {
+        "name": "Physics of Medieval",
+        "row": 9,
+        "prerequisites": [
+          "Chemistry of Medieval"
+        ]
+      },
+      {
+        "name": "Economy of Medieval",
+        "row": 10,
+        "prerequisites": [
+          "Physics of Medieval"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 71,
+    "era": "Great Voyages Era",
+    "techCost": 298,
+    "buildingCost": 596,
+    "wonderCost": 2682,
+    "techs": [
+      {
+        "name": "Trade of Great Voyages",
+        "row": 1,
+        "prerequisites": [
+          "Astronomical tables"
+        ]
+      },
+      {
+        "name": "Maritime Systems of Great Voyages",
+        "row": 2,
+        "prerequisites": [
+          "Trade of Great Voyages"
+        ]
+      },
+      {
+        "name": "Mining of Great Voyages",
+        "row": 3,
+        "prerequisites": [
+          "Maritime Systems of Great Voyages"
+        ]
+      },
+      {
+        "name": "Construction of Great Voyages",
+        "row": 4,
+        "prerequisites": [
+          "Mining of Great Voyages"
+        ]
+      },
+      {
+        "name": "Ecology of Great Voyages",
+        "row": 5,
+        "prerequisites": [
+          "Construction of Great Voyages"
+        ]
+      },
+      {
+        "name": "Cybernetics of Great Voyages",
+        "row": 6,
+        "prerequisites": [
+          "Ecology of Great Voyages"
+        ]
+      },
+      {
+        "name": "Well-being of Great Voyages",
+        "row": 7,
+        "prerequisites": [
+          "Cybernetics of Great Voyages"
+        ]
+      },
+      {
+        "name": "Happiness of Great Voyages",
+        "row": 8,
+        "prerequisites": [
+          "Well-being of Great Voyages"
+        ]
+      },
+      {
+        "name": "War Doctrine of Great Voyages",
+        "row": 9,
+        "prerequisites": [
+          "Happiness of Great Voyages"
+        ]
+      },
+      {
+        "name": "Agronomy of Great Voyages",
+        "row": 10,
+        "prerequisites": [
+          "War Doctrine of Great Voyages"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 72,
+    "era": "Gunpowder Era",
+    "techCost": 372,
+    "buildingCost": 744,
+    "wonderCost": 3348,
+    "techs": [
+      {
+        "name": "Survival of Gunpowder",
+        "row": 1,
+        "prerequisites": [
+          "Commercial exchanges"
+        ]
+      },
+      {
+        "name": "Politics of Gunpowder",
+        "row": 2,
+        "prerequisites": [
+          "Survival of Gunpowder"
+        ]
+      },
+      {
+        "name": "Security of Gunpowder",
+        "row": 3,
+        "prerequisites": [
+          "Politics of Gunpowder"
+        ]
+      },
+      {
+        "name": "Arts of Gunpowder",
+        "row": 4,
+        "prerequisites": [
+          "Security of Gunpowder"
+        ]
+      },
+      {
+        "name": "Logistics of Gunpowder",
+        "row": 5,
+        "prerequisites": [
+          "Arts of Gunpowder"
+        ]
+      },
+      {
+        "name": "Tools of Gunpowder",
+        "row": 6,
+        "prerequisites": [
+          "Logistics of Gunpowder"
+        ]
+      },
+      {
+        "name": "Law of Gunpowder",
+        "row": 7,
+        "prerequisites": [
+          "Tools of Gunpowder"
+        ]
+      },
+      {
+        "name": "Education of Gunpowder",
+        "row": 8,
+        "prerequisites": [
+          "Law of Gunpowder"
+        ]
+      },
+      {
+        "name": "Reforestation of Gunpowder",
+        "row": 9,
+        "prerequisites": [
+          "Education of Gunpowder"
+        ]
+      },
+      {
+        "name": "Futurism of Gunpowder",
+        "row": 10,
+        "prerequisites": [
+          "Reforestation of Gunpowder"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 73,
+    "era": "Industrial Era",
+    "techCost": 466,
+    "buildingCost": 932,
+    "wonderCost": 4194,
+    "techs": [
+      {
+        "name": "Artificial Intelligence of Industrial",
+        "row": 1,
+        "prerequisites": [
+          "Concrete engineering"
+        ]
+      },
+      {
+        "name": "Android Engineering of Industrial",
+        "row": 2,
+        "prerequisites": [
+          "Artificial Intelligence of Industrial"
+        ]
+      },
+      {
+        "name": "Android Factions of Industrial",
+        "row": 3,
+        "prerequisites": [
+          "Android Engineering of Industrial"
+        ]
+      },
+      {
+        "name": "Culture of Industrial",
+        "row": 4,
+        "prerequisites": [
+          "Android Factions of Industrial"
+        ]
+      },
+      {
+        "name": "Religion of Industrial",
+        "row": 5,
+        "prerequisites": [
+          "Culture of Industrial"
+        ]
+      },
+      {
+        "name": "Spaceflight of Industrial",
+        "row": 6,
+        "prerequisites": [
+          "Religion of Industrial"
+        ]
+      },
+      {
+        "name": "Astronomy of Industrial",
+        "row": 7,
+        "prerequisites": [
+          "Spaceflight of Industrial"
+        ]
+      },
+      {
+        "name": "Medicine of Industrial",
+        "row": 8,
+        "prerequisites": [
+          "Astronomy of Industrial"
+        ]
+      },
+      {
+        "name": "Biology of Industrial",
+        "row": 9,
+        "prerequisites": [
+          "Medicine of Industrial"
+        ]
+      },
+      {
+        "name": "Chemistry of Industrial",
+        "row": 10,
+        "prerequisites": [
+          "Biology of Industrial"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 74,
+    "era": "Electrical Era",
+    "techCost": 582,
+    "buildingCost": 1164,
+    "wonderCost": 5238,
+    "techs": [
+      {
+        "name": "Physics of Electrical",
+        "row": 1,
+        "prerequisites": [
+          "Technical institutes"
+        ]
+      },
+      {
+        "name": "Economy of Electrical",
+        "row": 2,
+        "prerequisites": [
+          "Physics of Electrical"
+        ]
+      },
+      {
+        "name": "Trade of Electrical",
+        "row": 3,
+        "prerequisites": [
+          "Economy of Electrical"
+        ]
+      },
+      {
+        "name": "Maritime Systems of Electrical",
+        "row": 4,
+        "prerequisites": [
+          "Trade of Electrical"
+        ]
+      },
+      {
+        "name": "Mining of Electrical",
+        "row": 5,
+        "prerequisites": [
+          "Maritime Systems of Electrical"
+        ]
+      },
+      {
+        "name": "Construction of Electrical",
+        "row": 6,
+        "prerequisites": [
+          "Mining of Electrical"
+        ]
+      },
+      {
+        "name": "Ecology of Electrical",
+        "row": 7,
+        "prerequisites": [
+          "Construction of Electrical"
+        ]
+      },
+      {
+        "name": "Cybernetics of Electrical",
+        "row": 8,
+        "prerequisites": [
+          "Ecology of Electrical"
+        ]
+      },
+      {
+        "name": "Well-being of Electrical",
+        "row": 9,
+        "prerequisites": [
+          "Cybernetics of Electrical"
+        ]
+      },
+      {
+        "name": "Happiness of Electrical",
+        "row": 10,
+        "prerequisites": [
+          "Well-being of Electrical"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 75,
+    "era": "Modern Era",
+    "techCost": 728,
+    "buildingCost": 1456,
+    "wonderCost": 6552,
+    "techs": [
+      {
+        "name": "War Doctrine of Modern",
+        "row": 1,
+        "prerequisites": [
+          "Public education"
+        ]
+      },
+      {
+        "name": "Agronomy of Modern",
+        "row": 2,
+        "prerequisites": [
+          "War Doctrine of Modern"
+        ]
+      },
+      {
+        "name": "Survival of Modern",
+        "row": 3,
+        "prerequisites": [
+          "Agronomy of Modern"
+        ]
+      },
+      {
+        "name": "Politics of Modern",
+        "row": 4,
+        "prerequisites": [
+          "Survival of Modern"
+        ]
+      },
+      {
+        "name": "Security of Modern",
+        "row": 5,
+        "prerequisites": [
+          "Politics of Modern"
+        ]
+      },
+      {
+        "name": "Arts of Modern",
+        "row": 6,
+        "prerequisites": [
+          "Security of Modern"
+        ]
+      },
+      {
+        "name": "Logistics of Modern",
+        "row": 7,
+        "prerequisites": [
+          "Arts of Modern"
+        ]
+      },
+      {
+        "name": "Tools of Modern",
+        "row": 8,
+        "prerequisites": [
+          "Logistics of Modern"
+        ]
+      },
+      {
+        "name": "Law of Modern",
+        "row": 9,
+        "prerequisites": [
+          "Tools of Modern"
+        ]
+      },
+      {
+        "name": "Education of Modern",
+        "row": 10,
+        "prerequisites": [
+          "Law of Modern"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 76,
+    "era": "Atomic Era",
+    "techCost": 910,
+    "buildingCost": 1820,
+    "wonderCost": 8190,
+    "techs": [
+      {
+        "name": "Reforestation of Atomic",
+        "row": 1,
+        "prerequisites": [
+          "Systems engineering"
+        ]
+      },
+      {
+        "name": "Futurism of Atomic",
+        "row": 2,
+        "prerequisites": [
+          "Reforestation of Atomic"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence of Atomic",
+        "row": 3,
+        "prerequisites": [
+          "Futurism of Atomic"
+        ]
+      },
+      {
+        "name": "Android Engineering of Atomic",
+        "row": 4,
+        "prerequisites": [
+          "Artificial Intelligence of Atomic"
+        ]
+      },
+      {
+        "name": "Android Factions of Atomic",
+        "row": 5,
+        "prerequisites": [
+          "Android Engineering of Atomic"
+        ]
+      },
+      {
+        "name": "Culture of Atomic",
+        "row": 6,
+        "prerequisites": [
+          "Android Factions of Atomic"
+        ]
+      },
+      {
+        "name": "Religion of Atomic",
+        "row": 7,
+        "prerequisites": [
+          "Culture of Atomic"
+        ]
+      },
+      {
+        "name": "Spaceflight of Atomic",
+        "row": 8,
+        "prerequisites": [
+          "Religion of Atomic"
+        ]
+      },
+      {
+        "name": "Astronomy of Atomic",
+        "row": 9,
+        "prerequisites": [
+          "Spaceflight of Atomic"
+        ]
+      },
+      {
+        "name": "Medicine of Atomic",
+        "row": 10,
+        "prerequisites": [
+          "Astronomy of Atomic"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 77,
+    "era": "Digital Era",
+    "techCost": 1136,
+    "buildingCost": 2272,
+    "wonderCost": 10224,
+    "techs": [
+      {
+        "name": "Biology of Digital",
+        "row": 1,
+        "prerequisites": [
+          "Machine learning"
+        ]
+      },
+      {
+        "name": "Chemistry of Digital",
+        "row": 2,
+        "prerequisites": [
+          "Biology of Digital"
+        ]
+      },
+      {
+        "name": "Physics of Digital",
+        "row": 3,
+        "prerequisites": [
+          "Chemistry of Digital"
+        ]
+      },
+      {
+        "name": "Economy of Digital",
+        "row": 4,
+        "prerequisites": [
+          "Physics of Digital"
+        ]
+      },
+      {
+        "name": "Trade of Digital",
+        "row": 5,
+        "prerequisites": [
+          "Economy of Digital"
+        ]
+      },
+      {
+        "name": "Maritime Systems of Digital",
+        "row": 6,
+        "prerequisites": [
+          "Trade of Digital"
+        ]
+      },
+      {
+        "name": "Mining of Digital",
+        "row": 7,
+        "prerequisites": [
+          "Maritime Systems of Digital"
+        ]
+      },
+      {
+        "name": "Construction of Digital",
+        "row": 8,
+        "prerequisites": [
+          "Mining of Digital"
+        ]
+      },
+      {
+        "name": "Ecology of Digital",
+        "row": 9,
+        "prerequisites": [
+          "Construction of Digital"
+        ]
+      },
+      {
+        "name": "Cybernetics of Digital",
+        "row": 10,
+        "prerequisites": [
+          "Ecology of Digital"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 78,
+    "era": "Biotechnological Era",
+    "techCost": 1422,
+    "buildingCost": 2844,
+    "wonderCost": 12798,
+    "techs": [
+      {
+        "name": "Well-being of Biotechnological",
+        "row": 1,
+        "prerequisites": [
+          "Synthetic ecology"
+        ]
+      },
+      {
+        "name": "Happiness of Biotechnological",
+        "row": 2,
+        "prerequisites": [
+          "Well-being of Biotechnological"
+        ]
+      },
+      {
+        "name": "War Doctrine of Biotechnological",
+        "row": 3,
+        "prerequisites": [
+          "Happiness of Biotechnological"
+        ]
+      },
+      {
+        "name": "Agronomy of Biotechnological",
+        "row": 4,
+        "prerequisites": [
+          "War Doctrine of Biotechnological"
+        ]
+      },
+      {
+        "name": "Survival of Biotechnological",
+        "row": 5,
+        "prerequisites": [
+          "Agronomy of Biotechnological"
+        ]
+      },
+      {
+        "name": "Politics of Biotechnological",
+        "row": 6,
+        "prerequisites": [
+          "Survival of Biotechnological"
+        ]
+      },
+      {
+        "name": "Security of Biotechnological",
+        "row": 7,
+        "prerequisites": [
+          "Politics of Biotechnological"
+        ]
+      },
+      {
+        "name": "Arts of Biotechnological",
+        "row": 8,
+        "prerequisites": [
+          "Security of Biotechnological"
+        ]
+      },
+      {
+        "name": "Logistics of Biotechnological",
+        "row": 9,
+        "prerequisites": [
+          "Arts of Biotechnological"
+        ]
+      },
+      {
+        "name": "Tools of Biotechnological",
+        "row": 10,
+        "prerequisites": [
+          "Logistics of Biotechnological"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 79,
+    "era": "Cybernetic Era",
+    "techCost": 1776,
+    "buildingCost": 3552,
+    "wonderCost": 15984,
+    "techs": [
+      {
+        "name": "Law of Cybernetic",
+        "row": 1,
+        "prerequisites": [
+          "Integrated infrastructure"
+        ]
+      },
+      {
+        "name": "Education of Cybernetic",
+        "row": 2,
+        "prerequisites": [
+          "Law of Cybernetic"
+        ]
+      },
+      {
+        "name": "Reforestation of Cybernetic",
+        "row": 3,
+        "prerequisites": [
+          "Education of Cybernetic"
+        ]
+      },
+      {
+        "name": "Futurism of Cybernetic",
+        "row": 4,
+        "prerequisites": [
+          "Reforestation of Cybernetic"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence of Cybernetic",
+        "row": 5,
+        "prerequisites": [
+          "Futurism of Cybernetic"
+        ]
+      },
+      {
+        "name": "Android Engineering of Cybernetic",
+        "row": 6,
+        "prerequisites": [
+          "Artificial Intelligence of Cybernetic"
+        ]
+      },
+      {
+        "name": "Android Factions of Cybernetic",
+        "row": 7,
+        "prerequisites": [
+          "Android Engineering of Cybernetic"
+        ]
+      },
+      {
+        "name": "Culture of Cybernetic",
+        "row": 8,
+        "prerequisites": [
+          "Android Factions of Cybernetic"
+        ]
+      },
+      {
+        "name": "Religion of Cybernetic",
+        "row": 9,
+        "prerequisites": [
+          "Culture of Cybernetic"
+        ]
+      },
+      {
+        "name": "Spaceflight of Cybernetic",
+        "row": 10,
+        "prerequisites": [
+          "Religion of Cybernetic"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 80,
+    "era": "Space Era",
+    "techCost": 2220,
+    "buildingCost": 4440,
+    "wonderCost": 19980,
+    "techs": [
+      {
+        "name": "Astronomy of Space",
+        "row": 1,
+        "prerequisites": [
+          "Space habitats"
+        ]
+      },
+      {
+        "name": "Medicine of Space",
+        "row": 2,
+        "prerequisites": [
+          "Astronomy of Space"
+        ]
+      },
+      {
+        "name": "Biology of Space",
+        "row": 3,
+        "prerequisites": [
+          "Medicine of Space"
+        ]
+      },
+      {
+        "name": "Chemistry of Space",
+        "row": 4,
+        "prerequisites": [
+          "Biology of Space"
+        ]
+      },
+      {
+        "name": "Physics of Space",
+        "row": 5,
+        "prerequisites": [
+          "Chemistry of Space"
+        ]
+      },
+      {
+        "name": "Economy of Space",
+        "row": 6,
+        "prerequisites": [
+          "Physics of Space"
+        ]
+      },
+      {
+        "name": "Trade of Space",
+        "row": 7,
+        "prerequisites": [
+          "Economy of Space"
+        ]
+      },
+      {
+        "name": "Maritime Systems of Space",
+        "row": 8,
+        "prerequisites": [
+          "Trade of Space"
+        ]
+      },
+      {
+        "name": "Mining of Space",
+        "row": 9,
+        "prerequisites": [
+          "Maritime Systems of Space"
+        ]
+      },
+      {
+        "name": "Construction of Space",
+        "row": 10,
+        "prerequisites": [
+          "Mining of Space"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 81,
+    "era": "Interstellar Era",
+    "techCost": 2776,
+    "buildingCost": 5552,
+    "wonderCost": 24984,
+    "techs": [
+      {
+        "name": "Ecology of Interstellar",
+        "row": 1,
+        "prerequisites": [
+          "Deep space habitats"
+        ]
+      },
+      {
+        "name": "Cybernetics of Interstellar",
+        "row": 2,
+        "prerequisites": [
+          "Ecology of Interstellar"
+        ]
+      },
+      {
+        "name": "Well-being of Interstellar",
+        "row": 3,
+        "prerequisites": [
+          "Cybernetics of Interstellar"
+        ]
+      },
+      {
+        "name": "Happiness of Interstellar",
+        "row": 4,
+        "prerequisites": [
+          "Well-being of Interstellar"
+        ]
+      },
+      {
+        "name": "War Doctrine of Interstellar",
+        "row": 5,
+        "prerequisites": [
+          "Happiness of Interstellar"
+        ]
+      },
+      {
+        "name": "Agronomy of Interstellar",
+        "row": 6,
+        "prerequisites": [
+          "War Doctrine of Interstellar"
+        ]
+      },
+      {
+        "name": "Survival of Interstellar",
+        "row": 7,
+        "prerequisites": [
+          "Agronomy of Interstellar"
+        ]
+      },
+      {
+        "name": "Politics of Interstellar",
+        "row": 8,
+        "prerequisites": [
+          "Survival of Interstellar"
+        ]
+      },
+      {
+        "name": "Security of Interstellar",
+        "row": 9,
+        "prerequisites": [
+          "Politics of Interstellar"
+        ]
+      },
+      {
+        "name": "Arts of Interstellar",
+        "row": 10,
+        "prerequisites": [
+          "Security of Interstellar"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 82,
+    "era": "Transhumanist Era",
+    "techCost": 3470,
+    "buildingCost": 6940,
+    "wonderCost": 31230,
+    "techs": [
+      {
+        "name": "Logistics of Transhumanist",
+        "row": 1,
+        "prerequisites": [
+          "Postscarcity logistics"
+        ]
+      },
+      {
+        "name": "Tools of Transhumanist",
+        "row": 2,
+        "prerequisites": [
+          "Logistics of Transhumanist"
+        ]
+      },
+      {
+        "name": "Law of Transhumanist",
+        "row": 3,
+        "prerequisites": [
+          "Tools of Transhumanist"
+        ]
+      },
+      {
+        "name": "Education of Transhumanist",
+        "row": 4,
+        "prerequisites": [
+          "Law of Transhumanist"
+        ]
+      },
+      {
+        "name": "Reforestation of Transhumanist",
+        "row": 5,
+        "prerequisites": [
+          "Education of Transhumanist"
+        ]
+      },
+      {
+        "name": "Futurism of Transhumanist",
+        "row": 6,
+        "prerequisites": [
+          "Reforestation of Transhumanist"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence of Transhumanist",
+        "row": 7,
+        "prerequisites": [
+          "Futurism of Transhumanist"
+        ]
+      },
+      {
+        "name": "Android Engineering of Transhumanist",
+        "row": 8,
+        "prerequisites": [
+          "Artificial Intelligence of Transhumanist"
+        ]
+      },
+      {
+        "name": "Android Factions of Transhumanist",
+        "row": 9,
+        "prerequisites": [
+          "Android Engineering of Transhumanist"
+        ]
+      },
+      {
+        "name": "Culture of Transhumanist",
+        "row": 10,
+        "prerequisites": [
+          "Android Factions of Transhumanist"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 83,
+    "era": "Posthuman Era",
+    "techCost": 4336,
+    "buildingCost": 8672,
+    "wonderCost": 39024,
+    "techs": [
+      {
+        "name": "Religion of Posthuman",
+        "row": 1,
+        "prerequisites": [
+          "Advanced habitats"
+        ]
+      },
+      {
+        "name": "Spaceflight of Posthuman",
+        "row": 2,
+        "prerequisites": [
+          "Religion of Posthuman"
+        ]
+      },
+      {
+        "name": "Astronomy of Posthuman",
+        "row": 3,
+        "prerequisites": [
+          "Spaceflight of Posthuman"
+        ]
+      },
+      {
+        "name": "Medicine of Posthuman",
+        "row": 4,
+        "prerequisites": [
+          "Astronomy of Posthuman"
+        ]
+      },
+      {
+        "name": "Biology of Posthuman",
+        "row": 5,
+        "prerequisites": [
+          "Medicine of Posthuman"
+        ]
+      },
+      {
+        "name": "Chemistry of Posthuman",
+        "row": 6,
+        "prerequisites": [
+          "Biology of Posthuman"
+        ]
+      }
+    ]
   }
 ]

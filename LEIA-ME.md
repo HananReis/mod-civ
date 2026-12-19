@@ -1,8 +1,8 @@
 # UNICIV — Evolution of Civilizations
 
-## Versão 0.3
+## Versão 0.4
 
-Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 216 pesquisas, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. A base Gods & Kings fornece os demais objetos e as regras nativas.
+Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 432 pesquisas, 200 recursos, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. A base Gods & Kings fornece os demais objetos e as regras nativas.
 
 ## Instalação
 
@@ -21,6 +21,10 @@ O mod inclui traduções para o conteúdo próprio em `jsons/translations/Brazil
 Novas culturas (arroz, milho, batata e mandioca), cultivos de luxo (chá, café e cacau), borracha, madeira, argila, pedra de construção e calcário aparecem nas regiões apropriadas. Agronomia amplia o acesso às culturas e as melhorias de arrozais, rotação de culturas e agrofloresta oferecem novas escolhas agrícolas.
 
 Madeira, pedra, tijolos, cimento e aço sustentam uma cadeia de melhorias e edifícios residenciais. Os edifícios consomem os materiais indicados quando a produção começa; olarias, cimenteiras e fundições transformam recursos extraídos em materiais de construção. O Unciv não tem um limite de moradia configurável por mods: estas construções representam a evolução da infraestrutura urbana com efeitos de jogo nativos, não um novo sistema de capacidade populacional.
+
+Nesta versão foram adicionados 150 recursos inéditos, chegando a 200 recursos. A expansão cobre alimentos ancestrais e resilientes, especiarias, fibras, madeira, materiais cerâmicos e de construção, metais, minerais energéticos e recursos industriais. Os recursos estão vinculados a tecnologias da árvore principal e das novas ramificações.
+
+As novas pesquisas dobram a árvore original, passando de 216 para 432 tecnologias distribuídas pelas 22 eras. As ramificações ampliam bem-estar, felicidade, guerra, agronomia, sobrevivência, política, segurança, artes, logística, ferramentas, direito, educação, reflorestamento, futurismo, inteligência artificial, engenharia Android, facções Android, cultura, religião, espaço, astronomia, medicina, biologia, química, física, economia, comércio, mineração e construção.
 
 ## Civilizações jogáveis
 

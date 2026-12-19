@@ -1041,5 +1041,3029 @@
       "default": 2,
       "abundant": 3
     }
+  },
+  {
+    "name": "Quinoa",
+    "resourceType": "Bonus",
+    "revealedBy": "Ancestral knowledge",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Quinoa of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Seasonal gathering",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Quinoa of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Shelter making",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Quinoa of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Stone shaping",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Quinoa of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Oral traditions",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Quinoa of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Kinship networks",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Amaranth",
+    "resourceType": "Bonus",
+    "revealedBy": "Controlled fire",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Amaranth of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Rock shelters",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Amaranth of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Seasonal migration",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Amaranth of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Bone working",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Amaranth of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Collective gathering",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Amaranth of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Cave art",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Millet",
+    "resourceType": "Bonus",
+    "revealedBy": "Agriculture",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Millet of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Cultivation practices",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Millet of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Seed selection",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Millet of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Animal tending",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Millet of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Ground stone tools",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Millet of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Permanent homes",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Desert"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Buckwheat",
+    "resourceType": "Bonus",
+    "revealedBy": "Fiber weaving",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Grassland"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Tundra] tiles>"
+    ]
+  },
+  {
+    "name": "Buckwheat of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Pottery",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Grassland"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Tundra] tiles>"
+    ]
+  },
+  {
+    "name": "Buckwheat of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Animal Husbandry",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Grassland"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Tundra] tiles>"
+    ]
+  },
+  {
+    "name": "Buckwheat of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Archery",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Grassland"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Tundra] tiles>"
+    ]
+  },
+  {
+    "name": "Buckwheat of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Mining",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Grassland"
+    ],
+    "improvement": "Farm",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Tundra] tiles>"
+    ]
+  },
+  {
+    "name": "Buckwheat of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Village organization",
+    "terrainsCanBeFoundOn": [
+      "Tundra",
+      "Grassland"
+    ],
+    "improvement": "Farm",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Tundra] tiles>"
+    ]
+  },
+  {
+    "name": "Chestnuts",
+    "resourceType": "Bonus",
+    "revealedBy": "Pottery kilns",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Camp",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Chestnuts of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Water channels",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Camp",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Chestnuts of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Food storage",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Camp",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Chestnuts of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Local exchange",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Camp",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Chestnuts of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Village councils",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Camp",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Chestnuts of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Copper working",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Camp",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Saffron",
+    "resourceType": "Luxury",
+    "revealedBy": "Ore prospecting",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Saffron of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Craft specialization",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Saffron of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Stone foundations",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Saffron of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Woodworking",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Saffron of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Trade routes",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Saffron of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Counting tokens",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Vanilla",
+    "resourceType": "Luxury",
+    "revealedBy": "Sailing",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Vanilla of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Calendar",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Vanilla of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Writing",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Vanilla of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Trapping",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Vanilla of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "The Wheel",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Vanilla of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Masonry",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Cardamom",
+    "resourceType": "Luxury",
+    "revealedBy": "Bronze Working",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Hill"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Cardamom of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Urban administration",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Hill"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Cardamom of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Bronze casting",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Hill"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Cardamom of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Brickmaking",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Hill"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Cardamom of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Scribal schools",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Hill"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Cardamom of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Irrigation networks",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Hill"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Jungle] tiles>"
+    ]
+  },
+  {
+    "name": "Truffles 2",
+    "resourceType": "Luxury",
+    "revealedBy": "Merchant contracts",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Truffles of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "City temples",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Truffles of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Optics",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Truffles of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Horseback Riding",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Truffles of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Mathematics",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Truffles of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Construction",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Honeycomb",
+    "resourceType": "Luxury",
+    "revealedBy": "Iron working",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Honeycomb of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Regional roads",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Honeycomb of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Agricultural terraces",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Honeycomb of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Alphabetic writing",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Honeycomb of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Tax records",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Honeycomb of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Urban fortifications",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Camp",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Cork",
+    "resourceType": "Luxury",
+    "revealedBy": "Philosophy",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Lumber mill",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Cork of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Drama and Poetry",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Lumber mill",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Cork of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Currency",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Lumber mill",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Cork of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Engineering",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Lumber mill",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Cork of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Iron Working",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Lumber mill",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Cork of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Classical scholarship",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Hill"
+    ],
+    "improvement": "Lumber mill",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Forest] tiles>"
+    ]
+  },
+  {
+    "name": "Silk 2",
+    "resourceType": "Luxury",
+    "revealedBy": "Formal logic",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Silk of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Public assemblies",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Silk of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Civil law",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Silk of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Water engineering",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Silk of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Geographical surveys",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Silk of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Theology",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Cotton 2",
+    "resourceType": "Luxury",
+    "revealedBy": "Civil Service",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Cotton of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Guilds",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Cotton of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Metal Casting",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Cotton of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Compass",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Cotton of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Education",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Cotton of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Chivalry",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Flax",
+    "resourceType": "Luxury",
+    "revealedBy": "Machinery",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Flax of the North",
+    "resourceType": "Luxury",
+    "revealedBy": "Physics",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Flax of the South",
+    "resourceType": "Luxury",
+    "revealedBy": "Steel",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Flax of the Highlands",
+    "resourceType": "Luxury",
+    "revealedBy": "Medieval institutions",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Flax of the Coast",
+    "resourceType": "Luxury",
+    "revealedBy": "Guild workshops",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Flax of the Frontier",
+    "resourceType": "Luxury",
+    "revealedBy": "Monastic learning",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Plantation",
+    "gold": 1,
+    "improvementStats": {
+      "gold": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Plains] tiles>"
+    ]
+  },
+  {
+    "name": "Wool",
+    "resourceType": "Bonus",
+    "revealedBy": "Crop rotation",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Pasture",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Wool of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Regional markets",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Pasture",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Wool of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Municipal charters",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Pasture",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Wool of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Agronomy",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Pasture",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Wool of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Astronomy",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Pasture",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Wool of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Acoustics",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Pasture",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Clay 2",
+    "resourceType": "Bonus",
+    "revealedBy": "Banking",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Flood plains"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Clay of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Printing Press",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Flood plains"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Clay of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Gunpowder",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Flood plains"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Clay of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Oceanic navigation",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Flood plains"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Clay of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Cartography workshops",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Flood plains"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Clay of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Marine insurance",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Flood plains"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Grassland] tiles>"
+    ]
+  },
+  {
+    "name": "Limestone 2",
+    "resourceType": "Bonus",
+    "revealedBy": "Overseas commerce",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Limestone of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Printing networks",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Limestone of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Astronomical tables",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Limestone of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Navigation",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Limestone of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "Architecture",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Limestone of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Economics",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Sandstone",
+    "resourceType": "Bonus",
+    "revealedBy": "Metallurgy",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Sandstone of the North",
+    "resourceType": "Bonus",
+    "revealedBy": "Chemistry",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Sandstone of the South",
+    "resourceType": "Bonus",
+    "revealedBy": "Early modern administration",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Sandstone of the Highlands",
+    "resourceType": "Bonus",
+    "revealedBy": "Public treasuries",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Sandstone of the Coast",
+    "resourceType": "Bonus",
+    "revealedBy": "State logistics",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvement": "Quarry",
+    "food": 1,
+    "production": 0,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Sandstone of the Frontier",
+    "resourceType": "Bonus",
+    "revealedBy": "Experimental science",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Plains"
+    ],
+    "improvement": "Quarry",
+    "food": 0,
+    "production": 1,
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Basalt",
+    "resourceType": "Strategic",
+    "revealedBy": "Canal engineering",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Basalt of the North",
+    "resourceType": "Strategic",
+    "revealedBy": "Commercial exchanges",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Basalt of the South",
+    "resourceType": "Strategic",
+    "revealedBy": "Archaeology",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Basalt of the Highlands",
+    "resourceType": "Strategic",
+    "revealedBy": "Scientific Theory",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Basalt of the Coast",
+    "resourceType": "Strategic",
+    "revealedBy": "Industrialization",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Basalt of the Frontier",
+    "resourceType": "Strategic",
+    "revealedBy": "Rifling",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Jungle"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Obsidian",
+    "resourceType": "Strategic",
+    "revealedBy": "Military Science",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Obsidian of the North",
+    "resourceType": "Strategic",
+    "revealedBy": "Fertilizer",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Obsidian of the South",
+    "resourceType": "Strategic",
+    "revealedBy": "Mechanized production",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Obsidian of the Highlands",
+    "resourceType": "Strategic",
+    "revealedBy": "Factory organization",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Obsidian of the Coast",
+    "resourceType": "Strategic",
+    "revealedBy": "Rail transport",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Obsidian of the Frontier",
+    "resourceType": "Strategic",
+    "revealedBy": "Industrial chemistry",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Desert"
+    ],
+    "improvement": "Quarry",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Graphite",
+    "resourceType": "Strategic",
+    "revealedBy": "Steam logistics",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Graphite of the North",
+    "resourceType": "Strategic",
+    "revealedBy": "Public sanitation",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Graphite of the South",
+    "resourceType": "Strategic",
+    "revealedBy": "Concrete engineering",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Graphite of the Highlands",
+    "resourceType": "Strategic",
+    "revealedBy": "Biology",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Graphite of the Coast",
+    "resourceType": "Strategic",
+    "revealedBy": "Electricity",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Graphite of the Frontier",
+    "resourceType": "Strategic",
+    "revealedBy": "Steam Power",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Mountain"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Lithium",
+    "resourceType": "Strategic",
+    "revealedBy": "Dynamite",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Lithium of the North",
+    "resourceType": "Strategic",
+    "revealedBy": "Electrical networks",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Lithium of the South",
+    "resourceType": "Strategic",
+    "revealedBy": "Power distribution",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Lithium of the Highlands",
+    "resourceType": "Strategic",
+    "revealedBy": "Telegraph networks",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Lithium of the Coast",
+    "resourceType": "Strategic",
+    "revealedBy": "Electric manufacturing",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Lithium of the Frontier",
+    "resourceType": "Strategic",
+    "revealedBy": "Urban lighting",
+    "terrainsCanBeFoundOn": [
+      "Desert",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Desert] tiles>"
+    ]
+  },
+  {
+    "name": "Cobalt",
+    "resourceType": "Strategic",
+    "revealedBy": "Technical institutes",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Cobalt of the North",
+    "resourceType": "Strategic",
+    "revealedBy": "Refrigeration",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Cobalt of the South",
+    "resourceType": "Strategic",
+    "revealedBy": "Radio",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Cobalt of the Highlands",
+    "resourceType": "Strategic",
+    "revealedBy": "Replaceable Parts",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Cobalt of the Coast",
+    "resourceType": "Strategic",
+    "revealedBy": "Flight",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Cobalt of the Frontier",
+    "resourceType": "Strategic",
+    "revealedBy": "Railroads",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Forest"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Nickel",
+    "resourceType": "Strategic",
+    "revealedBy": "Plastics",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Nickel of the North",
+    "resourceType": "Strategic",
+    "revealedBy": "Electronics",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Nickel of the South",
+    "resourceType": "Strategic",
+    "revealedBy": "Ballistics",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Nickel of the Highlands",
+    "resourceType": "Strategic",
+    "revealedBy": "Combustion",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Nickel of the Coast",
+    "resourceType": "Strategic",
+    "revealedBy": "Modern infrastructure",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Nickel of the Frontier",
+    "resourceType": "Strategic",
+    "revealedBy": "Mass transit",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Hill] tiles>"
+    ]
+  },
+  {
+    "name": "Titanium",
+    "resourceType": "Strategic",
+    "revealedBy": "Clinical medicine",
+    "terrainsCanBeFoundOn": [
+      "Mountain",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [100] <in [Mountain] tiles>"
+    ]
+  },
+  {
+    "name": "Titanium of the North",
+    "resourceType": "Strategic",
+    "revealedBy": "Broadcast networks",
+    "terrainsCanBeFoundOn": [
+      "Mountain",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [90] <in [Mountain] tiles>"
+    ]
+  },
+  {
+    "name": "Titanium of the South",
+    "resourceType": "Strategic",
+    "revealedBy": "Industrial standards",
+    "terrainsCanBeFoundOn": [
+      "Mountain",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [80] <in [Mountain] tiles>"
+    ]
+  },
+  {
+    "name": "Titanium of the Highlands",
+    "resourceType": "Strategic",
+    "revealedBy": "Public education",
+    "terrainsCanBeFoundOn": [
+      "Mountain",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [70] <in [Mountain] tiles>"
+    ]
+  },
+  {
+    "name": "Titanium of the Coast",
+    "resourceType": "Strategic",
+    "revealedBy": "Pharmaceuticals",
+    "terrainsCanBeFoundOn": [
+      "Mountain",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [60] <in [Mountain] tiles>"
+    ]
+  },
+  {
+    "name": "Titanium of the Frontier",
+    "resourceType": "Strategic",
+    "revealedBy": "Atomic Theory",
+    "terrainsCanBeFoundOn": [
+      "Mountain",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "production": 1,
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    },
+    "improvementStats": {
+      "production": 1
+    },
+    "uniques": [
+      "Generated with weight [50] <in [Mountain] tiles>"
+    ]
   }
 ]
