@@ -6,7 +6,11 @@ Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 212 pesquisas, 168 con
 
 ## Instalação
 
-Extraia Evolution-of-Civilizations.zip. A pasta Evolution-of-Civilizations deve conter diretamente jsons, Images, game.atlas e game.png. Copie essa pasta para a pasta mods do Unciv. No jogo, selecione o conjunto de regras base ao criar uma partida nova. No Android, a localização da pasta depende da versão e das permissões de armazenamento do aplicativo. Os arquivos do atlas já estão incluídos.
+Baixe este repositório como ZIP pelo GitHub e extraia a pasta baixada. Ela deve conter diretamente `jsons`, `Images`, `game.atlas` e `game.png`. Copie essa pasta para a pasta `mods` do Unciv. No jogo, selecione o conjunto de regras base ao criar uma partida nova. No Android, a localização da pasta depende da versão e das permissões de armazenamento do aplicativo. Os arquivos do atlas já estão incluídos.
+
+## Português do Brasil
+
+O mod inclui traduções para o conteúdo próprio em `jsons/translations/Brazilian_Portuguese.properties`. Selecione **Português (Brasil)** nas configurações de idioma do Unciv. Os nomes e textos do jogo base usam a tradução fornecida pelo próprio Unciv.
 
 ## Validação
 
