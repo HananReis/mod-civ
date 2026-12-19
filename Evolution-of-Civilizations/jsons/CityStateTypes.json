@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Cultured",
+    "friendBonusUniques": [
+      "[+3 Culture] <before the [Medieval Era]>",
+      "[+6 Culture] <starting from the [Medieval Era]> <before the [Industrial Era]>",
+      "[+13 Culture] <starting from the [Industrial Era]>"
+    ],
+    "allyBonusUniques": [
+      "[+6 Culture] <before the [Medieval Era]>",
+      "[+12 Culture] <starting from the [Medieval Era]> <before the [Industrial Era]>",
+      "[+26 Culture] <starting from the [Industrial Era]>"
+    ],
+    "color": [
+      139,
+      96,
+      255
+    ]
+  },
+  {
+    "name": "Maritime",
+    "friendBonusUniques": [
+      "[+2 Food] [in capital]"
+    ],
+    "allyBonusUniques": [
+      "[+2 Food] [in capital]",
+      "[+1 Food] [in all cities]"
+    ],
+    "uniques": [
+      "Start bias [Coast]"
+    ],
+    "color": [
+      56,
+      255,
+      112
+    ]
+  },
+  {
+    "name": "Mercantile",
+    "friendBonusUniques": [
+      "[+2 Happiness] <before the [Medieval Era]>",
+      "[+3 Happiness] <starting from the [Medieval Era]>"
+    ],
+    "allyBonusUniques": [
+      "[+2 Happiness] <before the [Medieval Era]>",
+      "[+3 Happiness] <starting from the [Medieval Era]>",
+      "Provides a unique luxury"
+    ],
+    "color": [
+      255,
+      216,
+      0
+    ]
+  },
+  {
+    "name": "Militaristic",
+    "friendBonusUniques": [
+      "Provides [{non-[Scout]} {Military} {Land}] units every ≈[20] turns"
+    ],
+    "allyBonusUniques": [
+      "Provides [{non-[Scout]} {Military} {Land}] units every ≈[17] turns"
+    ],
+    "color": [
+      255,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "Religious",
+    "friendBonusUniques": [
+      "[+3 Faith] <before the [Medieval Era]>",
+      "[+6 Faith] <starting from the [Medieval Era]> <before the [Industrial Era]>",
+      "[+13 Faith] <starting from the [Industrial Era]>"
+    ],
+    "allyBonusUniques": [
+      "[+6 Faith] <before the [Medieval Era]>",
+      "[+12 Faith] <starting from the [Medieval Era]> <before the [Industrial Era]>",
+      "[+26 Faith] <starting from the [Industrial Era]>"
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ]
+  }
+]

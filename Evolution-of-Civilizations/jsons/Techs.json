@@ -1,0 +1,2413 @@
+[
+  {
+    "columnNumber": 0,
+    "era": "Ancestral Era",
+    "techCost": 20,
+    "buildingCost": 40,
+    "wonderCost": 185,
+    "techs": [
+      {
+        "name": "Ancestral knowledge",
+        "row": 2,
+        "uniques": [
+          "Starting tech"
+        ]
+      },
+      {
+        "name": "Seasonal gathering",
+        "row": 6
+      },
+      {
+        "name": "Shelter making",
+        "row": 10
+      }
+    ]
+  },
+  {
+    "columnNumber": 1,
+    "era": "Ancestral Era",
+    "techCost": 20,
+    "buildingCost": 40,
+    "wonderCost": 185,
+    "techs": [
+      {
+        "name": "Stone shaping",
+        "row": 2,
+        "prerequisites": [
+          "Ancestral knowledge"
+        ]
+      },
+      {
+        "name": "Oral traditions",
+        "row": 6,
+        "prerequisites": [
+          "Seasonal gathering"
+        ]
+      },
+      {
+        "name": "Kinship networks",
+        "row": 10,
+        "prerequisites": [
+          "Shelter making"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 2,
+    "era": "Paleolithic Era",
+    "techCost": 25,
+    "buildingCost": 48,
+    "wonderCost": 215,
+    "techs": [
+      {
+        "name": "Controlled fire",
+        "row": 2,
+        "prerequisites": [
+          "Stone shaping"
+        ]
+      },
+      {
+        "name": "Rock shelters",
+        "row": 6,
+        "prerequisites": [
+          "Stone shaping"
+        ]
+      },
+      {
+        "name": "Seasonal migration",
+        "row": 10,
+        "prerequisites": [
+          "Stone shaping"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 3,
+    "era": "Paleolithic Era",
+    "techCost": 25,
+    "buildingCost": 48,
+    "wonderCost": 215,
+    "techs": [
+      {
+        "name": "Bone working",
+        "row": 2,
+        "prerequisites": [
+          "Controlled fire"
+        ]
+      },
+      {
+        "name": "Collective gathering",
+        "row": 6,
+        "prerequisites": [
+          "Rock shelters"
+        ]
+      },
+      {
+        "name": "Cave art",
+        "row": 10,
+        "prerequisites": [
+          "Seasonal migration"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 4,
+    "era": "Neolithic Era",
+    "techCost": 31,
+    "buildingCost": 57,
+    "wonderCost": 249,
+    "techs": [
+      {
+        "name": "Agriculture",
+        "row": 6,
+        "quote": "'Where tillage begins, other arts follow. The farmers therefore are the founders of human civilization.' - Daniel Webster",
+        "uniques": [],
+        "prerequisites": [
+          "Bone working"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 5,
+    "era": "Neolithic Era",
+    "techCost": 31,
+    "buildingCost": 57,
+    "wonderCost": 249,
+    "techs": [
+      {
+        "name": "Cultivation practices",
+        "row": 2,
+        "prerequisites": [
+          "Bone working"
+        ]
+      },
+      {
+        "name": "Seed selection",
+        "row": 6,
+        "prerequisites": [
+          "Bone working"
+        ]
+      },
+      {
+        "name": "Animal tending",
+        "row": 10,
+        "prerequisites": [
+          "Bone working"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 6,
+    "era": "Neolithic Era",
+    "techCost": 31,
+    "buildingCost": 57,
+    "wonderCost": 249,
+    "techs": [
+      {
+        "name": "Ground stone tools",
+        "row": 2,
+        "prerequisites": [
+          "Cultivation practices"
+        ]
+      },
+      {
+        "name": "Permanent homes",
+        "row": 6,
+        "prerequisites": [
+          "Seed selection"
+        ]
+      },
+      {
+        "name": "Fiber weaving",
+        "row": 10,
+        "prerequisites": [
+          "Animal tending"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 7,
+    "era": "First Settlements Era",
+    "techCost": 39,
+    "buildingCost": 67,
+    "wonderCost": 289,
+    "techs": [
+      {
+        "name": "Pottery",
+        "row": 2,
+        "prerequisites": [
+          "Agriculture",
+          "Ground stone tools"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Shall the clay say to him that fashioneth it, what makest thou?' - Bible Isaiah 45:9"
+      },
+      {
+        "name": "Animal Husbandry",
+        "row": 5,
+        "prerequisites": [
+          "Agriculture",
+          "Ground stone tools"
+        ],
+        "quote": "'Thou shalt not muzzle the ox when he treadeth out the corn.' - Bible Deuteronomy 25:4"
+      },
+      {
+        "name": "Archery",
+        "row": 7,
+        "prerequisites": [
+          "Agriculture",
+          "Ground stone tools"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The haft of the arrow has been feathered with one of the eagle's own plumes, we often give our enemies the means of our own destruction' - Aesop"
+      },
+      {
+        "name": "Mining",
+        "row": 9,
+        "prerequisites": [
+          "Agriculture",
+          "Ground stone tools"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The meek shall inherit the Earth, but not its mineral rights.' - J. Paul Getty"
+      }
+    ]
+  },
+  {
+    "columnNumber": 8,
+    "era": "First Settlements Era",
+    "techCost": 39,
+    "buildingCost": 67,
+    "wonderCost": 289,
+    "techs": [
+      {
+        "name": "Village organization",
+        "row": 2,
+        "prerequisites": [
+          "Ground stone tools"
+        ]
+      },
+      {
+        "name": "Pottery kilns",
+        "row": 6,
+        "prerequisites": [
+          "Ground stone tools"
+        ]
+      },
+      {
+        "name": "Water channels",
+        "row": 10,
+        "prerequisites": [
+          "Ground stone tools"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 9,
+    "era": "First Settlements Era",
+    "techCost": 39,
+    "buildingCost": 67,
+    "wonderCost": 289,
+    "techs": [
+      {
+        "name": "Food storage",
+        "row": 2,
+        "prerequisites": [
+          "Village organization"
+        ]
+      },
+      {
+        "name": "Local exchange",
+        "row": 6,
+        "prerequisites": [
+          "Pottery kilns"
+        ]
+      },
+      {
+        "name": "Village councils",
+        "row": 10,
+        "prerequisites": [
+          "Water channels"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 10,
+    "era": "Copper Era",
+    "techCost": 49,
+    "buildingCost": 80,
+    "wonderCost": 335,
+    "techs": [
+      {
+        "name": "Copper working",
+        "row": 2,
+        "prerequisites": [
+          "Food storage"
+        ]
+      },
+      {
+        "name": "Ore prospecting",
+        "row": 6,
+        "prerequisites": [
+          "Food storage"
+        ]
+      },
+      {
+        "name": "Craft specialization",
+        "row": 10,
+        "prerequisites": [
+          "Food storage"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 11,
+    "era": "Copper Era",
+    "techCost": 49,
+    "buildingCost": 80,
+    "wonderCost": 335,
+    "techs": [
+      {
+        "name": "Stone foundations",
+        "row": 2,
+        "prerequisites": [
+          "Copper working"
+        ]
+      },
+      {
+        "name": "Trade routes",
+        "row": 6,
+        "prerequisites": [
+          "Ore prospecting"
+        ]
+      },
+      {
+        "name": "Counting tokens",
+        "row": 10,
+        "prerequisites": [
+          "Craft specialization"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 12,
+    "era": "Bronze Era",
+    "techCost": 61,
+    "buildingCost": 95,
+    "wonderCost": 389,
+    "techs": [
+      {
+        "name": "Sailing",
+        "row": 1,
+        "prerequisites": [
+          "Pottery",
+          "Stone foundations"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'He who commands the sea has command of everything.' - Themistocles"
+      },
+      {
+        "name": "Calendar",
+        "row": 2,
+        "prerequisites": [
+          "Pottery",
+          "Stone foundations"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'So teach us to number our days, so that we may apply our hearts unto wisdom.' - Bible Psalms 90:12"
+      },
+      {
+        "name": "Writing",
+        "row": 3,
+        "prerequisites": [
+          "Pottery",
+          "Stone foundations"
+        ],
+        "uniques": [
+          "Enables establishment of embassies <Civilopedia link [Tutorials/Embassies]>"
+        ],
+        "quote": "'He who destroys a good book kills reason itself.' - John Milton"
+      },
+      {
+        "name": "Trapping",
+        "row": 5,
+        "prerequisites": [
+          "Animal Husbandry",
+          "Stone foundations"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Even brute beasts and wandering birds do not fall into the same traps or nets twice.' - Saint Jerome"
+      },
+      {
+        "name": "The Wheel",
+        "row": 7,
+        "prerequisites": [
+          "Animal Husbandry",
+          "Archery",
+          "Stone foundations"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Wisdom and virtue are like the two wheels of a cart.' - Japanese proverb"
+      },
+      {
+        "name": "Masonry",
+        "row": 9,
+        "prerequisites": [
+          "Mining",
+          "Stone foundations"
+        ],
+        "quote": "'How happy are those whose walls already rise!' - Virgil"
+      },
+      {
+        "name": "Bronze Working",
+        "row": 10,
+        "prerequisites": [
+          "Mining",
+          "Stone foundations"
+        ],
+        "uniques": [
+          "[+50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Here Hector entered, with a spear eleven cubits long in his hand; the bronze point gleamed in front of him, and was fastened to the shaft of the spear by a ring of gold.' - Homer"
+      }
+    ]
+  },
+  {
+    "columnNumber": 13,
+    "era": "Bronze Era",
+    "techCost": 61,
+    "buildingCost": 95,
+    "wonderCost": 389,
+    "techs": [
+      {
+        "name": "Urban administration",
+        "row": 2,
+        "prerequisites": [
+          "Stone foundations"
+        ]
+      },
+      {
+        "name": "Bronze casting",
+        "row": 6,
+        "prerequisites": [
+          "Stone foundations"
+        ]
+      },
+      {
+        "name": "Scribal schools",
+        "row": 10,
+        "prerequisites": [
+          "Stone foundations"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 14,
+    "era": "Bronze Era",
+    "techCost": 61,
+    "buildingCost": 95,
+    "wonderCost": 389,
+    "techs": [
+      {
+        "name": "Irrigation networks",
+        "row": 2,
+        "prerequisites": [
+          "Urban administration"
+        ]
+      },
+      {
+        "name": "Merchant contracts",
+        "row": 6,
+        "prerequisites": [
+          "Bronze casting"
+        ]
+      },
+      {
+        "name": "City temples",
+        "row": 10,
+        "prerequisites": [
+          "Scribal schools"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 15,
+    "era": "Iron Era",
+    "techCost": 76,
+    "buildingCost": 114,
+    "wonderCost": 451,
+    "techs": [
+      {
+        "name": "Optics",
+        "cost": 85,
+        "row": 1,
+        "prerequisites": [
+          "Sailing",
+          "Irrigation networks"
+        ],
+        "uniques": [
+          "Enables embarkation for land units"
+        ],
+        "quote": "'He made an instrument to know if the moon shine at full or no.' - Samuel Butler"
+      },
+      {
+        "name": "Horseback Riding",
+        "row": 5,
+        "prerequisites": [
+          "Trapping",
+          "The Wheel",
+          "Irrigation networks"
+        ],
+        "uniques": [
+          "[+50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'A Horse! A Horse! My kingdom for a horse!' - Shakespeare (Richard III)"
+      },
+      {
+        "name": "Mathematics",
+        "row": 7,
+        "prerequisites": [
+          "The Wheel",
+          "Irrigation networks"
+        ],
+        "quote": "'Mathematics is the gate and key to the sciences.' - Roger Bacon"
+      },
+      {
+        "name": "Construction",
+        "row": 9,
+        "prerequisites": [
+          "Masonry",
+          "The Wheel",
+          "Irrigation networks"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Three things are to be looked to in a building: that it stands on the right spot; that it be securely founded; that it be successfully executed.' - Johann Wolfgang von Goethe"
+      }
+    ]
+  },
+  {
+    "columnNumber": 16,
+    "era": "Iron Era",
+    "techCost": 76,
+    "buildingCost": 114,
+    "wonderCost": 451,
+    "techs": [
+      {
+        "name": "Iron working",
+        "row": 2,
+        "prerequisites": [
+          "Irrigation networks"
+        ]
+      },
+      {
+        "name": "Regional roads",
+        "row": 6,
+        "prerequisites": [
+          "Irrigation networks"
+        ]
+      },
+      {
+        "name": "Agricultural terraces",
+        "row": 10,
+        "prerequisites": [
+          "Irrigation networks"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 17,
+    "era": "Iron Era",
+    "techCost": 76,
+    "buildingCost": 114,
+    "wonderCost": 451,
+    "techs": [
+      {
+        "name": "Alphabetic writing",
+        "row": 2,
+        "prerequisites": [
+          "Iron working"
+        ]
+      },
+      {
+        "name": "Tax records",
+        "row": 6,
+        "prerequisites": [
+          "Regional roads"
+        ]
+      },
+      {
+        "name": "Urban fortifications",
+        "row": 10,
+        "prerequisites": [
+          "Agricultural terraces"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 18,
+    "era": "Classical Era",
+    "techCost": 95,
+    "buildingCost": 135,
+    "wonderCost": 523,
+    "techs": [
+      {
+        "name": "Philosophy",
+        "row": 2,
+        "prerequisites": [
+          "Writing",
+          "Calendar",
+          "Alphabetic writing"
+        ],
+        "quote": "'There is only one good, knowledge, and one evil, ignorance.' - Socrates"
+      },
+      {
+        "name": "Drama and Poetry",
+        "row": 3,
+        "prerequisites": [
+          "Writing",
+          "Alphabetic writing"
+        ],
+        "quote": "'What is drama but life with the dull bits cut out.' - Alfred Hitchcock"
+      },
+      {
+        "name": "Currency",
+        "row": 7,
+        "prerequisites": [
+          "Mathematics",
+          "Alphabetic writing"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Better is bread with a happy heart than wealth with vexation.' - Amenemope"
+      },
+      {
+        "name": "Engineering",
+        "row": 8,
+        "prerequisites": [
+          "Mathematics",
+          "Construction",
+          "Alphabetic writing"
+        ],
+        "uniques": [
+          "Roads connect tiles across rivers <Civilopedia link [Terrain/River]>",
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Instrumental or mechanical science is the noblest and, above all others, the most useful.' - Leonardo da Vinci"
+      },
+      {
+        "name": "Iron Working",
+        "row": 10,
+        "prerequisites": [
+          "Bronze Working",
+          "Alphabetic writing"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Do not wait to strike til the iron is hot, but make it hot by striking.' - William Butler Yeats"
+      }
+    ]
+  },
+  {
+    "columnNumber": 19,
+    "era": "Classical Era",
+    "techCost": 95,
+    "buildingCost": 135,
+    "wonderCost": 523,
+    "techs": [
+      {
+        "name": "Classical scholarship",
+        "row": 2,
+        "prerequisites": [
+          "Alphabetic writing"
+        ]
+      },
+      {
+        "name": "Formal logic",
+        "row": 6,
+        "prerequisites": [
+          "Alphabetic writing"
+        ]
+      },
+      {
+        "name": "Public assemblies",
+        "row": 10,
+        "prerequisites": [
+          "Alphabetic writing"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 20,
+    "era": "Classical Era",
+    "techCost": 95,
+    "buildingCost": 135,
+    "wonderCost": 523,
+    "techs": [
+      {
+        "name": "Civil law",
+        "row": 2,
+        "prerequisites": [
+          "Classical scholarship"
+        ]
+      },
+      {
+        "name": "Water engineering",
+        "row": 6,
+        "prerequisites": [
+          "Formal logic"
+        ]
+      },
+      {
+        "name": "Geographical surveys",
+        "row": 10,
+        "prerequisites": [
+          "Public assemblies"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 21,
+    "era": "Medieval Era",
+    "techCost": 119,
+    "buildingCost": 161,
+    "wonderCost": 607,
+    "techs": [
+      {
+        "name": "Theology",
+        "row": 2,
+        "prerequisites": [
+          "Philosophy",
+          "Drama and Poetry",
+          "Civil law"
+        ],
+        "quote": "'Three things are necessary for the salvation of man: to know what he ought to believe; to know what he ought to desire; and to know what he ought to do' - St. Thomas Aquinas"
+      },
+      {
+        "name": "Civil Service",
+        "row": 5,
+        "prerequisites": [
+          "Currency",
+          "Horseback Riding",
+          "Drama and Poetry",
+          "Civil law"
+        ],
+        "uniques": [
+          "Enables Open Borders agreements <Civilopedia link [Tutorials/Open Borders]>",
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The only thing that saves us from the bureaucracy is its inefficiency' - Eugene McCarthy"
+      },
+      {
+        "name": "Guilds",
+        "row": 7,
+        "prerequisites": [
+          "Currency",
+          "Civil law"
+        ],
+        "uniques": [
+          "Enables conversion of city production to [Gold]"
+        ],
+        "quote": "'The merchants and the traders have come; their profits are pre-ordained...' - Sri Guru Granth Sahib"
+      },
+      {
+        "name": "Metal Casting",
+        "row": 9,
+        "prerequisites": [
+          "Engineering",
+          "Iron Working",
+          "Civil law"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'When pieces of bronze or gold or iron break, the metal-smith welds them together again in the fire, and the bond is established.' - Sri Guru Granth Sahib"
+      }
+    ]
+  },
+  {
+    "columnNumber": 22,
+    "era": "Medieval Era",
+    "techCost": 119,
+    "buildingCost": 161,
+    "wonderCost": 607,
+    "techs": [
+      {
+        "name": "Compass",
+        "cost": 375,
+        "row": 1,
+        "prerequisites": [
+          "Optics",
+          "Theology"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'I find the great thing in this world is not so much where we stand, as in what direction we are moving.' - Oliver Wendell Holmes"
+      },
+      {
+        "name": "Education",
+        "row": 3,
+        "prerequisites": [
+          "Theology",
+          "Civil Service"
+        ],
+        "uniques": [
+          "Enables conversion of city production to [Science]",
+          "Enables Research agreements <Civilopedia link [Tutorials/Research Agreements]>",
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Education is the best provision for old age.' - Aristotle"
+      },
+      {
+        "name": "Chivalry",
+        "row": 6,
+        "prerequisites": [
+          "Civil Service",
+          "Guilds"
+        ],
+        "uniques": [
+          "Enables Defensive Pacts <Civilopedia link [Tutorials/Defensive Pacts]>"
+        ],
+        "quote": "'Whoso pulleth out this sword of this stone and anvil, is rightwise king born of all England.' - Malory"
+      },
+      {
+        "name": "Machinery",
+        "row": 8,
+        "prerequisites": [
+          "Guilds",
+          "Engineering"
+        ],
+        "uniques": [
+          "Improves movement speed on roads"
+        ],
+        "quote": "'The press is the best instrument for enlightening the mind of man, and improving him as a rational, moral and social being.' - Thomas Jefferson"
+      },
+      {
+        "name": "Physics",
+        "row": 9,
+        "prerequisites": [
+          "Metal Casting"
+        ],
+        "quote": "'Measure what is measurable, and make measurable what is not so.' - Galileo Galilei"
+      },
+      {
+        "name": "Steel",
+        "row": 10,
+        "prerequisites": [
+          "Metal Casting"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'John Henry said to his Captain, / 'A man ain't nothin' but a man, / And before I'll let your steam drill beat me down, / I'll die with the hammer in my hand.'' - Anonymous: The Ballad of John Henry, the Steel-Drivin' Man"
+      }
+    ]
+  },
+  {
+    "columnNumber": 23,
+    "era": "Medieval Era",
+    "techCost": 119,
+    "buildingCost": 161,
+    "wonderCost": 607,
+    "techs": [
+      {
+        "name": "Medieval institutions",
+        "row": 2,
+        "prerequisites": [
+          "Civil law"
+        ]
+      },
+      {
+        "name": "Guild workshops",
+        "row": 6,
+        "prerequisites": [
+          "Civil law"
+        ]
+      },
+      {
+        "name": "Monastic learning",
+        "row": 10,
+        "prerequisites": [
+          "Civil law"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 24,
+    "era": "Medieval Era",
+    "techCost": 119,
+    "buildingCost": 161,
+    "wonderCost": 607,
+    "techs": [
+      {
+        "name": "Crop rotation",
+        "row": 2,
+        "prerequisites": [
+          "Medieval institutions"
+        ]
+      },
+      {
+        "name": "Regional markets",
+        "row": 6,
+        "prerequisites": [
+          "Guild workshops"
+        ]
+      },
+      {
+        "name": "Municipal charters",
+        "row": 10,
+        "prerequisites": [
+          "Monastic learning"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 25,
+    "era": "Great Voyages Era",
+    "techCost": 149,
+    "buildingCost": 191,
+    "wonderCost": 704,
+    "techs": [
+      {
+        "name": "Astronomy",
+        "row": 2,
+        "uniques": [
+          "[+1] Movement <for [Embarked] units>",
+          "Enables [Embarked] units to enter ocean tiles",
+          "[+50]% weight to this choice for AI decisions"
+        ],
+        "prerequisites": [
+          "Compass",
+          "Education",
+          "Crop rotation"
+        ],
+        "quote": "'Joyfully to the breeze royal Odysseus spread his sail, and with his rudder skillfully he steered.' - Homer"
+      },
+      {
+        "name": "Acoustics",
+        "row": 4,
+        "prerequisites": [
+          "Education",
+          "Crop rotation"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Their rising all at once was as the sound of thunder heard remote' - Milton"
+      },
+      {
+        "name": "Banking",
+        "row": 6,
+        "prerequisites": [
+          "Chivalry",
+          "Education",
+          "Crop rotation"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Happiness: a good bank account, a good cook and a good digestion' - Jean Jacques Rousseau"
+      },
+      {
+        "name": "Printing Press",
+        "row": 8,
+        "prerequisites": [
+          "Machinery",
+          "Physics",
+          "Chivalry",
+          "Crop rotation"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'It is a newspaper's duty to print the news and raise hell.' - The Chicago Times"
+      },
+      {
+        "name": "Gunpowder",
+        "row": 10,
+        "prerequisites": [
+          "Physics",
+          "Steel",
+          "Crop rotation"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The day when two army corps can annihilate each other in one second, all civilized nations, it is to be hoped, will recoil from war and discharge their troops.' - Alfred Nobel"
+      }
+    ]
+  },
+  {
+    "columnNumber": 26,
+    "era": "Great Voyages Era",
+    "techCost": 149,
+    "buildingCost": 191,
+    "wonderCost": 704,
+    "techs": [
+      {
+        "name": "Oceanic navigation",
+        "row": 2,
+        "prerequisites": [
+          "Crop rotation"
+        ]
+      },
+      {
+        "name": "Cartography workshops",
+        "row": 6,
+        "prerequisites": [
+          "Crop rotation"
+        ]
+      },
+      {
+        "name": "Marine insurance",
+        "row": 10,
+        "prerequisites": [
+          "Crop rotation"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 27,
+    "era": "Great Voyages Era",
+    "techCost": 149,
+    "buildingCost": 191,
+    "wonderCost": 704,
+    "techs": [
+      {
+        "name": "Overseas commerce",
+        "row": 2,
+        "prerequisites": [
+          "Oceanic navigation"
+        ]
+      },
+      {
+        "name": "Printing networks",
+        "row": 6,
+        "prerequisites": [
+          "Cartography workshops"
+        ]
+      },
+      {
+        "name": "Astronomical tables",
+        "row": 10,
+        "prerequisites": [
+          "Marine insurance"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 28,
+    "era": "Gunpowder Era",
+    "techCost": 186,
+    "buildingCost": 228,
+    "wonderCost": 816,
+    "techs": [
+      {
+        "name": "Navigation",
+        "row": 2,
+        "prerequisites": [
+          "Astronomy",
+          "Overseas commerce"
+        ],
+        "quote": "'The winds and the waves are always on the side of the ablest navigators.' - Edward Gibbon"
+      },
+      {
+        "name": "Architecture",
+        "row": 4,
+        "prerequisites": [
+          "Acoustics",
+          "Banking",
+          "Overseas commerce"
+        ],
+        "quote": "'Architecture begins where engineering ends.' - Walter Gropius"
+      },
+      {
+        "name": "Economics",
+        "row": 6,
+        "prerequisites": [
+          "Banking",
+          "Printing Press",
+          "Overseas commerce"
+        ],
+        "uniques": [
+          "[+50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Compound interest is the most powerful force in the universe.' - Albert Einstein"
+      },
+      {
+        "name": "Metallurgy",
+        "row": 9,
+        "prerequisites": [
+          "Printing Press",
+          "Gunpowder",
+          "Overseas commerce"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'There never was a good knife made of bad steel.' - Benjamin Franklin"
+      },
+      {
+        "name": "Chemistry",
+        "row": 10,
+        "prerequisites": [
+          "Gunpowder",
+          "Overseas commerce"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Wherever we look, the work of the chemist has raised the level of our civilization and has increased the productive capacity of the nation.' - Calvin Coolidge"
+      }
+    ]
+  },
+  {
+    "columnNumber": 29,
+    "era": "Gunpowder Era",
+    "techCost": 186,
+    "buildingCost": 228,
+    "wonderCost": 816,
+    "techs": [
+      {
+        "name": "Early modern administration",
+        "row": 2,
+        "prerequisites": [
+          "Overseas commerce"
+        ]
+      },
+      {
+        "name": "Public treasuries",
+        "row": 6,
+        "prerequisites": [
+          "Overseas commerce"
+        ]
+      },
+      {
+        "name": "State logistics",
+        "row": 10,
+        "prerequisites": [
+          "Overseas commerce"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 30,
+    "era": "Gunpowder Era",
+    "techCost": 186,
+    "buildingCost": 228,
+    "wonderCost": 816,
+    "techs": [
+      {
+        "name": "Experimental science",
+        "row": 2,
+        "prerequisites": [
+          "Early modern administration"
+        ]
+      },
+      {
+        "name": "Canal engineering",
+        "row": 6,
+        "prerequisites": [
+          "Public treasuries"
+        ]
+      },
+      {
+        "name": "Commercial exchanges",
+        "row": 10,
+        "prerequisites": [
+          "State logistics"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 31,
+    "era": "Industrial Era",
+    "techCost": 233,
+    "buildingCost": 271,
+    "wonderCost": 947,
+    "techs": [
+      {
+        "name": "Archaeology",
+        "row": 2,
+        "prerequisites": [
+          "Navigation",
+          "Architecture",
+          "Experimental science"
+        ],
+        "uniques": [
+          "[+50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Those who cannot remember the past are condemned to repeat it.' - George Santayana"
+      },
+      {
+        "name": "Scientific Theory",
+        "row": 4,
+        "prerequisites": [
+          "Architecture",
+          "Economics",
+          "Experimental science"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Every great advance in science has issued from a new audacity of imagination.' - John Dewey"
+      },
+      {
+        "name": "Industrialization",
+        "row": 6,
+        "prerequisites": [
+          "Economics",
+          "Experimental science"
+        ],
+        "uniques": [
+          "[+50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Industrialization based on machinery, already referred to as a characteristic of our age, is but one aspect of the revolution that is being wrought by technology.' - Emily Greene Balch"
+      },
+      {
+        "name": "Rifling",
+        "row": 7,
+        "prerequisites": [
+          "Economics",
+          "Metallurgy",
+          "Experimental science"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'It is well that war is so terrible, or we should grow too fond of it.' - Robert E. Lee"
+      },
+      {
+        "name": "Military Science",
+        "row": 9,
+        "prerequisites": [
+          "Metallurgy",
+          "Chemistry",
+          "Experimental science"
+        ],
+        "quote": "'Wars may be fought with weapons, but they are won by men. It is the spirit of the men who follow and of the man who leads that gains the victory.' - George S. Patton"
+      },
+      {
+        "name": "Fertilizer",
+        "row": 10,
+        "prerequisites": [
+          "Chemistry",
+          "Experimental science"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The nation that destroys its soil destroys itself.' - Franklin Delano Roosevelt"
+      }
+    ]
+  },
+  {
+    "columnNumber": 32,
+    "era": "Industrial Era",
+    "techCost": 233,
+    "buildingCost": 271,
+    "wonderCost": 947,
+    "techs": [
+      {
+        "name": "Mechanized production",
+        "row": 2,
+        "prerequisites": [
+          "Experimental science"
+        ]
+      },
+      {
+        "name": "Factory organization",
+        "row": 6,
+        "prerequisites": [
+          "Experimental science"
+        ]
+      },
+      {
+        "name": "Rail transport",
+        "row": 10,
+        "prerequisites": [
+          "Experimental science"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 33,
+    "era": "Industrial Era",
+    "techCost": 233,
+    "buildingCost": 271,
+    "wonderCost": 947,
+    "techs": [
+      {
+        "name": "Industrial chemistry",
+        "row": 2,
+        "prerequisites": [
+          "Mechanized production"
+        ]
+      },
+      {
+        "name": "Steam logistics",
+        "row": 6,
+        "prerequisites": [
+          "Factory organization"
+        ]
+      },
+      {
+        "name": "Public sanitation",
+        "row": 10,
+        "prerequisites": [
+          "Rail transport"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 34,
+    "era": "Electrical Era",
+    "techCost": 291,
+    "buildingCost": 323,
+    "wonderCost": 1098,
+    "techs": [
+      {
+        "name": "Biology",
+        "row": 2,
+        "prerequisites": [
+          "Archaeology",
+          "Scientific Theory",
+          "Industrial chemistry"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'If the brain were so simple we could understand it, we would be so simple we couldn't.' - Lyall Watson"
+      },
+      {
+        "name": "Electricity",
+        "row": 3,
+        "prerequisites": [
+          "Scientific Theory",
+          "Industrial chemistry"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Is it a fact - or have I dreamt it - that, by means of electricity, the world of matter has become a great nerve, vibrating thousands of miles in a breathless point of time?' - Nathaniel Hawthorne"
+      },
+      {
+        "name": "Steam Power",
+        "row": 6,
+        "uniques": [
+          "[+1] Movement <for [Embarked] units>"
+        ],
+        "prerequisites": [
+          "Industrialization",
+          "Scientific Theory",
+          "Rifling",
+          "Industrial chemistry"
+        ],
+        "quote": "'The nations of the West hope that by means of steam communication all the world will become as one family.' - Townsend Harris"
+      },
+      {
+        "name": "Dynamite",
+        "row": 9,
+        "prerequisites": [
+          "Fertilizer",
+          "Military Science",
+          "Industrial chemistry"
+        ],
+        "quote": "'As soon as men decide that all means are permitted to fight an evil, then their good becomes indistinguishable from the evil that they set out to destroy.' - Christopher Dawson"
+      }
+    ]
+  },
+  {
+    "columnNumber": 35,
+    "era": "Electrical Era",
+    "techCost": 291,
+    "buildingCost": 323,
+    "wonderCost": 1098,
+    "techs": [
+      {
+        "name": "Electrical networks",
+        "row": 2,
+        "prerequisites": [
+          "Industrial chemistry"
+        ]
+      },
+      {
+        "name": "Power distribution",
+        "row": 6,
+        "prerequisites": [
+          "Industrial chemistry"
+        ]
+      },
+      {
+        "name": "Telegraph networks",
+        "row": 10,
+        "prerequisites": [
+          "Industrial chemistry"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 36,
+    "era": "Electrical Era",
+    "techCost": 291,
+    "buildingCost": 323,
+    "wonderCost": 1098,
+    "techs": [
+      {
+        "name": "Electric manufacturing",
+        "row": 2,
+        "prerequisites": [
+          "Electrical networks"
+        ]
+      },
+      {
+        "name": "Urban lighting",
+        "row": 6,
+        "prerequisites": [
+          "Power distribution"
+        ]
+      },
+      {
+        "name": "Technical institutes",
+        "row": 10,
+        "prerequisites": [
+          "Telegraph networks"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 37,
+    "era": "Modern Era",
+    "techCost": 364,
+    "buildingCost": 384,
+    "wonderCost": 1274,
+    "techs": [
+      {
+        "name": "Refrigeration",
+        "row": 2,
+        "prerequisites": [
+          "Biology",
+          "Electricity",
+          "Electric manufacturing"
+        ],
+        "uniques": [
+          "[-75]% weight to this choice for AI decisions"
+        ],
+        "quote": "'And homeless near a thousand homes I stood, and near a thousand tables pined and wanted food.' - William Wordsworth"
+      },
+      {
+        "name": "Radio",
+        "row": 3,
+        "prerequisites": [
+          "Electricity",
+          "Electric manufacturing"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The whole country was tied together by radio. We all experienced the same heroes and comedians and singers. They were giants.' - Woody Allen"
+      },
+      {
+        "name": "Replaceable Parts",
+        "row": 4,
+        "prerequisites": [
+          "Electricity",
+          "Steam Power",
+          "Electric manufacturing"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Nothing is particularly hard if you divide it into small jobs.' - Henry Ford"
+      },
+      {
+        "name": "Flight",
+        "row": 6,
+        "prerequisites": [
+          "Steam Power",
+          "Electric manufacturing"
+        ],
+        "quote": "'Aeronautics was neither an industry nor a science. It was a miracle.' - Igor Sikorsky"
+      },
+      {
+        "name": "Railroads",
+        "row": 8,
+        "prerequisites": [
+          "Steam Power",
+          "Dynamite",
+          "Electric manufacturing"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The introduction of so powerful an agent as steam to a carriage on wheels will make a great change in the situation of man.' - Thomas Jefferson"
+      }
+    ]
+  },
+  {
+    "columnNumber": 38,
+    "era": "Modern Era",
+    "techCost": 364,
+    "buildingCost": 384,
+    "wonderCost": 1274,
+    "techs": [
+      {
+        "name": "Plastics",
+        "row": 3,
+        "prerequisites": [
+          "Radio",
+          "Replaceable Parts"
+        ],
+        "uniques": [
+          "[+200]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Ben, I want to say one word to you, just one word: plastics.' - Buck Henry and Calder Willingham, The Graduate"
+      },
+      {
+        "name": "Electronics",
+        "row": 5,
+        "prerequisites": [
+          "Replaceable Parts",
+          "Flight"
+        ],
+        "quote": "'There's a basic principle about consumer electronics: it gets more powerful all the time and it gets cheaper all the time.' - Trip Hawkins"
+      },
+      {
+        "name": "Ballistics",
+        "row": 6,
+        "prerequisites": [
+          "Flight"
+        ],
+        "quote": "'Men, like bullets, go farthest when they are smoothest.' - Jean Paul"
+      },
+      {
+        "name": "Combustion",
+        "row": 8,
+        "prerequisites": [
+          "Railroads"
+        ],
+        "uniques": [
+          "[-50]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Any man who can drive safely while kissing a pretty girl is simply not giving the kiss the attention it deserves.' - Albert Einstein"
+      }
+    ]
+  },
+  {
+    "columnNumber": 39,
+    "era": "Modern Era",
+    "techCost": 364,
+    "buildingCost": 384,
+    "wonderCost": 1274,
+    "techs": [
+      {
+        "name": "Modern infrastructure",
+        "row": 2,
+        "prerequisites": [
+          "Electric manufacturing"
+        ]
+      },
+      {
+        "name": "Mass transit",
+        "row": 6,
+        "prerequisites": [
+          "Electric manufacturing"
+        ]
+      },
+      {
+        "name": "Clinical medicine",
+        "row": 10,
+        "prerequisites": [
+          "Electric manufacturing"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 40,
+    "era": "Modern Era",
+    "techCost": 364,
+    "buildingCost": 384,
+    "wonderCost": 1274,
+    "techs": [
+      {
+        "name": "Broadcast networks",
+        "row": 2,
+        "prerequisites": [
+          "Modern infrastructure"
+        ]
+      },
+      {
+        "name": "Industrial standards",
+        "row": 6,
+        "prerequisites": [
+          "Mass transit"
+        ]
+      },
+      {
+        "name": "Public education",
+        "row": 10,
+        "prerequisites": [
+          "Clinical medicine"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 41,
+    "era": "Atomic Era",
+    "techCost": 455,
+    "buildingCost": 457,
+    "wonderCost": 1478,
+    "techs": [
+      {
+        "name": "Pharmaceuticals",
+        "row": 2,
+        "prerequisites": [
+          "Plastics",
+          "Refrigeration",
+          "Broadcast networks"
+        ],
+        "quote": "'In nothing do men more nearly approach the gods than in giving health to men.' - Cicero"
+      },
+      {
+        "name": "Atomic Theory",
+        "row": 4,
+        "prerequisites": [
+          "Plastics",
+          "Electronics",
+          "Broadcast networks"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The unleashed power of the atom has changed everything save our modes of thinking, and we thus drift toward unparalleled catastrophes.' - Albert Einstein"
+      },
+      {
+        "name": "Radar",
+        "row": 6,
+        "prerequisites": [
+          "Ballistics",
+          "Electronics",
+          "Broadcast networks"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Vision is the art of seeing things invisible.' - Jonathan Swift"
+      },
+      {
+        "name": "Combined Arms",
+        "row": 8,
+        "prerequisites": [
+          "Ballistics",
+          "Combustion",
+          "Broadcast networks"
+        ],
+        "quote": "'The root of the evil is not the construction of new, more dreadful weapons. It is the spirit of conquest.' - Ludwig von Mises"
+      }
+    ]
+  },
+  {
+    "columnNumber": 42,
+    "era": "Atomic Era",
+    "techCost": 455,
+    "buildingCost": 457,
+    "wonderCost": 1478,
+    "techs": [
+      {
+        "name": "Ecology",
+        "row": 2,
+        "prerequisites": [
+          "Atomic Theory",
+          "Pharmaceuticals"
+        ],
+        "quote": "'Only within the moment of time represented by the present century has one species, man, acquired significant power to alter the nature of his world.' - Rachel Carson"
+      },
+      {
+        "name": "Nuclear Fission",
+        "row": 4,
+        "prerequisites": [
+          "Atomic Theory",
+          "Radar"
+        ],
+        "quote": "'I am become Death, the destroyer of worlds.' - J. Robert Oppenheimer"
+      },
+      {
+        "name": "Rocketry",
+        "row": 6,
+        "prerequisites": [
+          "Radar"
+        ],
+        "uniques": [
+          "[+100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'A good rule for rocket experimenters to follow is this: always assume that it will explode.' - Astronautics Magazine, 1937"
+      },
+      {
+        "name": "Computers",
+        "row": 8,
+        "prerequisites": [
+          "Combined Arms",
+          "Radar"
+        ],
+        "quote": "'Computers are like Old Testament gods: lots of rules and no mercy.' - Joseph Campbell"
+      }
+    ]
+  },
+  {
+    "columnNumber": 43,
+    "era": "Atomic Era",
+    "techCost": 455,
+    "buildingCost": 457,
+    "wonderCost": 1478,
+    "techs": [
+      {
+        "name": "Atomic research",
+        "row": 2,
+        "prerequisites": [
+          "Broadcast networks"
+        ]
+      },
+      {
+        "name": "Civil nuclear energy",
+        "row": 6,
+        "prerequisites": [
+          "Broadcast networks"
+        ]
+      },
+      {
+        "name": "Orbital observation",
+        "row": 10,
+        "prerequisites": [
+          "Broadcast networks"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 44,
+    "era": "Atomic Era",
+    "techCost": 455,
+    "buildingCost": 457,
+    "wonderCost": 1478,
+    "techs": [
+      {
+        "name": "Advanced materials",
+        "row": 2,
+        "prerequisites": [
+          "Atomic research"
+        ]
+      },
+      {
+        "name": "Radiological monitoring",
+        "row": 6,
+        "prerequisites": [
+          "Civil nuclear energy"
+        ]
+      },
+      {
+        "name": "Systems engineering",
+        "row": 10,
+        "prerequisites": [
+          "Orbital observation"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 45,
+    "era": "Digital Era",
+    "techCost": 568,
+    "buildingCost": 544,
+    "wonderCost": 1714,
+    "techs": [
+      {
+        "name": "Telecommunications",
+        "row": 2,
+        "prerequisites": [
+          "Ecology",
+          "Advanced materials"
+        ],
+        "quote": "'The more we elaborate our means of communication, the less we communicate.' - J.B. Priestly"
+      },
+      {
+        "name": "Mobile Tactics",
+        "row": 3,
+        "prerequisites": [
+          "Ecology",
+          "Nuclear Fission",
+          "Advanced materials"
+        ],
+        "quote": "'All men can see these tactics whereby I conquer, but what none can see is the strategy out of which victory is evolved.' - Sun Tzu"
+      },
+      {
+        "name": "Advanced Ballistics",
+        "row": 5,
+        "prerequisites": [
+          "Nuclear Fission",
+          "Rocketry",
+          "Advanced materials"
+        ],
+        "quote": "'Our scientific power has outrun our spiritual power, we have guided missiles and misguided men.' – Martin Luther King Jr."
+      },
+      {
+        "name": "Satellites",
+        "row": 6,
+        "prerequisites": [
+          "Rocketry",
+          "Advanced materials"
+        ],
+        "uniques": [
+          "Reveals the entire map",
+          "[+200]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Now, somehow, in some new way, the sky seemed almost alien.' - Lyndon B. Johnson"
+      },
+      {
+        "name": "Robotics",
+        "row": 7,
+        "prerequisites": [
+          "Rocketry",
+          "Computers",
+          "Advanced materials"
+        ],
+        "quote": "'1. A robot may not injure a human being or, through inaction, allow a human being to come to harm. 2. A robot must obey any orders given to it by human beings, except when such orders would conflict with the First Law. 3. A robot must protect its own existence as long as such protection does not conflict with the First or Second Law.' - Isaac Asimov"
+      },
+      {
+        "name": "Lasers",
+        "row": 8,
+        "prerequisites": [
+          "Computers",
+          "Advanced materials"
+        ],
+        "uniques": [
+          "[-100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The night is far spent, the day is at hand: let us therefore cast off the works of darkness, and let us put on the armor of light.' - The Holy Bible: Romans, 13:12"
+      }
+    ]
+  },
+  {
+    "columnNumber": 46,
+    "era": "Digital Era",
+    "techCost": 568,
+    "buildingCost": 544,
+    "wonderCost": 1714,
+    "techs": [
+      {
+        "name": "Digital networks",
+        "row": 2,
+        "prerequisites": [
+          "Advanced materials"
+        ]
+      },
+      {
+        "name": "Distributed computing",
+        "row": 6,
+        "prerequisites": [
+          "Advanced materials"
+        ]
+      },
+      {
+        "name": "Information services",
+        "row": 10,
+        "prerequisites": [
+          "Advanced materials"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 47,
+    "era": "Digital Era",
+    "techCost": 568,
+    "buildingCost": 544,
+    "wonderCost": 1714,
+    "techs": [
+      {
+        "name": "Industrial automation",
+        "row": 2,
+        "prerequisites": [
+          "Digital networks"
+        ]
+      },
+      {
+        "name": "Digital commerce",
+        "row": 6,
+        "prerequisites": [
+          "Distributed computing"
+        ]
+      },
+      {
+        "name": "Machine learning",
+        "row": 10,
+        "prerequisites": [
+          "Information services"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 48,
+    "era": "Biotechnological Era",
+    "techCost": 711,
+    "buildingCost": 647,
+    "wonderCost": 1988,
+    "techs": [
+      {
+        "name": "Globalization",
+        "row": 2,
+        "prerequisites": [
+          "Telecommunications",
+          "Industrial automation"
+        ],
+        "uniques": [
+          "[-100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The new electronic interdependence recreates the world in the image of a global village.' - Marshall McLuhan"
+      },
+      {
+        "name": "Particle Physics",
+        "row": 3,
+        "prerequisites": [
+          "Telecommunications",
+          "Mobile Tactics",
+          "Advanced Ballistics",
+          "Industrial automation"
+        ],
+        "quote": "'Every particle of matter is attracted by or gravitates to every other particle of matter with a force inversely proportional to the squares of their distances.' - Isaac Newton"
+      },
+      {
+        "name": "Nuclear Fusion",
+        "row": 6,
+        "prerequisites": [
+          "Advanced Ballistics",
+          "Satellites",
+          "Robotics",
+          "Industrial automation"
+        ],
+        "uniques": [
+          "[-100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'The release of atomic energy has not created a new problem. It has readily made more urgent the necessity of solving an existing one.' - Albert Einstein"
+      },
+      {
+        "name": "Nanotechnology",
+        "row": 7,
+        "prerequisites": [
+          "Robotics",
+          "Industrial automation"
+        ],
+        "quote": "'The impact of nanotechnology is expected to exceed the impact that the electronics revolution has had on our lives.' - Richard Schwartz"
+      },
+      {
+        "name": "Stealth",
+        "row": 8,
+        "prerequisites": [
+          "Robotics",
+          "Lasers",
+          "Industrial automation"
+        ],
+        "uniques": [
+          "[-100]% weight to this choice for AI decisions"
+        ],
+        "quote": "'Be extremely subtle, even to the point of formlessness, be extremely mysterious, even to the point of soundlessness. Thereby you can be the director of the opponent's fate.' - Sun Tzu"
+      }
+    ]
+  },
+  {
+    "columnNumber": 49,
+    "era": "Biotechnological Era",
+    "techCost": 711,
+    "buildingCost": 647,
+    "wonderCost": 1988,
+    "techs": [
+      {
+        "name": "Biotechnology platforms",
+        "row": 2,
+        "prerequisites": [
+          "Industrial automation"
+        ]
+      },
+      {
+        "name": "Cellular medicine",
+        "row": 6,
+        "prerequisites": [
+          "Industrial automation"
+        ]
+      },
+      {
+        "name": "Genomic medicine",
+        "row": 10,
+        "prerequisites": [
+          "Industrial automation"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 50,
+    "era": "Biotechnological Era",
+    "techCost": 711,
+    "buildingCost": 647,
+    "wonderCost": 1988,
+    "techs": [
+      {
+        "name": "Biological manufacturing",
+        "row": 2,
+        "prerequisites": [
+          "Biotechnology platforms"
+        ]
+      },
+      {
+        "name": "Biodiversity monitoring",
+        "row": 6,
+        "prerequisites": [
+          "Cellular medicine"
+        ]
+      },
+      {
+        "name": "Synthetic ecology",
+        "row": 10,
+        "prerequisites": [
+          "Genomic medicine"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 51,
+    "era": "Cybernetic Era",
+    "techCost": 888,
+    "buildingCost": 770,
+    "wonderCost": 2307,
+    "techs": [
+      {
+        "name": "Cybernetic integration",
+        "row": 2,
+        "prerequisites": [
+          "Biological manufacturing"
+        ]
+      },
+      {
+        "name": "Adaptive robotics",
+        "row": 6,
+        "prerequisites": [
+          "Biological manufacturing"
+        ]
+      },
+      {
+        "name": "Neural interfaces",
+        "row": 10,
+        "prerequisites": [
+          "Biological manufacturing"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 52,
+    "era": "Cybernetic Era",
+    "techCost": 888,
+    "buildingCost": 770,
+    "wonderCost": 2307,
+    "techs": [
+      {
+        "name": "Autonomous industry",
+        "row": 2,
+        "prerequisites": [
+          "Cybernetic integration"
+        ]
+      },
+      {
+        "name": "Advanced computation",
+        "row": 6,
+        "prerequisites": [
+          "Adaptive robotics"
+        ]
+      },
+      {
+        "name": "Integrated infrastructure",
+        "row": 10,
+        "prerequisites": [
+          "Neural interfaces"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 53,
+    "era": "Space Era",
+    "techCost": 1110,
+    "buildingCost": 916,
+    "wonderCost": 2676,
+    "techs": [
+      {
+        "name": "Space logistics",
+        "row": 2,
+        "prerequisites": [
+          "Autonomous industry"
+        ]
+      },
+      {
+        "name": "Orbital manufacturing",
+        "row": 6,
+        "prerequisites": [
+          "Autonomous industry"
+        ]
+      },
+      {
+        "name": "Asteroid surveying",
+        "row": 10,
+        "prerequisites": [
+          "Autonomous industry"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 54,
+    "era": "Space Era",
+    "techCost": 1110,
+    "buildingCost": 916,
+    "wonderCost": 2676,
+    "techs": [
+      {
+        "name": "Closed life support",
+        "row": 2,
+        "prerequisites": [
+          "Space logistics"
+        ]
+      },
+      {
+        "name": "Planetary research",
+        "row": 6,
+        "prerequisites": [
+          "Orbital manufacturing"
+        ]
+      },
+      {
+        "name": "Space habitats",
+        "row": 10,
+        "prerequisites": [
+          "Asteroid surveying"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 55,
+    "era": "Interstellar Era",
+    "techCost": 1388,
+    "buildingCost": 1090,
+    "wonderCost": 3104,
+    "techs": [
+      {
+        "name": "Interstellar planning",
+        "row": 2,
+        "prerequisites": [
+          "Closed life support"
+        ]
+      },
+      {
+        "name": "Advanced propulsion",
+        "row": 6,
+        "prerequisites": [
+          "Closed life support"
+        ]
+      },
+      {
+        "name": "Stellar observation",
+        "row": 10,
+        "prerequisites": [
+          "Closed life support"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 56,
+    "era": "Interstellar Era",
+    "techCost": 1388,
+    "buildingCost": 1090,
+    "wonderCost": 3104,
+    "techs": [
+      {
+        "name": "Megastructure engineering",
+        "row": 2,
+        "prerequisites": [
+          "Interstellar planning"
+        ]
+      },
+      {
+        "name": "Interstellar archives",
+        "row": 6,
+        "prerequisites": [
+          "Advanced propulsion"
+        ]
+      },
+      {
+        "name": "Deep space habitats",
+        "row": 10,
+        "prerequisites": [
+          "Stellar observation"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 57,
+    "era": "Transhumanist Era",
+    "techCost": 1735,
+    "buildingCost": 1297,
+    "wonderCost": 3600,
+    "techs": [
+      {
+        "name": "Human augmentation",
+        "row": 2,
+        "prerequisites": [
+          "Megastructure engineering"
+        ]
+      },
+      {
+        "name": "Digital personhood",
+        "row": 6,
+        "prerequisites": [
+          "Megastructure engineering"
+        ]
+      },
+      {
+        "name": "Artificial organisms",
+        "row": 10,
+        "prerequisites": [
+          "Megastructure engineering"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 58,
+    "era": "Transhumanist Era",
+    "techCost": 1735,
+    "buildingCost": 1297,
+    "wonderCost": 3600,
+    "techs": [
+      {
+        "name": "Mind interfaces",
+        "row": 2,
+        "prerequisites": [
+          "Human augmentation"
+        ]
+      },
+      {
+        "name": "Cognitive networks",
+        "row": 6,
+        "prerequisites": [
+          "Digital personhood"
+        ]
+      },
+      {
+        "name": "Postscarcity logistics",
+        "row": 10,
+        "prerequisites": [
+          "Artificial organisms"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 59,
+    "era": "Posthuman Era",
+    "techCost": 2168,
+    "buildingCost": 1544,
+    "wonderCost": 4176,
+    "techs": [
+      {
+        "name": "Future Tech",
+        "row": 5,
+        "prerequisites": [
+          "Globalization",
+          "Particle Physics",
+          "Nuclear Fusion",
+          "Nanotechnology",
+          "Stealth",
+          "Mind interfaces"
+        ],
+        "uniques": [
+          "Can be continually researched"
+        ],
+        "quote": "'I think we agree, the past is over.' - George W. Bush",
+        "civilopediaText": [
+          {
+            "text": "Who knows what the future holds?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 60,
+    "era": "Posthuman Era",
+    "techCost": 2168,
+    "buildingCost": 1544,
+    "wonderCost": 4176,
+    "techs": [
+      {
+        "name": "Posthuman synthesis",
+        "row": 2,
+        "prerequisites": [
+          "Mind interfaces"
+        ]
+      },
+      {
+        "name": "Distributed societies",
+        "row": 6,
+        "prerequisites": [
+          "Mind interfaces"
+        ]
+      },
+      {
+        "name": "Matter engineering",
+        "row": 10,
+        "prerequisites": [
+          "Mind interfaces"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 61,
+    "era": "Posthuman Era",
+    "techCost": 2168,
+    "buildingCost": 1544,
+    "wonderCost": 4176,
+    "techs": [
+      {
+        "name": "Planetary restoration",
+        "row": 2,
+        "prerequisites": [
+          "Posthuman synthesis"
+        ]
+      },
+      {
+        "name": "Synthetic institutions",
+        "row": 6,
+        "prerequisites": [
+          "Distributed societies"
+        ]
+      },
+      {
+        "name": "Advanced habitats",
+        "row": 10,
+        "prerequisites": [
+          "Matter engineering"
+        ]
+      }
+    ]
+  }
+]

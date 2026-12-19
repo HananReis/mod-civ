@@ -1,0 +1,29 @@
+# UNICIV — Evolution of Civilizations
+
+## Versão 0.1
+
+Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 212 pesquisas, 168 construções, seis novas ramificações de políticas, cinco melhorias territoriais, três crenças e ícones originais para pesquisas e construções adicionadas. A base Gods & Kings fornece os demais objetos e as regras nativas.
+
+## Instalação
+
+Extraia Evolution-of-Civilizations.zip. A pasta Evolution-of-Civilizations deve conter diretamente jsons, Images, game.atlas e game.png. Copie essa pasta para a pasta mods do Unciv. No jogo, selecione o conjunto de regras base ao criar uma partida nova. No Android, a localização da pasta depende da versão e das permissões de armazenamento do aplicativo. Os arquivos do atlas já estão incluídos.
+
+## Validação
+
+O comando mod-ci do Unciv 5.0.7 terminou com código 0, sem erros de regras. A validação em modo de linha de comando registrou avisos sobre imagens de tutoriais do jogo base ausentes nesse ambiente. Uma partida foi iniciada com sucesso pelo comando de criação de jogo no desktop. Não foi realizado teste em aparelho Android, partida completa, teste prolongado de IA ou salvamento e recarga.
+
+## Escopo atual
+
+As eras avançam por pesquisas. A árvore contém caminhos paralelos e pré-requisitos. Algumas pesquisas servem como pontos de acesso a construções futuras. As políticas usam efeitos nativos e podem coexistir. Os novos ícones são símbolos geométricos originais, com paletas por período.
+
+Ainda faltam exclusão e transição entre ideologias, revoluções com criação dinâmica de civilizações, secessão, cismas, territórios sagrados, evolução autônoma de povos, clima e biomas dinâmicos, recuperação ambiental persistente, simulação espacial territorial e IA específica para esses sistemas. Os efeitos de combate e contaminação permanecem os do motor original. Não há implementação de alterações Kotlin nesta versão. A economia e o balanceamento precisam de testes de partidas longas.
+
+## Arquitetura
+
+O diretório jsons contém um Base Ruleset completo derivado dos dados oficiais. Techs.json organiza colunas e pré-requisitos, Eras.json define as eras, Buildings.json e TileImprovements.json definem conteúdo desbloqueável, Policies.json e Beliefs.json usam efeitos reconhecidos pelo motor. Images contém os ícones originais e game.atlas/game.png são os recursos empacotados para leitura no Android.
+
+Para implementar a próxima etapa no motor, examine core/src/com/unciv/logic para o estado da partida e processamento de turnos, models/ruleset para definições, e logic/civilization para estado e decisões das civilizações. Sistemas persistentes precisam de serialização, migração de saves, testes de IA e orçamento de processamento. A localização exata de cada alteração deve ser confirmada na versão do código usada.
+
+## Origem
+
+Dados base e código do Unciv usados como referência vêm de https://github.com/yairm210/Unciv no commit bf3fe836a37b93eefd6cf4ef1f556da486b7a66e. A licença MPL 2.0 acompanha o mod. Os ícones adicionados foram desenhados por código para este projeto. Documentação oficial em https://yairm210.github.io/Unciv/Modders/Mods/ e https://yairm210.github.io/Unciv/Modders/Images-and-Audio/.

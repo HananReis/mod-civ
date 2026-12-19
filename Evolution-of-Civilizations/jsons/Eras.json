@@ -1,0 +1,428 @@
+[
+  {
+    "name": "Ancestral Era",
+    "researchAgreementCost": 150,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 0,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      70,
+      80,
+      85
+    ]
+  },
+  {
+    "name": "Paleolithic Era",
+    "researchAgreementCost": 180,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 5,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      99,
+      121,
+      138
+    ]
+  },
+  {
+    "name": "Neolithic Era",
+    "researchAgreementCost": 210,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 9,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      128,
+      162,
+      191
+    ]
+  },
+  {
+    "name": "First Settlements Era",
+    "researchAgreementCost": 240,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 14,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      157,
+      203,
+      94
+    ]
+  },
+  {
+    "name": "Copper Era",
+    "researchAgreementCost": 270,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 18,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      186,
+      94,
+      147
+    ]
+  },
+  {
+    "name": "Bronze Era",
+    "researchAgreementCost": 300,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 23,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      215,
+      135,
+      200
+    ]
+  },
+  {
+    "name": "Iron Era",
+    "researchAgreementCost": 330,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Warrior",
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 3,
+    "startPercent": 27,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      94,
+      176,
+      103
+    ]
+  },
+  {
+    "name": "Classical Era",
+    "researchAgreementCost": 360,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 0,
+    "startingMilitaryUnitCount": 2,
+    "startingMilitaryUnit": "Spearman",
+    "startingGold": 10,
+    "startingCulture": 100,
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 4,
+    "startPercent": 32,
+    "citySound": "cityClassical",
+    "iconRGB": [
+      123,
+      217,
+      156
+    ]
+  },
+  {
+    "name": "Medieval Era",
+    "researchAgreementCost": 390,
+    "startingSettlerCount": 2,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Spearman",
+    "startingGold": 25,
+    "startingCulture": 200,
+    "settlerPopulation": 1,
+    "baseUnitBuyCost": 200,
+    "embarkDefense": 6,
+    "startPercent": 36,
+    "citySound": "cityMedieval",
+    "iconRGB": [
+      152,
+      108,
+      209
+    ]
+  },
+  {
+    "name": "Great Voyages Era",
+    "researchAgreementCost": 420,
+    "startingSettlerCount": 2,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Pikeman",
+    "startingGold": 50,
+    "startingCulture": 300,
+    "settlerPopulation": 2,
+    "baseUnitBuyCost": 300,
+    "embarkDefense": 8,
+    "startPercent": 41,
+    "citySound": "cityRenaissance",
+    "iconRGB": [
+      181,
+      149,
+      112
+    ]
+  },
+  {
+    "name": "Gunpowder Era",
+    "researchAgreementCost": 450,
+    "startingSettlerCount": 2,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Pikeman",
+    "startingGold": 50,
+    "startingCulture": 300,
+    "settlerPopulation": 2,
+    "baseUnitBuyCost": 300,
+    "embarkDefense": 8,
+    "startPercent": 45,
+    "citySound": "cityRenaissance",
+    "iconRGB": [
+      210,
+      190,
+      165
+    ]
+  },
+  {
+    "name": "Industrial Era",
+    "researchAgreementCost": 480,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Musketman",
+    "startingGold": 100,
+    "startingCulture": 400,
+    "settlerPopulation": 3,
+    "baseUnitBuyCost": 400,
+    "embarkDefense": 10,
+    "startPercent": 50,
+    "citySound": "cityIndustrial",
+    "iconRGB": [
+      89,
+      81,
+      218
+    ]
+  },
+  {
+    "name": "Electrical Era",
+    "researchAgreementCost": 510,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Musketman",
+    "startingGold": 100,
+    "startingCulture": 400,
+    "settlerPopulation": 3,
+    "baseUnitBuyCost": 400,
+    "embarkDefense": 10,
+    "startPercent": 55,
+    "citySound": "cityIndustrial",
+    "iconRGB": [
+      118,
+      122,
+      121
+    ]
+  },
+  {
+    "name": "Modern Era",
+    "researchAgreementCost": 540,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Rifleman",
+    "startingGold": 200,
+    "startingCulture": 500,
+    "settlerPopulation": 3,
+    "baseUnitBuyCost": 600,
+    "embarkDefense": 13,
+    "startPercent": 59,
+    "citySound": "cityModern",
+    "iconRGB": [
+      147,
+      163,
+      174
+    ]
+  },
+  {
+    "name": "Atomic Era",
+    "researchAgreementCost": 570,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Infantry",
+    "startingGold": 200,
+    "startingCulture": 500,
+    "settlerPopulation": 4,
+    "baseUnitBuyCost": 800,
+    "embarkDefense": 16,
+    "startPercent": 64,
+    "citySound": "cityAtomic",
+    "iconRGB": [
+      176,
+      204,
+      227
+    ]
+  },
+  {
+    "name": "Digital Era",
+    "researchAgreementCost": 600,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 3,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Marine",
+    "startingGold": 400,
+    "startingCulture": 600,
+    "settlerPopulation": 5,
+    "baseUnitBuyCost": 1000,
+    "embarkDefense": 20,
+    "startPercent": 68,
+    "citySound": "cityInformation",
+    "iconRGB": [
+      205,
+      95,
+      130
+    ]
+  },
+  {
+    "name": "Biotechnological Era",
+    "researchAgreementCost": 630,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 3,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Marine",
+    "startingGold": 400,
+    "startingCulture": 600,
+    "settlerPopulation": 5,
+    "baseUnitBuyCost": 1000,
+    "embarkDefense": 20,
+    "startPercent": 73,
+    "citySound": "cityInformation",
+    "iconRGB": [
+      84,
+      136,
+      183
+    ]
+  },
+  {
+    "name": "Cybernetic Era",
+    "researchAgreementCost": 660,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 3,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Marine",
+    "startingGold": 400,
+    "startingCulture": 600,
+    "settlerPopulation": 5,
+    "baseUnitBuyCost": 1000,
+    "embarkDefense": 25,
+    "startPercent": 77,
+    "citySound": "cityFuture",
+    "iconRGB": [
+      113,
+      177,
+      86
+    ]
+  },
+  {
+    "name": "Space Era",
+    "researchAgreementCost": 690,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 3,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Marine",
+    "startingGold": 400,
+    "startingCulture": 600,
+    "settlerPopulation": 5,
+    "baseUnitBuyCost": 1000,
+    "embarkDefense": 25,
+    "startPercent": 82,
+    "citySound": "cityFuture",
+    "iconRGB": [
+      142,
+      218,
+      139
+    ]
+  },
+  {
+    "name": "Interstellar Era",
+    "researchAgreementCost": 720,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 3,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Marine",
+    "startingGold": 400,
+    "startingCulture": 600,
+    "settlerPopulation": 5,
+    "baseUnitBuyCost": 1000,
+    "embarkDefense": 25,
+    "startPercent": 86,
+    "citySound": "cityFuture",
+    "iconRGB": [
+      171,
+      109,
+      192
+    ]
+  },
+  {
+    "name": "Transhumanist Era",
+    "researchAgreementCost": 750,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 3,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Marine",
+    "startingGold": 400,
+    "startingCulture": 600,
+    "settlerPopulation": 5,
+    "baseUnitBuyCost": 1000,
+    "embarkDefense": 25,
+    "startPercent": 91,
+    "citySound": "cityFuture",
+    "iconRGB": [
+      200,
+      150,
+      95
+    ]
+  },
+  {
+    "name": "Posthuman Era",
+    "researchAgreementCost": 780,
+    "startingSettlerCount": 3,
+    "startingWorkerCount": 3,
+    "startingMilitaryUnitCount": 5,
+    "startingMilitaryUnit": "Marine",
+    "startingGold": 400,
+    "startingCulture": 600,
+    "settlerPopulation": 5,
+    "baseUnitBuyCost": 1000,
+    "embarkDefense": 25,
+    "startPercent": 95,
+    "citySound": "cityFuture",
+    "iconRGB": [
+      79,
+      191,
+      148
+    ]
+  }
+]
