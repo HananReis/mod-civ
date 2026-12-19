@@ -1,6 +1,6 @@
 # UNICIV — Evolution of Civilizations
 
-## Versão 0.2
+## Versão 0.3
 
 Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 216 pesquisas, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. A base Gods & Kings fornece os demais objetos e as regras nativas.
 
@@ -25,6 +25,12 @@ Madeira, pedra, tijolos, cimento e aço sustentam uma cadeia de melhorias e edif
 ## Civilizações jogáveis
 
 O conjunto agora oferece 56 civilizações jogáveis — 22 adicionadas ao elenco anterior de 34 — além de 47 cidades-estado. As novas opções ampliam a representação da Suméria, Assíria, Fenícia, Hititas, Núbia, Axum, Gana, Mali, Congo, Khmer, Đại Việt, Majapahit, Tibete, Chola, Portugal, Polônia, Hungria, Brasil, Mapuche, Muisca, Zapotecas e Canadá. Cada uma tem líder, personalidade de IA existente, cidades, cores e habilidades compatíveis com o motor. É uma seleção histórica ampliada, não uma lista literal de todos os povos e Estados que já existiram.
+
+## Bandidos, refugiados e peregrinos
+
+Esta versão adiciona unidades próprias de bandidos, arqueiros, saqueadores, refugiados e peregrinos. Também adiciona acampamentos visivelmente separados para cada grupo. Todos continuam vinculados à civilização nativa dos bárbaros do Unciv; o motor atual não associa acampamentos diferentes a novas civilizações, cidades-estado ou países, nem permite evolução dinâmica para o mod em JSON.
+
+As unidades podem aparecer no sistema nativo de acampamentos e combatem como unidades bárbaras. Os acampamentos alternam entre modelos de bandidos, refugiados e peregrinos, mas o tipo de acampamento não determina atualmente o grupo que cada unidade pertence. Ruínas também podem oferecer encontros de refugiados, peregrinos e bandidos.
 
 ## Validação
 

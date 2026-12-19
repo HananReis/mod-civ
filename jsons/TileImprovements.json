@@ -488,6 +488,57 @@
     ]
   },
   {
+    "name": "Bandit camp",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "uniques": [
+      "Unpillagable",
+      "Unbuildable",
+      "Excluded from map editor",
+      "Marks a barbarian camp"
+    ],
+    "civilopediaText": [
+      {
+        "text": "A temporary stronghold used by roaming bandits and raiders."
+      }
+    ]
+  },
+  {
+    "name": "Refugee camp",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "uniques": [
+      "Unpillagable",
+      "Unbuildable",
+      "Excluded from map editor",
+      "Marks a barbarian camp"
+    ],
+    "civilopediaText": [
+      {
+        "text": "A temporary settlement of displaced people, which may receive help or become hostile."
+      }
+    ]
+  },
+  {
+    "name": "Pilgrim camp",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "uniques": [
+      "Unpillagable",
+      "Unbuildable",
+      "Excluded from map editor",
+      "Marks a barbarian camp"
+    ],
+    "civilopediaText": [
+      {
+        "text": "A caravan stop used by pilgrims, missionaries and traveling communities."
+      }
+    ]
+  },
+  {
     "name": "Barbarian encampment",
     "terrainsCanBeBuiltOn": [
       "Land"

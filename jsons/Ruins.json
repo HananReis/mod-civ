@@ -91,6 +91,35 @@
     ]
   },
   {
+    "name": "refugees request permission to settle",
+    "notification": "A group of refugees asks to join one of our cities.",
+    "uniques": [
+      "[+1] population in a random city",
+      "Free [Worker] found in the ruins",
+      "Play [wagon] sound"
+    ],
+    "color": "#81c784"
+  },
+  {
+    "name": "pilgrims share ancient traditions",
+    "notification": "Pilgrims share stories and knowledge from distant lands.",
+    "uniques": [
+      "Gain [20] [Culture]",
+      "Gain [20] [Faith] <when religion is enabled>",
+      "Play [choir] sound"
+    ],
+    "color": "#CDDDF4"
+  },
+  {
+    "name": "bandits surrender their stolen goods",
+    "notification": "Captured bandits offer a payment to secure their freedom.",
+    "uniques": [
+      "Gain [50]-[100] [Gold]",
+      "Play [coin] sound"
+    ],
+    "color": "#ffeb7f"
+  },
+  {
     "name": "find a crudely-drawn map",
     "notification": "We have found a crudely-drawn map in the ruins!",
     "uniques": [

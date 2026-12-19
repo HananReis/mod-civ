@@ -105,6 +105,82 @@
     "attackSound": "nonmetalhit"
   },
   {
+    "name": "Bandit",
+    "unitType": "Sword",
+    "uniqueTo": "Barbarians",
+    "movement": 2,
+    "strength": 9,
+    "cost": 24,
+    "obsoleteTech": "Metallurgy",
+    "upgradesTo": "Swordsman",
+    "uniques": [
+      "[+10]% Strength <when fighting in [Rough terrain] tiles>",
+      "May capture killed [Settler] units"
+    ],
+    "attackSound": "nonmetalhit"
+  },
+  {
+    "name": "Bandit Archer",
+    "unitType": "Archery",
+    "uniqueTo": "Barbarians",
+    "replaces": "Archer",
+    "movement": 2,
+    "strength": 5,
+    "rangedStrength": 8,
+    "cost": 42,
+    "requiredTech": "Archery",
+    "obsoleteTech": "Construction",
+    "upgradesTo": "Composite Bowman",
+    "uniques": [
+      "[+10]% Strength <vs [Settler] units>"
+    ],
+    "attackSound": "arrow"
+  },
+  {
+    "name": "Refugee Caravan",
+    "unitType": "Civilian",
+    "uniqueTo": "Barbarians",
+    "movement": 2,
+    "uniques": [
+      "Unbuildable",
+      "Uncapturable",
+      "May enter foreign tiles without open borders",
+      "[-1] Sight"
+    ]
+  },
+  {
+    "name": "Pilgrim Caravan",
+    "unitType": "Civilian",
+    "uniqueTo": "Barbarians",
+    "movement": 2,
+    "uniques": [
+      "Unbuildable",
+      "Uncapturable",
+      "Religious Unit",
+      "May enter foreign tiles without open borders",
+      "Only available <when religion is enabled>",
+      "[-1] Sight"
+    ],
+    "religiousStrength": 500
+  },
+  {
+    "name": "Pillager",
+    "unitType": "Mounted",
+    "uniqueTo": "Barbarians",
+    "replaces": "Horseman",
+    "movement": 4,
+    "strength": 10,
+    "cost": 60,
+    "requiredTech": "Horseback Riding",
+    "obsoleteTech": "Military Science",
+    "upgradesTo": "Knight",
+    "uniques": [
+      "Can move after attacking",
+      "Earn [25]% of the damage done to [City] units as [Gold]"
+    ],
+    "attackSound": "horse"
+  },
+  {
     "name": "Archer",
     "unitType": "Archery",
     "movement": 2,
