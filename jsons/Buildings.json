@@ -1929,5 +1929,55 @@
     "maintenance": 4,
     "requiredTech": "Distributed societies",
     "science": 2
+  },
+  {
+    "name": "Wooden homes",
+    "cost": 65,
+    "requiredTech": "Woodworking",
+    "food": 1,
+    "uniques": [
+      "Costs [2] [Timber]"
+    ]
+  },
+  {
+    "name": "Stone houses",
+    "cost": 110,
+    "requiredBuilding": "Wooden homes",
+    "requiredTech": "Masonry",
+    "production": 1,
+    "uniques": [
+      "Costs [3] [Building Stone]"
+    ]
+  },
+  {
+    "name": "Brick housing",
+    "cost": 180,
+    "requiredBuilding": "Stone houses",
+    "requiredTech": "Brickmaking",
+    "happiness": 1,
+    "uniques": [
+      "Costs [3] [Bricks]"
+    ]
+  },
+  {
+    "name": "Concrete apartments",
+    "cost": 280,
+    "requiredBuilding": "Brick housing",
+    "requiredTech": "Concrete engineering",
+    "production": 2,
+    "uniques": [
+      "Costs [3] [Cement]"
+    ]
+  },
+  {
+    "name": "Steel skyscraper",
+    "cost": 400,
+    "requiredBuilding": "Concrete apartments",
+    "requiredTech": "Steel",
+    "gold": 2,
+    "science": 1,
+    "uniques": [
+      "Costs [3] [Steel]"
+    ]
   }
 ]

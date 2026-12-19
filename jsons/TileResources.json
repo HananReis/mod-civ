@@ -766,5 +766,280 @@
       "Doesn't generate naturally <in [{Forest} {Hill}] tiles>",
       "Doesn't generate naturally <in [{Tundra} {Forest}] tiles>"
     ]
+  },
+  {
+    "name": "Rice",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Flood plains",
+      "Grassland",
+      "Plains"
+    ],
+    "food": 1,
+    "improvement": "Rice paddies",
+    "improvementStats": {
+      "food": 1
+    },
+    "revealedBy": "Agronomy",
+    "uniques": [
+      "Generated with weight [25] <in [Grassland] Regions>",
+      "Generated with weight [15] <in [Plains] Regions>"
+    ]
+  },
+  {
+    "name": "Maize",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "food": 1,
+    "improvement": "Farm",
+    "improvementStats": {
+      "food": 1
+    },
+    "revealedBy": "Agronomy",
+    "uniques": [
+      "Generated with weight [25] <in [Plains] Regions>",
+      "Generated with weight [15] <in [Grassland] Regions>"
+    ]
+  },
+  {
+    "name": "Potatoes",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland",
+      "Tundra"
+    ],
+    "food": 1,
+    "improvement": "Farm",
+    "improvementStats": {
+      "food": 1
+    },
+    "revealedBy": "Agronomy",
+    "uniques": [
+      "Generated with weight [20] <in [Tundra] Regions>",
+      "Generated with weight [20] <in [Plains] Regions>",
+      "Generated with weight [15] <in [Grassland] Regions>"
+    ]
+  },
+  {
+    "name": "Cassava",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Grassland"
+    ],
+    "food": 1,
+    "improvement": "Plantation",
+    "improvementStats": {
+      "food": 1
+    },
+    "revealedBy": "Agronomy",
+    "uniques": [
+      "Generated with weight [25] <in [Jungle] Regions>",
+      "Generated with weight [10] <in [Grassland] Regions>"
+    ]
+  },
+  {
+    "name": "Tea",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Jungle",
+      "Grassland"
+    ],
+    "gold": 2,
+    "improvement": "Plantation",
+    "revealedBy": "Overseas commerce",
+    "uniques": [
+      "Generated with weight [20] <in [Forest] Regions>",
+      "Generated with weight [15] <in [Jungle] Regions>",
+      "Generated near City States with weight [10]"
+    ]
+  },
+  {
+    "name": "Coffee",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Jungle"
+    ],
+    "food": 1,
+    "gold": 2,
+    "improvement": "Plantation",
+    "revealedBy": "Overseas commerce",
+    "uniques": [
+      "Generated with weight [20] <in [Jungle] Regions>",
+      "Generated with weight [15] <in [Grassland] Regions>",
+      "Generated near City States with weight [10]"
+    ]
+  },
+  {
+    "name": "Cocoa",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": [
+      "Jungle"
+    ],
+    "food": 1,
+    "gold": 2,
+    "improvement": "Plantation",
+    "revealedBy": "Overseas commerce",
+    "uniques": [
+      "Generated with weight [25] <in [Jungle] Regions>",
+      "Generated near City States with weight [10]"
+    ]
+  },
+  {
+    "name": "Timber",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Jungle"
+    ],
+    "production": 1,
+    "improvement": "Logging camp",
+    "improvementStats": {
+      "production": 1
+    },
+    "revealedBy": "Woodworking",
+    "uniques": [
+      "Generated with weight [35] <in [Forest] Regions>",
+      "Generated with weight [15] <in [Jungle] Regions>"
+    ],
+    "majorDepositAmount": {
+      "sparse": 4,
+      "default": 6,
+      "abundant": 8
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    }
+  },
+  {
+    "name": "Building Stone",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains",
+      "Desert"
+    ],
+    "production": 1,
+    "improvement": "Quarry",
+    "improvementStats": {
+      "production": 1
+    },
+    "revealedBy": "Masonry",
+    "uniques": [
+      "Generated with weight [25] <in [Hill] Regions>",
+      "Generated with weight [15] <in [Desert] Regions>",
+      "Generated with weight [10] <in [Plains] Regions>"
+    ],
+    "majorDepositAmount": {
+      "sparse": 3,
+      "default": 5,
+      "abundant": 7
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    }
+  },
+  {
+    "name": "Clay",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains",
+      "Flood plains"
+    ],
+    "production": 1,
+    "improvement": "Quarry",
+    "revealedBy": "Pottery",
+    "uniques": [
+      "Generated with weight [25] <in [Plains] Regions>",
+      "Generated with weight [15] <in [Grassland] Regions>"
+    ],
+    "majorDepositAmount": {
+      "sparse": 3,
+      "default": 5,
+      "abundant": 7
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    }
+  },
+  {
+    "name": "Limestone",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Plains",
+      "Desert"
+    ],
+    "production": 1,
+    "improvement": "Quarry",
+    "revealedBy": "Masonry",
+    "uniques": [
+      "Generated with weight [20] <in [Hill] Regions>",
+      "Generated with weight [20] <in [Desert] Regions>",
+      "Generated with weight [10] <in [Plains] Regions>"
+    ],
+    "majorDepositAmount": {
+      "sparse": 3,
+      "default": 5,
+      "abundant": 7
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    }
+  },
+  {
+    "name": "Bricks",
+    "resourceType": "Strategic",
+    "uniques": []
+  },
+  {
+    "name": "Cement",
+    "resourceType": "Strategic",
+    "uniques": []
+  },
+  {
+    "name": "Steel",
+    "resourceType": "Strategic",
+    "uniques": []
+  },
+  {
+    "name": "Rubber",
+    "resourceType": "Strategic",
+    "terrainsCanBeFoundOn": [
+      "Jungle",
+      "Forest"
+    ],
+    "production": 1,
+    "improvement": "Plantation",
+    "revealedBy": "Industrialization",
+    "uniques": [
+      "Generated with weight [25] <in [Jungle] Regions>",
+      "Generated with weight [15] <in [Forest] Regions>"
+    ],
+    "majorDepositAmount": {
+      "sparse": 3,
+      "default": 5,
+      "abundant": 7
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    }
   }
 ]

@@ -553,5 +553,96 @@
     "techRequired": "Advanced propulsion",
     "turnsToBuild": 8,
     "food": 1
+  },
+  {
+    "name": "Rice paddies",
+    "techRequired": "Water channels",
+    "turnsToBuild": 6,
+    "food": 2,
+    "uniques": [
+      "Can only be built to improve a resource"
+    ]
+  },
+  {
+    "name": "Crop rotation fields",
+    "terrainsCanBeBuiltOn": [
+      "Plains",
+      "Grassland",
+      "Flood plains"
+    ],
+    "techRequired": "Agronomy",
+    "turnsToBuild": 8,
+    "food": 2
+  },
+  {
+    "name": "Agroforestry plot",
+    "terrainsCanBeBuiltOn": [
+      "Forest",
+      "Jungle"
+    ],
+    "techRequired": "Biodiversity monitoring",
+    "turnsToBuild": 8,
+    "food": 1,
+    "production": 1,
+    "uniques": [
+      "Does not need removal of [Forest]",
+      "Does not need removal of [Jungle]"
+    ]
+  },
+  {
+    "name": "Logging camp",
+    "terrainsCanBeBuiltOn": [
+      "Forest",
+      "Jungle"
+    ],
+    "techRequired": "Woodworking",
+    "turnsToBuild": 7,
+    "production": 1,
+    "uniques": [
+      "Can only be built to improve a resource",
+      "Does not need removal of [Forest]",
+      "Does not need removal of [Jungle]"
+    ]
+  },
+  {
+    "name": "Brickworks",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "techRequired": "Brickmaking",
+    "turnsToBuild": 8,
+    "production": 1,
+    "uniques": [
+      "Costs [1] [Clay]",
+      "Provides [1] [Bricks]"
+    ]
+  },
+  {
+    "name": "Cement works",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "techRequired": "Concrete engineering",
+    "turnsToBuild": 10,
+    "production": 2,
+    "uniques": [
+      "Costs [2] [Bricks]",
+      "Costs [1] [Limestone]",
+      "Provides [1] [Cement]"
+    ]
+  },
+  {
+    "name": "Foundry",
+    "terrainsCanBeBuiltOn": [
+      "Land"
+    ],
+    "techRequired": "Steel",
+    "turnsToBuild": 10,
+    "production": 2,
+    "uniques": [
+      "Costs [2] [Cement]",
+      "Costs [2] [Iron]",
+      "Provides [1] [Steel]"
+    ]
   }
 ]

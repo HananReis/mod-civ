@@ -350,6 +350,14 @@
         ]
       },
       {
+        "name": "Woodworking",
+        "row": 4,
+        "prerequisites": [
+          "Permanent homes",
+          "Craft specialization"
+        ]
+      },
+      {
         "name": "Trade routes",
         "row": 6,
         "prerequisites": [
@@ -475,6 +483,14 @@
         "row": 6,
         "prerequisites": [
           "Stone foundations"
+        ]
+      },
+      {
+        "name": "Brickmaking",
+        "row": 8,
+        "prerequisites": [
+          "Pottery",
+          "Masonry"
         ]
       },
       {
@@ -954,6 +970,14 @@
         "prerequisites": [
           "Monastic learning"
         ]
+      },
+      {
+        "name": "Agronomy",
+        "row": 4,
+        "prerequisites": [
+          "Crop rotation",
+          "Agricultural terraces"
+        ]
       }
     ]
   },
@@ -1357,6 +1381,14 @@
         "row": 10,
         "prerequisites": [
           "Rail transport"
+        ]
+      },
+      {
+        "name": "Concrete engineering",
+        "row": 4,
+        "prerequisites": [
+          "Industrial chemistry",
+          "Architecture"
         ]
       }
     ]

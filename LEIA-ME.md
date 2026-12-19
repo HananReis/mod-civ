@@ -8,9 +8,19 @@ Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 212 pesquisas, 168 con
 
 Baixe este repositório como ZIP pelo GitHub e extraia a pasta baixada. Ela deve conter diretamente `jsons`, `Images`, `game.atlas` e `game.png`. Copie essa pasta para a pasta `mods` do Unciv. No jogo, selecione o conjunto de regras base ao criar uma partida nova. No Android, a localização da pasta depende da versão e das permissões de armazenamento do aplicativo. Os arquivos do atlas já estão incluídos.
 
+## Atualizações pelo gerenciador do Unciv
+
+Para o repositório aparecer na lista de mods do Unciv, adicione estes tópicos na seção **About → Topics** do GitHub: `unciv-mod` e `unciv-mod-rulesets`. Depois, instale o mod pelo gerenciador do jogo, usando a busca ou a URL `https://github.com/HananReis/mod-civ`; uma cópia instalada manualmente por ZIP pode precisar ser reinstalada dessa forma para o jogo associá-la ao repositório. Quando houver uma nova versão, atualize a lista de mods e use a opção de atualização no gerenciador.
+
 ## Português do Brasil
 
 O mod inclui traduções para o conteúdo próprio em `jsons/translations/Brazilian_Portuguese.properties`. Selecione **Português (Brasil)** nas configurações de idioma do Unciv. Os nomes e textos do jogo base usam a tradução fornecida pelo próprio Unciv.
+
+## Recursos e materiais
+
+Novas culturas (arroz, milho, batata e mandioca), cultivos de luxo (chá, café e cacau), borracha, madeira, argila, pedra de construção e calcário aparecem nas regiões apropriadas. Agronomia amplia o acesso às culturas e as melhorias de arrozais, rotação de culturas e agrofloresta oferecem novas escolhas agrícolas.
+
+Madeira, pedra, tijolos, cimento e aço sustentam uma cadeia de melhorias e edifícios residenciais. Os edifícios consomem os materiais indicados quando a produção começa; olarias, cimenteiras e fundições transformam recursos extraídos em materiais de construção. O Unciv não tem um limite de moradia configurável por mods: estas construções representam a evolução da infraestrutura urbana com efeitos de jogo nativos, não um novo sistema de capacidade populacional.
 
 ## Validação
 
