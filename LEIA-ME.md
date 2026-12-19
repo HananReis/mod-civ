@@ -1,8 +1,8 @@
 # UNICIV — Evolution of Civilizations
 
-## Versão 0.4
+## Versão 0.4.1
 
-Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 432 pesquisas, 200 recursos, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. A base Gods & Kings fornece os demais objetos e as regras nativas.
+Conjunto de regras base para Unciv 5.0.7. Inclui 22 eras, 432 pesquisas, 200 recursos, 173 construções, 56 civilizações jogáveis, seis novas ramificações de políticas, 12 melhorias territoriais próprias e recursos estratégicos para cadeias de materiais. Materiais consumidos por edifícios e melhorias estão marcados como recursos armazenáveis. A base Gods & Kings fornece os demais objetos e as regras nativas.
 
 ## Instalação
 
@@ -38,7 +38,7 @@ As unidades podem aparecer no sistema nativo de acampamentos e combatem como uni
 
 ## Validação
 
-Nesta atualização, todos os JSONs foram lidos e verificados quanto à contagem de civilizações, perfis de IA, vieses de início, habilidades existentes e traduções pt-BR. O comando mod-ci do Unciv 5.0.7 e a criação de uma partida no desktop foram executados com sucesso na versão anterior; esses testes de jogo não foram repetidos após a inclusão das 22 civilizações. Não foi realizado teste em aparelho Android, partida completa, teste prolongado de IA ou salvamento e recarga.
+O comando mod-ci do Unciv 5.0.7 terminou com código 0 após verificar esta versão, sem erros ou avisos de conteúdo. O ambiente isolado ainda informa ausência de imagens de tutoriais do jogo base e emite avisos de inicialização gráfica que não são erros do mod. Uma partida foi iniciada com sucesso no desktop em versão anterior; não foi realizado teste em aparelho Android, partida completa, teste prolongado de IA ou salvamento e recarga.
 
 ## Escopo atual
 

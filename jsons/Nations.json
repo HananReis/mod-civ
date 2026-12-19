@@ -3130,8 +3130,8 @@
     "startBias": ["Plains", "Desert"],
     "preferredVictoryType": "Diplomatic",
     "personality": "Askia",
-    "outerColor": [156, 88, 31],
-    "innerColor": [0, 92, 76],
+    "outerColor": [180, 129, 87],
+    "innerColor": [4, 73, 61],
     "uniqueName": "Trans-Saharan Gold",
     "uniques": [
       "[+1 Gold] from each Trade Route",
@@ -3266,8 +3266,8 @@
     "startBias": ["Coast"],
     "preferredVictoryType": "Diplomatic",
     "personality": "Isabella",
-    "outerColor": [33, 111, 75],
-    "innerColor": [206, 44, 55],
+    "outerColor": [27, 78, 54],
+    "innerColor": [223, 117, 125],
     "uniqueName": "Age of Discoveries",
     "uniques": [
       "[+1 Gold] from each Trade Route",
@@ -3300,8 +3300,8 @@
     "startBias": ["Plains", "Forest"],
     "preferredVictoryType": "Diplomatic",
     "personality": "Maria Theresa",
-    "outerColor": [55, 105, 73],
-    "innerColor": [219, 53, 60],
+    "outerColor": [43, 78, 56],
+    "innerColor": [229, 113, 118],
     "uniqueName": "Carpathian Kingdom",
     "uniques": [
       "[+1] Movement <for [Mounted] units>",

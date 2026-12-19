@@ -169,6 +169,7 @@
     "production": 1,
     "improvement": "Mine",
     "uniques": [
+      "Stockpiled",
       "Guaranteed with Strategic Balance resource option",
       "Generated with weight [45] <in [{Featureless} {Tundra}] tiles>",
       "Generated with weight [25] <in [{Featureless} {Snow}] tiles>",
@@ -905,6 +906,7 @@
     },
     "revealedBy": "Woodworking",
     "uniques": [
+      "Stockpiled",
       "Generated with weight [35] <in [Forest] Regions>",
       "Generated with weight [15] <in [Jungle] Regions>"
     ],
@@ -934,6 +936,7 @@
     },
     "revealedBy": "Masonry",
     "uniques": [
+      "Stockpiled",
       "Generated with weight [25] <in [Hill] Regions>",
       "Generated with weight [15] <in [Desert] Regions>",
       "Generated with weight [10] <in [Plains] Regions>"
@@ -961,6 +964,7 @@
     "improvement": "Quarry",
     "revealedBy": "Pottery",
     "uniques": [
+      "Stockpiled",
       "Generated with weight [25] <in [Plains] Regions>",
       "Generated with weight [15] <in [Grassland] Regions>"
     ],
@@ -987,6 +991,7 @@
     "improvement": "Quarry",
     "revealedBy": "Masonry",
     "uniques": [
+      "Stockpiled",
       "Generated with weight [20] <in [Hill] Regions>",
       "Generated with weight [20] <in [Desert] Regions>",
       "Generated with weight [10] <in [Plains] Regions>"
@@ -1005,17 +1010,23 @@
   {
     "name": "Bricks",
     "resourceType": "Strategic",
-    "uniques": []
+    "uniques": [
+      "Stockpiled"
+    ]
   },
   {
     "name": "Cement",
     "resourceType": "Strategic",
-    "uniques": []
+    "uniques": [
+      "Stockpiled"
+    ]
   },
   {
     "name": "Steel",
     "resourceType": "Strategic",
-    "uniques": []
+    "uniques": [
+      "Stockpiled"
+    ]
   },
   {
     "name": "Rubber",
